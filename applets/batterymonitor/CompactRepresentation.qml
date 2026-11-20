@@ -23,7 +23,7 @@ MouseArea {
     readonly property bool isConstrained: [PlasmaCore.Types.Vertical, PlasmaCore.Types.Horizontal].includes(Plasmoid.formFactor)
         || Plasmoid.containmentDisplayHints & PlasmaCore.Types.ContainmentForcesSquarePlasmoids
     property int batteryPercent: 0
-    property bool batteryPluggedIn: false
+    property bool batteryCharging: false
     property bool hasBatteries: false
     property bool hasInternalBatteries: false
     property bool hasCumulative: false
@@ -84,7 +84,7 @@ MouseArea {
             hasBattery: root.hasCumulative
             percent: root.batteryPercent
             isSomehowFullyCharged: root.isSomehowFullyCharged
-            pluggedIn: root.batteryPluggedIn
+            charging: root.batteryCharging
             preferSymbolic: true
             powerProfileIconName: root.isInDefaultPowerProfile ? ""
                                 : root.isInPowersaveProfile    ? "powersave"
@@ -155,7 +155,7 @@ MouseArea {
                 active: root.containsMouse
                 hasBattery: batteryContainer.model.PluggedIn && batteryContainer.batteryPercentKnown
                 percent: Math.max(0, batteryContainer.model.Percent)
-                pluggedIn: batteryContainer.model.ChargeState === BatteryControlModel.Charging
+                charging: batteryContainer.model.ChargeState === BatteryControlModel.Charging
             }
 
             WorkspaceComponents.BadgeOverlay {

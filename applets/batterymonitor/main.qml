@@ -219,7 +219,8 @@ PlasmoidItem {
     compactRepresentation: CompactRepresentation {
         Accessible.description: `${batterymonitor.toolTipMainText}; ${batterymonitor.toolTipSubText}`
         batteryPercent: batteryControl.percent
-        batteryPluggedIn: batteryControl.pluggedIn
+        batteryCharging: batteryControl.pluggedIn
+            && (batteryControl.state === BatteryControlModel.Charging || batteryControl.state === BatteryControlModel.FullyCharged)
         hasBatteries: batteryControl.hasBatteries
         hasInternalBatteries: batteryControl.hasInternalBatteries
         hasCumulative: batteryControl.hasCumulative

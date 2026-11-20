@@ -74,7 +74,8 @@ PlasmaComponents3.ItemDelegate {
             batteryType: root.batteryType
             percent: Math.max(0, root.batteryPercent)
             hasBattery: root.batteryPluggedIn && root.batteryPercentKnown
-            pluggedIn: root.pluggedIn && root.batteryIsPowerSupply
+            charging: root.pluggedIn && root.batteryIsPowerSupply
+                && (root.batteryChargeState === BatteryControlModel.Charging || root.batteryChargeState === BatteryControlModel.FullyCharged)
         }
 
         ColumnLayout {
