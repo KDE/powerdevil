@@ -145,7 +145,12 @@ PlasmoidItem {
 
         // Add special text for the "plugged in but still discharging" case
         if (batteryControl.pluggedIn && batteryControl.state === BatteryControlModel.Discharging) {
-            parts.push(i18n("The power supply is not powerful enough to charge the battery"));
+            const threshold = batteryControl.chargeStopThreshold;
+            if (threshold > 0 && threshold < 100 && batteryControl.percent >= threshold) {
+                parts.push(i18n("Battery is configured to charge up to approximately %1%.", threshold));
+            } else {
+                parts.push(i18n("The power supply is not powerful enough to charge the battery"));
+            }
         }
 
         if (!batteryControl.hasBatteries) {
