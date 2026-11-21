@@ -58,7 +58,7 @@ HandleButtonEvents::HandleButtonEvents(QObject *parent)
     connect(globalAction, &QAction::triggered, this, &HandleButtonEvents::hibernate);
 
     globalAction = actionCollection->addAction(u"PowerOff"_s);
-    globalAction->setText(i18nc("@action:inmenu Global shortcut", "Power Off"));
+    globalAction->setText(i18nc("@action:inmenu Global shortcut", "Power Button"));
     auto powerButtonMode = [globalAction](bool isTablet) {
         if (!isTablet) {
             KGlobalAccel::self()->setGlobalShortcut(globalAction, Qt::Key_PowerOff);
@@ -72,7 +72,7 @@ HandleButtonEvents::HandleButtonEvents(QObject *parent)
     connect(globalAction, &QAction::triggered, this, &HandleButtonEvents::powerOffButtonTriggered);
 
     globalAction = actionCollection->addAction(u"PowerDown"_s);
-    globalAction->setText(i18nc("@action:inmenu Global shortcut, used for long presses of the power button", "Power Down"));
+    globalAction->setText(i18nc("@action:inmenu Global shortcut, used for long presses of the power button", "Power Button Long Press"));
     accel->setGlobalShortcut(globalAction, Qt::Key_PowerDown);
     connect(globalAction, &QAction::triggered, this, &HandleButtonEvents::powerDownButtonTriggered);
 
