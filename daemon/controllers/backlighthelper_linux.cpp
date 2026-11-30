@@ -149,7 +149,7 @@ void BacklightHelper::initUsingBacklightType()
 
     for (const QString &interface : devices) {
         int max_brightness = readFromDevice(interface, u"max_brightness"_s);
-        m_devices.append(qMakePair(interface, max_brightness));
+        m_devices.append(std::make_pair(interface, max_brightness));
     }
 
     return;

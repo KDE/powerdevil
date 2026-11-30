@@ -15,5 +15,5 @@ public:
     void populateApplicationData(const QString &name, QString *prettyName, QString *icon);
 
 private:
-    static QHash<QString, QPair<QString, QString>> m_applicationInfo;
+    static QHash<QString, std::pair<QString, QString>> m_applicationInfo;
 };

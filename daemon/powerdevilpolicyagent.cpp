@@ -17,9 +17,9 @@
 #include <QDBusPendingReply>
 #include <QDBusServiceWatcher>
 #include <QMetaType>
-#include <QPair>
 #include <QTimer>
 #include <QVariant>
+#include <utility>
 
 #include <KConfigGroup>
 #include <KIdleTime>
@@ -204,7 +204,7 @@ void PolicyAgent::init(GlobalSettings *globalSettings)
                            [](const QString &inhibition) {
                                QString who = inhibition.section(QLatin1Char(':'), 0, 0);
                                QString why = inhibition.section(QLatin1Char(':'), 1);
-                               return qMakePair(std::move(who), std::move(why));
+                               return std::make_pair(std::move(who), std::move(why));
                            });
 }
 
@@ -645,7 +645,7 @@ uint PolicyAgent::addInhibitionWithExplicitDBusService(uint types, const QString
                     &PolicyAgent::inhibitionAllowedChanged,
                     this,
                     [this, cookie, service, inhibition](const RequestedInhibitionId &requested, bool allowed) {
-                        const RequestedInhibitionId thisId = qMakePair(inhibition.who, inhibition.why);
+                        const RequestedInhibitionId thisId = std::make_pair(inhibition.who, inhibition.why);
                         if (thisId != requested) {
                             return;
                         }
@@ -672,7 +672,7 @@ uint PolicyAgent::addInhibitionWithExplicitDBusService(uint types, const QString
                     }));
 
         // reject inhibitions configured as blocked
-        const RequestedInhibitionId id = qMakePair(inhibition.who, inhibition.why);
+        const RequestedInhibitionId id = std::make_pair(inhibition.who, inhibition.why);
         m_pendingInhibitions.remove(cookie);
         m_requestedInhibitions.append(cookie);
 
@@ -816,7 +816,7 @@ QList<PolicyAgentInhibition> PolicyAgent::listRequestedInhibitions() const
     std::ranges::transform(m_requestedInhibitions, std::back_inserter(result), [this](uint cookie) {
         InhibitionInternals inhibition = m_cookieToInhibition.value(cookie);
         PolicyAgentInhibition::Flags flags{};
-        if (!m_configuredToBlockInhibitions.contains(qMakePair(inhibition.who, inhibition.why))) {
+        if (!m_configuredToBlockInhibitions.contains(std::make_pair(inhibition.who, inhibition.why))) {
             // in the future, an inhibition may be tagged inactive despite being allowed (for other reasons)
             flags |= PolicyAgentInhibition::Allowed;
             flags |= PolicyAgentInhibition::Active;
@@ -876,7 +876,7 @@ void PolicyAgent::setupSystemdInhibition()
 
 void PolicyAgent::SetInhibitionAllowed(const QString &appName, const QString &reason, bool allowed)
 {
-    const RequestedInhibitionId id = qMakePair(appName, reason);
+    const RequestedInhibitionId id = std::make_pair(appName, reason);
 
     if (allowed) {
         qCDebug(POWERDEVIL) << "Allowing (reactivating) inhibitions from" << appName << "with reason" << reason;

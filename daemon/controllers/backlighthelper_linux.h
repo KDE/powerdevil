@@ -48,5 +48,5 @@ private:
     bool m_isSupported = false;
     QString m_sysctlDevice;
     QList<int> m_sysctlBrightnessLevels;
-    QList<QPair<QString /*device path*/, int /*max brightness*/>> m_devices;
+    QList<std::pair<QString /*device path*/, int /*max brightness*/>> m_devices;
 };

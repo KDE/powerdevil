@@ -10,7 +10,7 @@
 
 #include <KService>
 
-QHash<QString, QPair<QString, QString>> ApplicationData::m_applicationInfo;
+QHash<QString, std::pair<QString, QString>> ApplicationData::m_applicationInfo;
 
 void ApplicationData::populateApplicationData(const QString &name, QString *prettyName, QString *icon)
 {

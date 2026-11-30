@@ -135,7 +135,7 @@ private Q_SLOTS:
     void onManagerPropertyChanged(const QString &ifaceName, const QVariantMap &changedProps, const QStringList &invalidatedProps);
 
 private:
-    using RequestedInhibitionId = QPair<QString, QString>; // {who, why}
+    using RequestedInhibitionId = std::pair<QString, QString>; // {who, why}
 
     struct InhibitionInternals {
         RequiredPolicies policies;

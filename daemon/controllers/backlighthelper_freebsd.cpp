@@ -137,7 +137,7 @@ void BacklightHelper::initUsingFreeBSDBacklight()
         // Backlight name: intel_backlight
         // Backlight hardware type: Panel
         if (output.contains(": Panel")) {
-            m_devices.append(qMakePair(devPath, 100));
+            m_devices.append(std::make_pair(devPath, 100));
         }
     }
 }
