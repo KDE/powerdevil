@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-06 00:48+0000\n"
+"POT-Creation-Date: 2026-12-03 15:44+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -246,26 +246,26 @@ msgctxt ""
 msgid "10%"
 msgstr "10%"
 
-#: ui/GlobalConfig.qml:59
+#: ui/GlobalConfig.qml:60
 #, kde-format
 msgctxt "@title:group"
 msgid "Battery Levels"
 msgstr "电池电量"
 
-#: ui/GlobalConfig.qml:67
+#: ui/GlobalConfig.qml:66
 #, kde-format
 msgctxt ""
 "@label:spinbox Low battery level percentage for the main power supply battery"
 msgid "&Low level:"
 msgstr "低电量临界值(&L)："
 
-#: ui/GlobalConfig.qml:75
+#: ui/GlobalConfig.qml:76
 #, kde-format
 msgctxt "@accessible:name:spinbox"
 msgid "Low battery level"
 msgstr "低电量临界值"
 
-#: ui/GlobalConfig.qml:100
+#: ui/GlobalConfig.qml:101
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -275,7 +275,7 @@ msgstr ""
 "当电池电量低于此临界值时将被视作低电量。系统将使用低电量的电池设置，而不是正"
 "常设置。"
 
-#: ui/GlobalConfig.qml:107
+#: ui/GlobalConfig.qml:109
 #, kde-format
 msgctxt ""
 "@label:spinbox Critical battery level percentage for the main power supply "
@@ -283,13 +283,13 @@ msgctxt ""
 msgid "Cr&itical level:"
 msgstr "极低电量临界值(&I)："
 
-#: ui/GlobalConfig.qml:115
+#: ui/GlobalConfig.qml:119
 #, kde-format
 msgctxt "@accessible:name:spinbox"
 msgid "Critical battery level"
 msgstr "极低电量临界值"
 
-#: ui/GlobalConfig.qml:140
+#: ui/GlobalConfig.qml:144
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -300,7 +300,7 @@ msgstr ""
 "当电池电量低于此临界值时将被视作极低电量。系统将发出一条短暂警告，然后按照“进"
 "入极低电量时”的设置自动挂起系统或者关机。"
 
-#: ui/GlobalConfig.qml:149
+#: ui/GlobalConfig.qml:156
 #, kde-format
 msgctxt "@info:status"
 msgid ""
@@ -308,7 +308,7 @@ msgid ""
 "level is now unsupported on your system. Please select a different one."
 msgstr "您之前配置的极低电量临界值操作现已不支持此系统。请选择其他操作。"
 
-#: ui/GlobalConfig.qml:156
+#: ui/GlobalConfig.qml:163
 #, kde-format
 msgctxt ""
 "@label:combobox Power action such as sleep/hibernate that will be executed "
@@ -316,25 +316,25 @@ msgctxt ""
 msgid "A&t critical level:"
 msgstr "进入极低电量时(&T)："
 
-#: ui/GlobalConfig.qml:158
+#: ui/GlobalConfig.qml:169
 #, kde-format
 msgctxt "@accessible:name:combobox"
 msgid "Action performed at critical battery level"
 msgstr "进入极低电量时执行的操作"
 
-#: ui/GlobalConfig.qml:183
+#: ui/GlobalConfig.qml:194
 #, kde-format
 msgctxt "@label:spinbox Low battery level percentage for peripheral devices"
 msgid "Low level for peripheral d&evices:"
 msgstr "外设低电量临界值(&E)："
 
-#: ui/GlobalConfig.qml:191
+#: ui/GlobalConfig.qml:204
 #, kde-format
 msgctxt "@accessible:name:spinbox"
 msgid "Low battery level for peripheral devices"
 msgstr "外设低电量临界值"
 
-#: ui/GlobalConfig.qml:216
+#: ui/GlobalConfig.qml:229
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -342,25 +342,25 @@ msgid ""
 "reaches this level."
 msgstr "当外设的电池电量低于此临界值时将被视作低电量。"
 
-#: ui/GlobalConfig.qml:224
+#: ui/GlobalConfig.qml:238
 #, kde-format
 msgctxt "@title:group"
 msgid "Charge Limit"
 msgstr "充电上限"
 
-#: ui/GlobalConfig.qml:235
+#: ui/GlobalConfig.qml:242
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "&Battery protection:"
 msgstr "电池保护(&B)："
 
-#: ui/GlobalConfig.qml:236
+#: ui/GlobalConfig.qml:250
 #, kde-format
 msgctxt "@text:checkbox"
 msgid "Limit the maximum battery charge"
 msgstr "限制最大充电水平"
 
-#: ui/GlobalConfig.qml:244
+#: ui/GlobalConfig.qml:258
 #, kde-format
 msgctxt ""
 "@label:spinbox Battery will stop charging when this charge percentage is "
@@ -368,7 +368,7 @@ msgctxt ""
 msgid "&Stop charging at:"
 msgstr "高于此电量时停止充电(&S)："
 
-#: ui/GlobalConfig.qml:295
+#: ui/GlobalConfig.qml:312
 #, kde-format
 msgctxt ""
 "@label:spinbox Battery will start charging again when this charge percentage "
@@ -376,7 +376,7 @@ msgctxt ""
 msgid "Start charging once &below:"
 msgstr "低于此电量时开始充电(&B)："
 
-#: ui/GlobalConfig.qml:373
+#: ui/GlobalConfig.qml:398
 #, kde-format
 msgctxt "@info:status"
 msgid ""
@@ -384,7 +384,7 @@ msgid ""
 "charging the battery again."
 msgstr "您可能需要断开并重新连接电源才能再次开始充电。"
 
-#: ui/GlobalConfig.qml:384
+#: ui/GlobalConfig.qml:413
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -395,7 +395,7 @@ msgstr ""
 "经常性地完全充满、完全耗尽电池的电量可能会加速电池的老化。限制电池充电的百分"
 "比有助于延长电池的使用寿命。"
 
-#: ui/GlobalConfig.qml:392
+#: ui/GlobalConfig.qml:419
 #, kde-format
 msgctxt ""
 "@title:group Miscellaneous power management settings that didn't fit "
@@ -403,75 +403,75 @@ msgctxt ""
 msgid "Other Settings"
 msgstr "其他设置"
 
-#: ui/GlobalConfig.qml:400
+#: ui/GlobalConfig.qml:422
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "&Media playback:"
 msgstr "媒体播放(&M)："
 
-#: ui/GlobalConfig.qml:401
+#: ui/GlobalConfig.qml:425
 #, kde-format
 msgctxt "@text:checkbox"
 msgid "Pause media players when suspending"
 msgstr "挂起时暂停媒体播放器"
 
-#: ui/GlobalConfig.qml:414
+#: ui/GlobalConfig.qml:438
 #, kde-format
 msgctxt "@label:button"
 msgid "Related pages:"
 msgstr "相关页面："
 
-#: ui/GlobalConfig.qml:431
+#: ui/GlobalConfig.qml:458
 #, kde-format
 msgctxt "@text:button Name of KCM, plus Power Management notification category"
 msgid "Notifications: Power Management"
 msgstr "通知：电源管理"
 
-#: ui/GlobalConfig.qml:433
+#: ui/GlobalConfig.qml:460
 #, kde-format
 msgid "Open \"Notifications\" settings page, \"Power Management\" section"
 msgstr "打开“通知”设置页面的“电源管理”栏目"
 
-#: ui/GlobalConfig.qml:442
+#: ui/GlobalConfig.qml:469
 #, kde-format
 msgctxt "@text:button Name of KCM, plus Power Management shortcut category"
 msgid "Shortcuts: Power Management"
 msgstr "快捷键：电源管理"
 
-#: ui/GlobalConfig.qml:444
+#: ui/GlobalConfig.qml:471
 #, kde-format
 msgid "Open \"Shortcuts\" settings page, \"Power Management\" section"
 msgstr "打开“快捷键”设置页面的“电源管理”栏目"
 
-#: ui/GlobalConfig.qml:451
+#: ui/GlobalConfig.qml:478
 #, kde-format
 msgctxt "@text:button Name of KCM"
 msgid "Screen Locking"
 msgstr "锁屏"
 
-#: ui/GlobalConfig.qml:452
+#: ui/GlobalConfig.qml:479
 #, kde-format
 msgid "Open \"Screen Locking\" settings page"
 msgstr "打开“锁屏”设置页面"
 
-#: ui/GlobalConfig.qml:459
+#: ui/GlobalConfig.qml:486
 #, kde-format
 msgctxt "@text:button Name of KCM"
 msgid "Desktop Session"
 msgstr "桌面会话"
 
-#: ui/GlobalConfig.qml:460
+#: ui/GlobalConfig.qml:487
 #, kde-format
 msgid "Open \"Desktop Session\" settings page"
 msgstr "打开“桌面会话”设置页面"
 
-#: ui/GlobalConfig.qml:467
+#: ui/GlobalConfig.qml:494
 #, kde-format
 msgctxt "@text:button Name of KCM"
 msgid "Activities"
 msgstr "活动"
 
-#: ui/GlobalConfig.qml:468
+#: ui/GlobalConfig.qml:495
 #, kde-format
 msgid "Open \"Activities\" settings page"
 msgstr "打开“活动”设置页面"
@@ -511,13 +511,13 @@ msgctxt ""
 msgid "10%"
 msgstr "10%"
 
-#: ui/ProfileConfig.qml:44
+#: ui/ProfileConfig.qml:40
 #, kde-format
 msgctxt "@title:group"
 msgid "Suspend Session"
 msgstr "挂起会话"
 
-#: ui/ProfileConfig.qml:59
+#: ui/ProfileConfig.qml:50
 #, kde-format
 msgctxt "@info:status"
 msgid ""
@@ -525,7 +525,7 @@ msgid ""
 "unsupported on your system. Please select a different one."
 msgstr "您之前配置的空闲时执行的操作现已不支持此系统。请选择其他操作。"
 
-#: ui/ProfileConfig.qml:66
+#: ui/ProfileConfig.qml:59
 #, kde-format
 msgctxt ""
 "@label:combobox Suspend action such as sleep/hibernate to perform when the "
@@ -533,47 +533,47 @@ msgctxt ""
 msgid "When &inactive:"
 msgstr "空闲时(&I)："
 
-#: ui/ProfileConfig.qml:75
+#: ui/ProfileConfig.qml:70
 #, kde-format
 msgctxt "@accessible:name:combobox"
 msgid "Action to perform when the system is idle"
 msgstr "系统空闲时执行的操作"
 
-#: ui/ProfileConfig.qml:106
+#: ui/ProfileConfig.qml:101
 #, kde-format
 msgctxt "@option:combobox"
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
 msgstr[0] "空闲 %1 秒后"
 
-#: ui/ProfileConfig.qml:108
+#: ui/ProfileConfig.qml:103
 #, kde-format
 msgctxt "@option:combobox"
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
 msgstr[0] "空闲 %1 分钟后"
 
-#: ui/ProfileConfig.qml:121 ui/ProfileConfig.qml:416 ui/ProfileConfig.qml:557
-#: ui/ProfileConfig.qml:870
+#: ui/ProfileConfig.qml:116 ui/ProfileConfig.qml:433 ui/ProfileConfig.qml:580
+#: ui/ProfileConfig.qml:905
 #, kde-format
 msgctxt ""
 "@option:combobox Choose a custom value outside the list of preset values"
 msgid "Custom…"
 msgstr "自定义…"
 
-#: ui/ProfileConfig.qml:167
+#: ui/ProfileConfig.qml:165
 #, kde-format
 msgctxt "@info:status"
 msgid "Disabling automatic suspend will result in higher energy consumption."
 msgstr "禁用自动挂起将导致能耗增加。"
 
-#: ui/ProfileConfig.qml:169
+#: ui/ProfileConfig.qml:167
 #, kde-format
 msgctxt "@info:status A long duration until suspend/shutdown"
 msgid "A long duration will result in higher energy consumption."
 msgstr "挂起前等待时间越长，能耗越高。"
 
-#: ui/ProfileConfig.qml:181
+#: ui/ProfileConfig.qml:182
 #, kde-format
 msgctxt "@info:status"
 msgid ""
@@ -581,7 +581,7 @@ msgid ""
 "pressed is now unsupported on your system. Please select a different one."
 msgstr "您之前配置的电源键按下时操作现已不支持此系统。请选择其他操作。"
 
-#: ui/ProfileConfig.qml:188
+#: ui/ProfileConfig.qml:189
 #, kde-format
 msgctxt ""
 "@label:combobox Suspend action such as sleep/hibernate to perform when the "
@@ -589,13 +589,13 @@ msgctxt ""
 msgid "When &power button pressed:"
 msgstr "电源键按下时(&P)："
 
-#: ui/ProfileConfig.qml:190
+#: ui/ProfileConfig.qml:195
 #, kde-format
 msgctxt "@accessible:name:combobox"
 msgid "Action to perform when the power button is pressed"
 msgstr "按下电源按钮时执行的操作"
 
-#: ui/ProfileConfig.qml:220
+#: ui/ProfileConfig.qml:227
 #, kde-format
 msgctxt "@info:status"
 msgid ""
@@ -603,7 +603,7 @@ msgid ""
 "unsupported on your system. Please select a different one."
 msgstr "您之前配置的笔记本合盖操作现已不支持此系统。请选择其他操作。"
 
-#: ui/ProfileConfig.qml:227
+#: ui/ProfileConfig.qml:234
 #, kde-format
 msgctxt ""
 "@label:combobox Suspend action such as sleep/hibernate to perform when the "
@@ -611,13 +611,13 @@ msgctxt ""
 msgid "When laptop &lid closed:"
 msgstr "笔记本合盖时(&L)："
 
-#: ui/ProfileConfig.qml:229
+#: ui/ProfileConfig.qml:240
 #, kde-format
 msgctxt "@accessible:name:combobox"
 msgid "Action to perform when the laptop lid is closed"
 msgstr "笔记本合盖时执行的操作"
 
-#: ui/ProfileConfig.qml:258
+#: ui/ProfileConfig.qml:272
 #, kde-format
 msgctxt ""
 "@text:checkbox Trigger laptop lid action even when an external monitor is "
@@ -625,12 +625,12 @@ msgctxt ""
 msgid "Even when an external monitor is connected"
 msgstr "外接显示器时仍然执行"
 
-#: ui/ProfileConfig.qml:260
+#: ui/ProfileConfig.qml:274
 #, kde-format
 msgid "Perform laptop lid action even when an external monitor is connected"
 msgstr "外接显示器时仍然执行笔记本合盖操作"
 
-#: ui/ProfileConfig.qml:278
+#: ui/ProfileConfig.qml:294
 #, kde-format
 msgctxt "@info:status"
 msgid ""
@@ -638,64 +638,64 @@ msgid ""
 "system. Please select a different one."
 msgstr "您之前配置的睡眠模式现已不支持此系统。请选择其他操作。"
 
-#: ui/ProfileConfig.qml:285
+#: ui/ProfileConfig.qml:301
 #, kde-format
 msgctxt ""
 "@label:combobox Sleep mode selection - suspend to memory, disk or both"
 msgid "When sleeping, enter:"
 msgstr "睡眠方式："
 
-#: ui/ProfileConfig.qml:287
+#: ui/ProfileConfig.qml:307
 #, kde-format
 msgctxt "@accessible:name:combobox"
 msgid "When sleeping, enter this power-save mode"
 msgstr "睡眠时进入此省电模式"
 
-#: ui/ProfileConfig.qml:336
+#: ui/ProfileConfig.qml:353
 #, kde-format
 msgctxt "@title:group"
 msgid "Display and Brightness"
 msgstr "显示器和亮度"
 
-#: ui/ProfileConfig.qml:346
+#: ui/ProfileConfig.qml:357
 #, kde-format
 msgctxt "@label:slider Brightness level"
 msgid "Change scr&een brightness:"
 msgstr "更改屏幕亮度(&E)："
 
-#: ui/ProfileConfig.qml:393
+#: ui/ProfileConfig.qml:405
 #, kde-format
 msgctxt "@label:combobox Dim screen after X minutes"
 msgid "Di&m automatically:"
 msgstr "自动降低亮度(&M)："
 
-#: ui/ProfileConfig.qml:395
+#: ui/ProfileConfig.qml:412
 #, kde-format
 msgctxt "@label:spinbox Dim screen after X minutes"
 msgid "Di&m automatically after:"
 msgstr "自动降低亮度(&M)："
 
-#: ui/ProfileConfig.qml:400
+#: ui/ProfileConfig.qml:417
 #, kde-format
 msgctxt "@option:combobox"
 msgid "%1 second"
 msgid_plural "%1 seconds"
 msgstr[0] "空闲 %1 秒后"
 
-#: ui/ProfileConfig.qml:402
+#: ui/ProfileConfig.qml:419
 #, kde-format
 msgctxt "@option:combobox"
 msgid "%1 minute"
 msgid_plural "%1 minutes"
 msgstr[0] "空闲 %1 分钟后"
 
-#: ui/ProfileConfig.qml:409
+#: ui/ProfileConfig.qml:426
 #, kde-format
 msgctxt "@option:combobox Dim screen automatically"
 msgid "Never"
 msgstr "从不"
 
-#: ui/ProfileConfig.qml:461
+#: ui/ProfileConfig.qml:481
 #, kde-format
 msgctxt "@info:status"
 msgid ""
@@ -703,39 +703,39 @@ msgid ""
 msgstr ""
 "屏幕将不会自动降低亮度。因为在当前配置下，屏幕会在自动降低亮度之前自动关闭。"
 
-#: ui/ProfileConfig.qml:466
+#: ui/ProfileConfig.qml:486
 #, kde-format
 msgctxt "@label:combobox After X minutes"
 msgid "&Turn off screen:"
 msgstr "关闭屏幕(&T)："
 
-#: ui/ProfileConfig.qml:478
+#: ui/ProfileConfig.qml:501
 #, kde-format
 msgctxt "@label:spinbox After X minutes"
 msgid "Turn off screen after:"
 msgstr "关闭屏幕等待时间："
 
-#: ui/ProfileConfig.qml:482
+#: ui/ProfileConfig.qml:505
 #, kde-format
 msgctxt "@option:combobox Turn off screen (caution: watch for string length)"
 msgid "%1 second"
 msgid_plural "%1 seconds"
 msgstr[0] "空闲 %1 秒后"
 
-#: ui/ProfileConfig.qml:484
+#: ui/ProfileConfig.qml:507
 #, kde-format
 msgctxt "@option:combobox Turn off screen (caution: watch for string length)"
 msgid "%1 minute"
 msgid_plural "%1 minutes"
 msgstr[0] "空闲 %1 分钟后"
 
-#: ui/ProfileConfig.qml:491
+#: ui/ProfileConfig.qml:514
 #, kde-format
 msgctxt "@option:combobox Turn off screen (caution: watch for string length)"
 msgid "Never"
 msgstr "从不"
 
-#: ui/ProfileConfig.qml:498
+#: ui/ProfileConfig.qml:521
 #, kde-format
 msgctxt ""
 "@option:combobox Choose a custom value outside the list of preset values "
@@ -743,27 +743,27 @@ msgctxt ""
 msgid "Custom…"
 msgstr "自定义…"
 
-#: ui/ProfileConfig.qml:537
+#: ui/ProfileConfig.qml:560
 #, kde-format
 msgctxt "@label:spinbox After X minutes"
 msgid "When locked, turn off screen after:"
 msgstr "锁屏后关闭屏幕等待时间："
 
-#: ui/ProfileConfig.qml:541
+#: ui/ProfileConfig.qml:564
 #, kde-format
 msgctxt "@option:combobox Turn off screen (caution: watch for string length)"
 msgid "When locked: %1 second"
 msgid_plural "When locked: %1 seconds"
 msgstr[0] "锁屏 %1 秒后"
 
-#: ui/ProfileConfig.qml:543
+#: ui/ProfileConfig.qml:566
 #, kde-format
 msgctxt "@option:combobox Turn off screen (caution: watch for string length)"
 msgid "When locked: %1 minute"
 msgid_plural "When locked: %1 minutes"
 msgstr[0] "锁屏 %1 分钟后"
 
-#: ui/ProfileConfig.qml:550
+#: ui/ProfileConfig.qml:573
 #, kde-format
 msgctxt ""
 "@option:combobox Turn off screen after X minutes regardless of lock screen "
@@ -771,25 +771,25 @@ msgctxt ""
 msgid "When locked and unlocked"
 msgstr "锁屏和解锁时"
 
-#: ui/ProfileConfig.qml:552
+#: ui/ProfileConfig.qml:575
 #, kde-format
 msgctxt "@option:combobox Turn off screen (caution: watch for string length)"
 msgid "When locked: Immediately"
 msgstr "锁屏时：立即关闭"
 
-#: ui/ProfileConfig.qml:591
+#: ui/ProfileConfig.qml:615
 #, kde-format
 msgctxt "@label:slider Brightness level"
 msgid "Change key&board brightness:"
 msgstr "更改键盘亮度(&B)："
 
-#: ui/ProfileConfig.qml:639
+#: ui/ProfileConfig.qml:663
 #, kde-format
 msgctxt "@title:group"
 msgid "Other Settings"
 msgstr "其他设置"
 
-#: ui/ProfileConfig.qml:647
+#: ui/ProfileConfig.qml:669
 #, kde-format
 msgctxt ""
 "@label:combobox Power Save, Balanced or Performance profile - same options "
@@ -797,7 +797,7 @@ msgctxt ""
 msgid "Switch to po&wer profile:"
 msgstr "切换到此电源方案(&W)："
 
-#: ui/ProfileConfig.qml:651
+#: ui/ProfileConfig.qml:677
 #, kde-format
 msgctxt ""
 "@accessible:name:combobox Power Save, Balanced or Performance profile - same "
@@ -805,13 +805,13 @@ msgctxt ""
 msgid "Switch to power profile"
 msgstr "切换到指定的电源管理方案"
 
-#: ui/ProfileConfig.qml:678
+#: ui/ProfileConfig.qml:703
 #, kde-format
 msgctxt "@label:button"
 msgid "Run command or script:"
 msgstr "运行命令或者脚本："
 
-#: ui/ProfileConfig.qml:688
+#: ui/ProfileConfig.qml:716
 #, kde-format
 msgctxt ""
 "@text:button Determine what will trigger a command or script to run in this "
@@ -819,13 +819,13 @@ msgctxt ""
 msgid "Choose run conditions"
 msgstr "选择运行条件"
 
-#: ui/ProfileConfig.qml:690
+#: ui/ProfileConfig.qml:718
 #, kde-format
 msgctxt "@accessible:name:button"
 msgid "Choose run conditions for command or script"
 msgstr "选择命令或者脚本的运行条件"
 
-#: ui/ProfileConfig.qml:710
+#: ui/ProfileConfig.qml:738
 #, kde-format
 msgctxt ""
 "@text:action:menu Command or script to run for power state (On AC Power, On "
@@ -833,7 +833,7 @@ msgctxt ""
 msgid "When entering \"%1\" state"
 msgstr "进入“%1”状态时"
 
-#: ui/ProfileConfig.qml:728
+#: ui/ProfileConfig.qml:756
 #, kde-format
 msgctxt ""
 "@text:action:menu Command or script to run for power state (On AC Power, On "
@@ -841,13 +841,13 @@ msgctxt ""
 msgid "When exiting \"%1\" state"
 msgstr "退出“%1”状态时"
 
-#: ui/ProfileConfig.qml:746
+#: ui/ProfileConfig.qml:774
 #, kde-format
 msgctxt "@text:action:menu Command or script to run"
 msgid "When inactive"
 msgstr "空闲时"
 
-#: ui/ProfileConfig.qml:769
+#: ui/ProfileConfig.qml:797
 #, kde-format
 msgctxt ""
 "@label:textfield Command or script to run for power state (On AC Power, On "
@@ -855,13 +855,13 @@ msgctxt ""
 msgid "When e&ntering \"%1\" state:"
 msgstr "进入“%1”状态时(&N)："
 
-#: ui/ProfileConfig.qml:773
+#: ui/ProfileConfig.qml:804
 #, kde-format
 msgctxt "@label:textfield for power state (On AC Power, On Battery, ...)"
 msgid "Command or script when entering \"%1\" state"
 msgstr "进入“%1”状态时运行的命令或者脚本"
 
-#: ui/ProfileConfig.qml:804
+#: ui/ProfileConfig.qml:834
 #, kde-format
 msgctxt ""
 "@label:textfield Command or script to run for power state (On AC Power, On "
@@ -869,45 +869,45 @@ msgctxt ""
 msgid "When e&xiting \"%1\" state:"
 msgstr "退出“%1”状态时(&X)："
 
-#: ui/ProfileConfig.qml:808
+#: ui/ProfileConfig.qml:841
 #, kde-format
 msgctxt "@label:textfield for power state (On AC Power, On Battery, ...)"
 msgid "Command or script when exiting \"%1\" state"
 msgstr "退出“%1”状态时运行的命令或者脚本"
 
-#: ui/ProfileConfig.qml:837
-#, kde-format
-msgctxt "@accessible:name:spinbox"
-msgid "Duration of inactivity before the command or script runs"
-msgstr "命令或者脚本运行前的空闲等待时长"
-
-#: ui/ProfileConfig.qml:843
+#: ui/ProfileConfig.qml:871
 #, kde-format
 msgctxt "@label:textfield Command or script to run"
 msgid "When i&nactive:"
 msgstr "空闲时(&N)："
 
-#: ui/ProfileConfig.qml:846
+#: ui/ProfileConfig.qml:877
+#, kde-format
+msgctxt "@accessible:name:spinbox"
+msgid "Duration of inactivity before the command or script runs"
+msgstr "命令或者脚本运行前的空闲等待时长"
+
+#: ui/ProfileConfig.qml:881
 #, kde-format
 msgctxt "@label:spinbox After X minutes"
 msgid "Run command or script after:"
 msgstr "空闲一段时间后运行命令或者脚本："
 
-#: ui/ProfileConfig.qml:855
+#: ui/ProfileConfig.qml:890
 #, kde-format
 msgctxt "@option:combobox"
 msgid "Run after %1 second"
 msgid_plural "Run after %1 seconds"
 msgstr[0] "空闲 %1 秒后运行"
 
-#: ui/ProfileConfig.qml:857
+#: ui/ProfileConfig.qml:892
 #, kde-format
 msgctxt "@option:combobox"
 msgid "Run after %1 minute"
 msgid_plural "Run after %1 minutes"
 msgstr[0] "空闲 %1 分钟后运行"
 
-#: ui/ProfileConfig.qml:899
+#: ui/ProfileConfig.qml:937
 #, kde-format
 msgctxt "@accessible:name:textfield"
 msgid "Command or script when inactive"

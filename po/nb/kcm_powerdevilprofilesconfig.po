@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: powerdevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-06 00:48+0000\n"
+"POT-Creation-Date: 2026-12-03 15:44+0000\n"
 "PO-Revision-Date: 2025-04-04 09:51+0200\n"
 "Last-Translator: Martin Hansen <mh306602@gmail.com>\n"
 "Language-Team: Norwegian Bokmål <l10n-no@nuug.no>\n"
@@ -257,26 +257,26 @@ msgctxt ""
 msgid "10%"
 msgstr "10 %"
 
-#: ui/GlobalConfig.qml:59
+#: ui/GlobalConfig.qml:60
 #, kde-format
 msgctxt "@title:group"
 msgid "Battery Levels"
 msgstr "Batterinivå"
 
-#: ui/GlobalConfig.qml:67
+#: ui/GlobalConfig.qml:66
 #, kde-format
 msgctxt ""
 "@label:spinbox Low battery level percentage for the main power supply battery"
 msgid "&Low level:"
 msgstr "&Lavt nivå:"
 
-#: ui/GlobalConfig.qml:75
+#: ui/GlobalConfig.qml:76
 #, kde-format
 msgctxt "@accessible:name:spinbox"
 msgid "Low battery level"
 msgstr "Lavt batterinivå"
 
-#: ui/GlobalConfig.qml:100
+#: ui/GlobalConfig.qml:101
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -286,7 +286,7 @@ msgstr ""
 "Batteriet regnes for å være på lavt nivå når det når dette nivået. "
 "Innstillingene for lavt batterinivå blir da automatisk brukte."
 
-#: ui/GlobalConfig.qml:107
+#: ui/GlobalConfig.qml:109
 #, kde-format
 msgctxt ""
 "@label:spinbox Critical battery level percentage for the main power supply "
@@ -294,13 +294,13 @@ msgctxt ""
 msgid "Cr&itical level:"
 msgstr "&Kritisk batterinivå:"
 
-#: ui/GlobalConfig.qml:115
+#: ui/GlobalConfig.qml:119
 #, kde-format
 msgctxt "@accessible:name:spinbox"
 msgid "Critical battery level"
 msgstr "Kritisk batterinivå"
 
-#: ui/GlobalConfig.qml:140
+#: ui/GlobalConfig.qml:144
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -312,7 +312,7 @@ msgstr ""
 "kort visning av en advarsel vil systemet automatisk gå i dvalemodus eller "
 "slås av, avhengig av innstillingene for kritisk batterinivå."
 
-#: ui/GlobalConfig.qml:149
+#: ui/GlobalConfig.qml:156
 #, kde-format
 msgctxt "@info:status"
 msgid ""
@@ -322,7 +322,7 @@ msgstr ""
 "Handlingen du tidligere har valgt for kritisk lavt batterinivå, er ikke "
 "lenger støttet. Velg en ny handling."
 
-#: ui/GlobalConfig.qml:156
+#: ui/GlobalConfig.qml:163
 #, kde-format
 msgctxt ""
 "@label:combobox Power action such as sleep/hibernate that will be executed "
@@ -330,25 +330,25 @@ msgctxt ""
 msgid "A&t critical level:"
 msgstr "Ved &kritisk lavt batterinivå:"
 
-#: ui/GlobalConfig.qml:158
+#: ui/GlobalConfig.qml:169
 #, kde-format
 msgctxt "@accessible:name:combobox"
 msgid "Action performed at critical battery level"
 msgstr "Handling som skal utføres ved kritisk lavt batterinivå"
 
-#: ui/GlobalConfig.qml:183
+#: ui/GlobalConfig.qml:194
 #, kde-format
 msgctxt "@label:spinbox Low battery level percentage for peripheral devices"
 msgid "Low level for peripheral d&evices:"
 msgstr "Lavt batterinivå for tilkoblede &enheter:"
 
-#: ui/GlobalConfig.qml:191
+#: ui/GlobalConfig.qml:204
 #, kde-format
 msgctxt "@accessible:name:spinbox"
 msgid "Low battery level for peripheral devices"
 msgstr "Lavt batterinivå for tilkoblede enheter"
 
-#: ui/GlobalConfig.qml:216
+#: ui/GlobalConfig.qml:229
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -356,25 +356,25 @@ msgid ""
 "reaches this level."
 msgstr "Batteriet regnes for å være på lavt nivå når det når dette nivået."
 
-#: ui/GlobalConfig.qml:224
+#: ui/GlobalConfig.qml:238
 #, kde-format
 msgctxt "@title:group"
 msgid "Charge Limit"
 msgstr "Ladegrense"
 
-#: ui/GlobalConfig.qml:235
+#: ui/GlobalConfig.qml:242
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "&Battery protection:"
 msgstr "&Batterivern:"
 
-#: ui/GlobalConfig.qml:236
+#: ui/GlobalConfig.qml:250
 #, kde-format
 msgctxt "@text:checkbox"
 msgid "Limit the maximum battery charge"
 msgstr "Avgrense høyeste batterilading"
 
-#: ui/GlobalConfig.qml:244
+#: ui/GlobalConfig.qml:258
 #, kde-format
 msgctxt ""
 "@label:spinbox Battery will stop charging when this charge percentage is "
@@ -382,7 +382,7 @@ msgctxt ""
 msgid "&Stop charging at:"
 msgstr "&Stopp lading når nivået er over:"
 
-#: ui/GlobalConfig.qml:295
+#: ui/GlobalConfig.qml:312
 #, kde-format
 msgctxt ""
 "@label:spinbox Battery will start charging again when this charge percentage "
@@ -390,7 +390,7 @@ msgctxt ""
 msgid "Start charging once &below:"
 msgstr "Start lading når nivået er &under:"
 
-#: ui/GlobalConfig.qml:373
+#: ui/GlobalConfig.qml:398
 #, kde-format
 msgctxt "@info:status"
 msgid ""
@@ -400,7 +400,7 @@ msgstr ""
 "Det kan være du må koble fra og til strømkilden for at batteriet skal "
 "startes på nytt."
 
-#: ui/GlobalConfig.qml:384
+#: ui/GlobalConfig.qml:413
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -412,7 +412,7 @@ msgstr ""
 "det miste ladekapasiteten raskere. Hvis du passer på at batteriet aldri "
 "lades over et hvisst nivå, kan det hjelpe til å opprettholde kapasiteten."
 
-#: ui/GlobalConfig.qml:392
+#: ui/GlobalConfig.qml:419
 #, kde-format
 msgctxt ""
 "@title:group Miscellaneous power management settings that didn't fit "
@@ -420,75 +420,75 @@ msgctxt ""
 msgid "Other Settings"
 msgstr "Andre innstillinger"
 
-#: ui/GlobalConfig.qml:400
+#: ui/GlobalConfig.qml:422
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "&Media playback:"
 msgstr "&Medieavspilling:"
 
-#: ui/GlobalConfig.qml:401
+#: ui/GlobalConfig.qml:425
 #, kde-format
 msgctxt "@text:checkbox"
 msgid "Pause media players when suspending"
 msgstr "Sett mediespillere på pause ved hvile-/dvalemodus"
 
-#: ui/GlobalConfig.qml:414
+#: ui/GlobalConfig.qml:438
 #, kde-format
 msgctxt "@label:button"
 msgid "Related pages:"
 msgstr "Tilhørende sider:"
 
-#: ui/GlobalConfig.qml:431
+#: ui/GlobalConfig.qml:458
 #, kde-format
 msgctxt "@text:button Name of KCM, plus Power Management notification category"
 msgid "Notifications: Power Management"
 msgstr "Varslinger: Strømstyring"
 
-#: ui/GlobalConfig.qml:433
+#: ui/GlobalConfig.qml:460
 #, kde-format
 msgid "Open \"Notifications\" settings page, \"Power Management\" section"
 msgstr "Åpne kategorien «Strømstyring» i «Varslinger»-innstillingene"
 
-#: ui/GlobalConfig.qml:442
+#: ui/GlobalConfig.qml:469
 #, kde-format
 msgctxt "@text:button Name of KCM, plus Power Management shortcut category"
 msgid "Shortcuts: Power Management"
 msgstr "Snarveier: Strømstyring"
 
-#: ui/GlobalConfig.qml:444
+#: ui/GlobalConfig.qml:471
 #, kde-format
 msgid "Open \"Shortcuts\" settings page, \"Power Management\" section"
 msgstr "Åpne kategorien «Strømstyring» i «Snarveier»-innstillingene"
 
-#: ui/GlobalConfig.qml:451
+#: ui/GlobalConfig.qml:478
 #, kde-format
 msgctxt "@text:button Name of KCM"
 msgid "Screen Locking"
 msgstr "Skjermlåsing"
 
-#: ui/GlobalConfig.qml:452
+#: ui/GlobalConfig.qml:479
 #, kde-format
 msgid "Open \"Screen Locking\" settings page"
 msgstr "Åpne «Skjermlåsing»-innstillingene"
 
-#: ui/GlobalConfig.qml:459
+#: ui/GlobalConfig.qml:486
 #, kde-format
 msgctxt "@text:button Name of KCM"
 msgid "Desktop Session"
 msgstr "Skrivebordsøkt"
 
-#: ui/GlobalConfig.qml:460
+#: ui/GlobalConfig.qml:487
 #, kde-format
 msgid "Open \"Desktop Session\" settings page"
 msgstr "Åpne «Skrivebordsøkt»-innstillingene"
 
-#: ui/GlobalConfig.qml:467
+#: ui/GlobalConfig.qml:494
 #, kde-format
 msgctxt "@text:button Name of KCM"
 msgid "Activities"
 msgstr "Aktiviteter"
 
-#: ui/GlobalConfig.qml:468
+#: ui/GlobalConfig.qml:495
 #, kde-format
 msgid "Open \"Activities\" settings page"
 msgstr "Åpne «Aktiviteter»-innstillingene"
@@ -530,13 +530,13 @@ msgctxt ""
 msgid "10%"
 msgstr "10 %"
 
-#: ui/ProfileConfig.qml:44
+#: ui/ProfileConfig.qml:40
 #, kde-format
 msgctxt "@title:group"
 msgid "Suspend Session"
 msgstr "Lås økt"
 
-#: ui/ProfileConfig.qml:59
+#: ui/ProfileConfig.qml:50
 #, kde-format
 msgctxt "@info:status"
 msgid ""
@@ -546,7 +546,7 @@ msgstr ""
 "Handlingen du tidligere har valgt for periode med inaktivitet, er ikke "
 "lenger støttet. Velg en ny handling."
 
-#: ui/ProfileConfig.qml:66
+#: ui/ProfileConfig.qml:59
 #, kde-format
 msgctxt ""
 "@label:combobox Suspend action such as sleep/hibernate to perform when the "
@@ -554,13 +554,13 @@ msgctxt ""
 msgid "When &inactive:"
 msgstr "Når &inaktiv:"
 
-#: ui/ProfileConfig.qml:75
+#: ui/ProfileConfig.qml:70
 #, kde-format
 msgctxt "@accessible:name:combobox"
 msgid "Action to perform when the system is idle"
 msgstr "Handling som skal utføres etter periode uten aktivitet"
 
-#: ui/ProfileConfig.qml:106
+#: ui/ProfileConfig.qml:101
 #, kde-format
 msgctxt "@option:combobox"
 msgid "After %1 second"
@@ -568,7 +568,7 @@ msgid_plural "After %1 seconds"
 msgstr[0] "Etter %1 sekund"
 msgstr[1] "Etter %1 sekunder"
 
-#: ui/ProfileConfig.qml:108
+#: ui/ProfileConfig.qml:103
 #, kde-format
 msgctxt "@option:combobox"
 msgid "After %1 minute"
@@ -576,28 +576,28 @@ msgid_plural "After %1 minutes"
 msgstr[0] "Etter %1 minutt"
 msgstr[1] "Etter %1 minutter"
 
-#: ui/ProfileConfig.qml:121 ui/ProfileConfig.qml:416 ui/ProfileConfig.qml:557
-#: ui/ProfileConfig.qml:870
+#: ui/ProfileConfig.qml:116 ui/ProfileConfig.qml:433 ui/ProfileConfig.qml:580
+#: ui/ProfileConfig.qml:905
 #, kde-format
 msgctxt ""
 "@option:combobox Choose a custom value outside the list of preset values"
 msgid "Custom…"
 msgstr "Tilpasset …"
 
-#: ui/ProfileConfig.qml:167
+#: ui/ProfileConfig.qml:165
 #, kde-format
 msgctxt "@info:status"
 msgid "Disabling automatic suspend will result in higher energy consumption."
 msgstr ""
 "Avslåing av automatisk ventemodus vil resultere i høyere energiforbruk."
 
-#: ui/ProfileConfig.qml:169
+#: ui/ProfileConfig.qml:167
 #, kde-format
 msgctxt "@info:status A long duration until suspend/shutdown"
 msgid "A long duration will result in higher energy consumption."
 msgstr "En lang tidsgrense vil resultere i høyere energiforbruk."
 
-#: ui/ProfileConfig.qml:181
+#: ui/ProfileConfig.qml:182
 #, kde-format
 msgctxt "@info:status"
 msgid ""
@@ -607,7 +607,7 @@ msgstr ""
 "Handlingen du tidligere har valgt for kjøring når på/av-knappen trykkes inn, "
 "er ikke lenger støttet. Velg en ny handling."
 
-#: ui/ProfileConfig.qml:188
+#: ui/ProfileConfig.qml:189
 #, kde-format
 msgctxt ""
 "@label:combobox Suspend action such as sleep/hibernate to perform when the "
@@ -615,13 +615,13 @@ msgctxt ""
 msgid "When &power button pressed:"
 msgstr "Ved trykk på &på/av-knappen:"
 
-#: ui/ProfileConfig.qml:190
+#: ui/ProfileConfig.qml:195
 #, kde-format
 msgctxt "@accessible:name:combobox"
 msgid "Action to perform when the power button is pressed"
 msgstr "Handling som skal utføres når på/av-knappen trykkes inn"
 
-#: ui/ProfileConfig.qml:220
+#: ui/ProfileConfig.qml:227
 #, kde-format
 msgctxt "@info:status"
 msgid ""
@@ -631,7 +631,7 @@ msgstr ""
 "Handlingen du tidligere har valgt for når lokket lukkes, er ikke lenger "
 "støttet. Velg en ny handling."
 
-#: ui/ProfileConfig.qml:227
+#: ui/ProfileConfig.qml:234
 #, kde-format
 msgctxt ""
 "@label:combobox Suspend action such as sleep/hibernate to perform when the "
@@ -639,13 +639,13 @@ msgctxt ""
 msgid "When laptop &lid closed:"
 msgstr "Når lokket &lukkes:"
 
-#: ui/ProfileConfig.qml:229
+#: ui/ProfileConfig.qml:240
 #, kde-format
 msgctxt "@accessible:name:combobox"
 msgid "Action to perform when the laptop lid is closed"
 msgstr "Handling som skal utføres når lokket lukkes"
 
-#: ui/ProfileConfig.qml:258
+#: ui/ProfileConfig.qml:272
 #, kde-format
 msgctxt ""
 "@text:checkbox Trigger laptop lid action even when an external monitor is "
@@ -653,13 +653,13 @@ msgctxt ""
 msgid "Even when an external monitor is connected"
 msgstr "Selv om en ekstern skjerm er koblet til"
 
-#: ui/ProfileConfig.qml:260
+#: ui/ProfileConfig.qml:274
 #, kde-format
 msgid "Perform laptop lid action even when an external monitor is connected"
 msgstr ""
 "Utfør handlingen ved lukking av lokk selv om en ekstern skjerm er koblet til"
 
-#: ui/ProfileConfig.qml:278
+#: ui/ProfileConfig.qml:294
 #, kde-format
 msgctxt "@info:status"
 msgid ""
@@ -669,44 +669,44 @@ msgstr ""
 "Hvilemodusen du tidligere har valgt, er ikke lenger støttet. Velg en ny "
 "modus."
 
-#: ui/ProfileConfig.qml:285
+#: ui/ProfileConfig.qml:301
 #, kde-format
 msgctxt ""
 "@label:combobox Sleep mode selection - suspend to memory, disk or both"
 msgid "When sleeping, enter:"
 msgstr "Ved ventemodus, gå i:"
 
-#: ui/ProfileConfig.qml:287
+#: ui/ProfileConfig.qml:307
 #, kde-format
 msgctxt "@accessible:name:combobox"
 msgid "When sleeping, enter this power-save mode"
 msgstr "Ved hvilemodus, gå i denne strømsparingsmodusen"
 
-#: ui/ProfileConfig.qml:336
+#: ui/ProfileConfig.qml:353
 #, kde-format
 msgctxt "@title:group"
 msgid "Display and Brightness"
 msgstr "Skjerm og lysstyrke"
 
-#: ui/ProfileConfig.qml:346
+#: ui/ProfileConfig.qml:357
 #, kde-format
 msgctxt "@label:slider Brightness level"
 msgid "Change scr&een brightness:"
 msgstr "Endre &lysstyrken på skjermen:"
 
-#: ui/ProfileConfig.qml:393
+#: ui/ProfileConfig.qml:405
 #, kde-format
 msgctxt "@label:combobox Dim screen after X minutes"
 msgid "Di&m automatically:"
 msgstr "De&mp automatisk:"
 
-#: ui/ProfileConfig.qml:395
+#: ui/ProfileConfig.qml:412
 #, kde-format
 msgctxt "@label:spinbox Dim screen after X minutes"
 msgid "Di&m automatically after:"
 msgstr "De&mp automatisk etter:"
 
-#: ui/ProfileConfig.qml:400
+#: ui/ProfileConfig.qml:417
 #, kde-format
 msgctxt "@option:combobox"
 msgid "%1 second"
@@ -714,7 +714,7 @@ msgid_plural "%1 seconds"
 msgstr[0] "%1 sekund"
 msgstr[1] "%1 sekunder"
 
-#: ui/ProfileConfig.qml:402
+#: ui/ProfileConfig.qml:419
 #, kde-format
 msgctxt "@option:combobox"
 msgid "%1 minute"
@@ -722,32 +722,32 @@ msgid_plural "%1 minutes"
 msgstr[0] "%1 minutt"
 msgstr[1] "%1 minutter"
 
-#: ui/ProfileConfig.qml:409
+#: ui/ProfileConfig.qml:426
 #, kde-format
 msgctxt "@option:combobox Dim screen automatically"
 msgid "Never"
 msgstr "Aldri"
 
-#: ui/ProfileConfig.qml:461
+#: ui/ProfileConfig.qml:481
 #, kde-format
 msgctxt "@info:status"
 msgid ""
 "The screen will not be dimmed because it is configured to turn off sooner."
 msgstr "Skjermen blir ikke dempet, da den er satt opp til å slås av tidligere."
 
-#: ui/ProfileConfig.qml:466
+#: ui/ProfileConfig.qml:486
 #, kde-format
 msgctxt "@label:combobox After X minutes"
 msgid "&Turn off screen:"
 msgstr "Slå &av skjermen:"
 
-#: ui/ProfileConfig.qml:478
+#: ui/ProfileConfig.qml:501
 #, kde-format
 msgctxt "@label:spinbox After X minutes"
 msgid "Turn off screen after:"
 msgstr "Slå av skjermen etter:"
 
-#: ui/ProfileConfig.qml:482
+#: ui/ProfileConfig.qml:505
 #, kde-format
 msgctxt "@option:combobox Turn off screen (caution: watch for string length)"
 msgid "%1 second"
@@ -755,7 +755,7 @@ msgid_plural "%1 seconds"
 msgstr[0] "%1 sekund"
 msgstr[1] "%1 sekunder"
 
-#: ui/ProfileConfig.qml:484
+#: ui/ProfileConfig.qml:507
 #, kde-format
 msgctxt "@option:combobox Turn off screen (caution: watch for string length)"
 msgid "%1 minute"
@@ -763,13 +763,13 @@ msgid_plural "%1 minutes"
 msgstr[0] "%1 minutt"
 msgstr[1] "%1 minutter"
 
-#: ui/ProfileConfig.qml:491
+#: ui/ProfileConfig.qml:514
 #, kde-format
 msgctxt "@option:combobox Turn off screen (caution: watch for string length)"
 msgid "Never"
 msgstr "Aldri"
 
-#: ui/ProfileConfig.qml:498
+#: ui/ProfileConfig.qml:521
 #, kde-format
 msgctxt ""
 "@option:combobox Choose a custom value outside the list of preset values "
@@ -777,13 +777,13 @@ msgctxt ""
 msgid "Custom…"
 msgstr "Tilpasset …"
 
-#: ui/ProfileConfig.qml:537
+#: ui/ProfileConfig.qml:560
 #, kde-format
 msgctxt "@label:spinbox After X minutes"
 msgid "When locked, turn off screen after:"
 msgstr "Når låst, slå av skjermen etter:"
 
-#: ui/ProfileConfig.qml:541
+#: ui/ProfileConfig.qml:564
 #, kde-format
 msgctxt "@option:combobox Turn off screen (caution: watch for string length)"
 msgid "When locked: %1 second"
@@ -791,7 +791,7 @@ msgid_plural "When locked: %1 seconds"
 msgstr[0] "Når låst: %1 sekund"
 msgstr[1] "Når låst: %1 sekunder"
 
-#: ui/ProfileConfig.qml:543
+#: ui/ProfileConfig.qml:566
 #, kde-format
 msgctxt "@option:combobox Turn off screen (caution: watch for string length)"
 msgid "When locked: %1 minute"
@@ -799,7 +799,7 @@ msgid_plural "When locked: %1 minutes"
 msgstr[0] "Når låst: %1 minutt"
 msgstr[1] "Når låst: %1 minutter"
 
-#: ui/ProfileConfig.qml:550
+#: ui/ProfileConfig.qml:573
 #, kde-format
 msgctxt ""
 "@option:combobox Turn off screen after X minutes regardless of lock screen "
@@ -807,25 +807,25 @@ msgctxt ""
 msgid "When locked and unlocked"
 msgstr "Når låst eller ulåst"
 
-#: ui/ProfileConfig.qml:552
+#: ui/ProfileConfig.qml:575
 #, kde-format
 msgctxt "@option:combobox Turn off screen (caution: watch for string length)"
 msgid "When locked: Immediately"
 msgstr "Når låst: med en gang"
 
-#: ui/ProfileConfig.qml:591
+#: ui/ProfileConfig.qml:615
 #, kde-format
 msgctxt "@label:slider Brightness level"
 msgid "Change key&board brightness:"
 msgstr "Endre &tastaturlysstyrke:"
 
-#: ui/ProfileConfig.qml:639
+#: ui/ProfileConfig.qml:663
 #, kde-format
 msgctxt "@title:group"
 msgid "Other Settings"
 msgstr "Andre innstillinger"
 
-#: ui/ProfileConfig.qml:647
+#: ui/ProfileConfig.qml:669
 #, kde-format
 msgctxt ""
 "@label:combobox Power Save, Balanced or Performance profile - same options "
@@ -833,7 +833,7 @@ msgctxt ""
 msgid "Switch to po&wer profile:"
 msgstr "Bytt til strøm&profil:"
 
-#: ui/ProfileConfig.qml:651
+#: ui/ProfileConfig.qml:677
 #, kde-format
 msgctxt ""
 "@accessible:name:combobox Power Save, Balanced or Performance profile - same "
@@ -841,13 +841,13 @@ msgctxt ""
 msgid "Switch to power profile"
 msgstr "Bytt til strømprofil"
 
-#: ui/ProfileConfig.qml:678
+#: ui/ProfileConfig.qml:703
 #, kde-format
 msgctxt "@label:button"
 msgid "Run command or script:"
 msgstr "Kjør kommando eller skript:"
 
-#: ui/ProfileConfig.qml:688
+#: ui/ProfileConfig.qml:716
 #, kde-format
 msgctxt ""
 "@text:button Determine what will trigger a command or script to run in this "
@@ -855,13 +855,13 @@ msgctxt ""
 msgid "Choose run conditions"
 msgstr "Velg kjørevilkår"
 
-#: ui/ProfileConfig.qml:690
+#: ui/ProfileConfig.qml:718
 #, kde-format
 msgctxt "@accessible:name:button"
 msgid "Choose run conditions for command or script"
 msgstr "Velg kjørevilkår for kommando eller skript"
 
-#: ui/ProfileConfig.qml:710
+#: ui/ProfileConfig.qml:738
 #, kde-format
 msgctxt ""
 "@text:action:menu Command or script to run for power state (On AC Power, On "
@@ -869,7 +869,7 @@ msgctxt ""
 msgid "When entering \"%1\" state"
 msgstr "Når maskinen går inn i «%1»-tilstand"
 
-#: ui/ProfileConfig.qml:728
+#: ui/ProfileConfig.qml:756
 #, kde-format
 msgctxt ""
 "@text:action:menu Command or script to run for power state (On AC Power, On "
@@ -877,13 +877,13 @@ msgctxt ""
 msgid "When exiting \"%1\" state"
 msgstr "Når maskinen går ut av «%1»-tilstand"
 
-#: ui/ProfileConfig.qml:746
+#: ui/ProfileConfig.qml:774
 #, kde-format
 msgctxt "@text:action:menu Command or script to run"
 msgid "When inactive"
 msgstr "Ved inaktivitet"
 
-#: ui/ProfileConfig.qml:769
+#: ui/ProfileConfig.qml:797
 #, kde-format
 msgctxt ""
 "@label:textfield Command or script to run for power state (On AC Power, On "
@@ -891,13 +891,13 @@ msgctxt ""
 msgid "When e&ntering \"%1\" state:"
 msgstr "Når maskinen &går inn i «%1»-tilstand:"
 
-#: ui/ProfileConfig.qml:773
+#: ui/ProfileConfig.qml:804
 #, kde-format
 msgctxt "@label:textfield for power state (On AC Power, On Battery, ...)"
 msgid "Command or script when entering \"%1\" state"
 msgstr "Kommando eller skript når du går inn i «%1»-tilstand"
 
-#: ui/ProfileConfig.qml:804
+#: ui/ProfileConfig.qml:834
 #, kde-format
 msgctxt ""
 "@label:textfield Command or script to run for power state (On AC Power, On "
@@ -905,31 +905,31 @@ msgctxt ""
 msgid "When e&xiting \"%1\" state:"
 msgstr "Når du går ut av «%1»-tilstand:"
 
-#: ui/ProfileConfig.qml:808
+#: ui/ProfileConfig.qml:841
 #, kde-format
 msgctxt "@label:textfield for power state (On AC Power, On Battery, ...)"
 msgid "Command or script when exiting \"%1\" state"
 msgstr "Kommando eller skript når du går ut av «%1»-tilstand"
 
-#: ui/ProfileConfig.qml:837
-#, kde-format
-msgctxt "@accessible:name:spinbox"
-msgid "Duration of inactivity before the command or script runs"
-msgstr "Varighet for inaktivitet før kommando eller skript kjører"
-
-#: ui/ProfileConfig.qml:843
+#: ui/ProfileConfig.qml:871
 #, kde-format
 msgctxt "@label:textfield Command or script to run"
 msgid "When i&nactive:"
 msgstr "Når i&naktiv:"
 
-#: ui/ProfileConfig.qml:846
+#: ui/ProfileConfig.qml:877
+#, kde-format
+msgctxt "@accessible:name:spinbox"
+msgid "Duration of inactivity before the command or script runs"
+msgstr "Varighet for inaktivitet før kommando eller skript kjører"
+
+#: ui/ProfileConfig.qml:881
 #, kde-format
 msgctxt "@label:spinbox After X minutes"
 msgid "Run command or script after:"
 msgstr "Kjør kommando eller skript etter:"
 
-#: ui/ProfileConfig.qml:855
+#: ui/ProfileConfig.qml:890
 #, kde-format
 msgctxt "@option:combobox"
 msgid "Run after %1 second"
@@ -937,7 +937,7 @@ msgid_plural "Run after %1 seconds"
 msgstr[0] "Kjør etter %1 sekund"
 msgstr[1] "Kjør etter %1 sekunder"
 
-#: ui/ProfileConfig.qml:857
+#: ui/ProfileConfig.qml:892
 #, kde-format
 msgctxt "@option:combobox"
 msgid "Run after %1 minute"
@@ -945,7 +945,7 @@ msgid_plural "Run after %1 minutes"
 msgstr[0] "Kjør etter %1 minutt"
 msgstr[1] "Kjør etter %1 minutter"
 
-#: ui/ProfileConfig.qml:899
+#: ui/ProfileConfig.qml:937
 #, kde-format
 msgctxt "@accessible:name:textfield"
 msgid "Command or script when inactive"

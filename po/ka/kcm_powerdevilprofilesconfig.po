@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: powerdevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-06 00:48+0000\n"
+"POT-Creation-Date: 2026-12-03 15:44+0000\n"
 "PO-Revision-Date: 2025-11-19 05:17+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -254,26 +254,26 @@ msgctxt ""
 msgid "10%"
 msgstr "10%"
 
-#: ui/GlobalConfig.qml:59
+#: ui/GlobalConfig.qml:60
 #, kde-format
 msgctxt "@title:group"
 msgid "Battery Levels"
 msgstr "ელემენტის დონეები"
 
-#: ui/GlobalConfig.qml:67
+#: ui/GlobalConfig.qml:66
 #, kde-format
 msgctxt ""
 "@label:spinbox Low battery level percentage for the main power supply battery"
 msgid "&Low level:"
 msgstr "&მუხტის დაბალი დონე:"
 
-#: ui/GlobalConfig.qml:75
+#: ui/GlobalConfig.qml:76
 #, kde-format
 msgctxt "@accessible:name:spinbox"
 msgid "Low battery level"
 msgstr "ელემენტის მუხტის დაბალი დონე"
 
-#: ui/GlobalConfig.qml:100
+#: ui/GlobalConfig.qml:101
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -283,7 +283,7 @@ msgstr ""
 "ელემენტის მუხტი ჩაითვლება დაბლად, როცა ის ამ დონეზე ჩამოვა. ელემენტის "
 "ჩვეულებრივი პარამეტრების მაგიერ დამჯდარი ელემენტის პარამეტრებს გამოვიყენებ."
 
-#: ui/GlobalConfig.qml:107
+#: ui/GlobalConfig.qml:109
 #, kde-format
 msgctxt ""
 "@label:spinbox Critical battery level percentage for the main power supply "
@@ -291,13 +291,13 @@ msgctxt ""
 msgid "Cr&itical level:"
 msgstr "&კრიტიკული დონე:"
 
-#: ui/GlobalConfig.qml:115
+#: ui/GlobalConfig.qml:119
 #, kde-format
 msgctxt "@accessible:name:spinbox"
 msgid "Critical battery level"
 msgstr "ელემენტის მუხტის კრიტიკული დონე"
 
-#: ui/GlobalConfig.qml:140
+#: ui/GlobalConfig.qml:144
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -309,7 +309,7 @@ msgstr ""
 "გაფრთხილების შემდეგ სისტემა ავტომატურად დაიძინებს ან გამოირთვება იმაზე "
 "დამოკიდებულებით, რა გაქვთ არჩეული კრიტიკული ელემენტის დონის ქმედებაში."
 
-#: ui/GlobalConfig.qml:149
+#: ui/GlobalConfig.qml:156
 #, kde-format
 msgctxt "@info:status"
 msgid ""
@@ -319,7 +319,7 @@ msgstr ""
 "ქმედება, რომელიც ადრე დააყენეთ ელემენტის კრიტიკული დონისთვის, ახლა თქვენს "
 "სისტემაზე მხარდაუჭერელია. აირჩიეთ სხვა ქმედება."
 
-#: ui/GlobalConfig.qml:156
+#: ui/GlobalConfig.qml:163
 #, kde-format
 msgctxt ""
 "@label:combobox Power action such as sleep/hibernate that will be executed "
@@ -327,25 +327,25 @@ msgctxt ""
 msgid "A&t critical level:"
 msgstr "&კრიტიკული დონისას:"
 
-#: ui/GlobalConfig.qml:158
+#: ui/GlobalConfig.qml:169
 #, kde-format
 msgctxt "@accessible:name:combobox"
 msgid "Action performed at critical battery level"
 msgstr "ელემენტის მუხტის კრიტიკულ დონემდე დაცემისას შესრულებული ქმედება"
 
-#: ui/GlobalConfig.qml:183
+#: ui/GlobalConfig.qml:194
 #, kde-format
 msgctxt "@label:spinbox Low battery level percentage for peripheral devices"
 msgid "Low level for peripheral d&evices:"
 msgstr "მუხტის დაბალი დონე პერიფერიული &მოწყობილობებისათვის:"
 
-#: ui/GlobalConfig.qml:191
+#: ui/GlobalConfig.qml:204
 #, kde-format
 msgctxt "@accessible:name:spinbox"
 msgid "Low battery level for peripheral devices"
 msgstr "მუხტის დაბალი დონე პერიფერიული მოწყობილობებისათვის"
 
-#: ui/GlobalConfig.qml:216
+#: ui/GlobalConfig.qml:229
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -355,25 +355,25 @@ msgstr ""
 "პერიფერიული მოწყობილობის ელემენტის დონე ჩაითვლება დაბლად, როცა ის ამ დონეზე "
 "ჩამოვა."
 
-#: ui/GlobalConfig.qml:224
+#: ui/GlobalConfig.qml:238
 #, kde-format
 msgctxt "@title:group"
 msgid "Charge Limit"
 msgstr "დატენვის ლიმიტი"
 
-#: ui/GlobalConfig.qml:235
+#: ui/GlobalConfig.qml:242
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "&Battery protection:"
 msgstr "&ელემენტის დაცვა:"
 
-#: ui/GlobalConfig.qml:236
+#: ui/GlobalConfig.qml:250
 #, kde-format
 msgctxt "@text:checkbox"
 msgid "Limit the maximum battery charge"
 msgstr "ელემენტის მაქსიმალური დატენვის დაყენება"
 
-#: ui/GlobalConfig.qml:244
+#: ui/GlobalConfig.qml:258
 #, kde-format
 msgctxt ""
 "@label:spinbox Battery will stop charging when this charge percentage is "
@@ -381,7 +381,7 @@ msgctxt ""
 msgid "&Stop charging at:"
 msgstr "&დატენვის შეჩერება მუხტის დონისას:"
 
-#: ui/GlobalConfig.qml:295
+#: ui/GlobalConfig.qml:312
 #, kde-format
 msgctxt ""
 "@label:spinbox Battery will start charging again when this charge percentage "
@@ -389,7 +389,7 @@ msgctxt ""
 msgid "Start charging once &below:"
 msgstr "დატენვა დაიწყება, როცა მუხტი მითითებულ დონეზე და&ბლა ჩამოვა:"
 
-#: ui/GlobalConfig.qml:373
+#: ui/GlobalConfig.qml:398
 #, kde-format
 msgctxt "@info:status"
 msgid ""
@@ -399,7 +399,7 @@ msgstr ""
 "თქვენ შეიძლება მოგიწიოთ ენერგიის წყაროს გათიშვა და ხელახლა დაკავშირება, რომ "
 "კვლავ დაიწყოთ ელემენტის დამუხტვა."
 
-#: ui/GlobalConfig.qml:384
+#: ui/GlobalConfig.qml:413
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -411,7 +411,7 @@ msgstr ""
 "ელემენტის სიცოცხლის დრო შეამციროს. მაქსიმალური ელემენტის მუხტის კონტროლით, "
 "შეგუძლიათ, ელემენტის სიცოცხლის დრო საგრძნობლად გაზარდოთ."
 
-#: ui/GlobalConfig.qml:392
+#: ui/GlobalConfig.qml:419
 #, kde-format
 msgctxt ""
 "@title:group Miscellaneous power management settings that didn't fit "
@@ -419,75 +419,75 @@ msgctxt ""
 msgid "Other Settings"
 msgstr "სხვა პარამეტრები"
 
-#: ui/GlobalConfig.qml:400
+#: ui/GlobalConfig.qml:422
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "&Media playback:"
 msgstr "&მედიის დაკვრა:"
 
-#: ui/GlobalConfig.qml:401
+#: ui/GlobalConfig.qml:425
 #, kde-format
 msgctxt "@text:checkbox"
 msgid "Pause media players when suspending"
 msgstr "ძილისთვის მომზადებისას მედიის დამკვირებელის შეჩერება"
 
-#: ui/GlobalConfig.qml:414
+#: ui/GlobalConfig.qml:438
 #, kde-format
 msgctxt "@label:button"
 msgid "Related pages:"
 msgstr "მსგავსი გვერდები:"
 
-#: ui/GlobalConfig.qml:431
+#: ui/GlobalConfig.qml:458
 #, kde-format
 msgctxt "@text:button Name of KCM, plus Power Management notification category"
 msgid "Notifications: Power Management"
 msgstr "გაფრთხილებები: კვების მართვა"
 
-#: ui/GlobalConfig.qml:433
+#: ui/GlobalConfig.qml:460
 #, kde-format
 msgid "Open \"Notifications\" settings page, \"Power Management\" section"
 msgstr "გახსენით \"გაფრთხილების\" მორგების გვერდი, \"კვების მართვის\" სექცია"
 
-#: ui/GlobalConfig.qml:442
+#: ui/GlobalConfig.qml:469
 #, kde-format
 msgctxt "@text:button Name of KCM, plus Power Management shortcut category"
 msgid "Shortcuts: Power Management"
 msgstr "მალსახმობები: კვების მართვა"
 
-#: ui/GlobalConfig.qml:444
+#: ui/GlobalConfig.qml:471
 #, kde-format
 msgid "Open \"Shortcuts\" settings page, \"Power Management\" section"
 msgstr "გახსენით \"მალსახმობების\" მორგების გვერდი, \"კვების მართვის\" სექცია"
 
-#: ui/GlobalConfig.qml:451
+#: ui/GlobalConfig.qml:478
 #, kde-format
 msgctxt "@text:button Name of KCM"
 msgid "Screen Locking"
 msgstr "ეკრანის დაბლოკვა"
 
-#: ui/GlobalConfig.qml:452
+#: ui/GlobalConfig.qml:479
 #, kde-format
 msgid "Open \"Screen Locking\" settings page"
 msgstr "\"ეკრანის დაბლოკვის\" მორგების გვერდის გახსნა"
 
-#: ui/GlobalConfig.qml:459
+#: ui/GlobalConfig.qml:486
 #, kde-format
 msgctxt "@text:button Name of KCM"
 msgid "Desktop Session"
 msgstr "სამუშაო მაგიდის სესია"
 
-#: ui/GlobalConfig.qml:460
+#: ui/GlobalConfig.qml:487
 #, kde-format
 msgid "Open \"Desktop Session\" settings page"
 msgstr "\"სამუშაო მაგიდის სესიის\" მორგების გვერდის გახსნა"
 
-#: ui/GlobalConfig.qml:467
+#: ui/GlobalConfig.qml:494
 #, kde-format
 msgctxt "@text:button Name of KCM"
 msgid "Activities"
 msgstr "ქმედებები"
 
-#: ui/GlobalConfig.qml:468
+#: ui/GlobalConfig.qml:495
 #, kde-format
 msgid "Open \"Activities\" settings page"
 msgstr "\"ქმედებების\" მორგების გვერდის გახსნა"
@@ -527,13 +527,13 @@ msgctxt ""
 msgid "10%"
 msgstr "10%"
 
-#: ui/ProfileConfig.qml:44
+#: ui/ProfileConfig.qml:40
 #, kde-format
 msgctxt "@title:group"
 msgid "Suspend Session"
 msgstr "სესიის შეჩერება"
 
-#: ui/ProfileConfig.qml:59
+#: ui/ProfileConfig.qml:50
 #, kde-format
 msgctxt "@info:status"
 msgid ""
@@ -543,7 +543,7 @@ msgstr ""
 "ქმედება, რომელიც ადრე მოირგეთ, რომ მოხდეს არააქტიურობის დროს, თქვენს "
 "სისტემაზე მხარდაჭერილი აღარაა. აირჩიეთ სხვა ქმედება."
 
-#: ui/ProfileConfig.qml:66
+#: ui/ProfileConfig.qml:59
 #, kde-format
 msgctxt ""
 "@label:combobox Suspend action such as sleep/hibernate to perform when the "
@@ -551,13 +551,13 @@ msgctxt ""
 msgid "When &inactive:"
 msgstr "როცა &არააქტიურია:"
 
-#: ui/ProfileConfig.qml:75
+#: ui/ProfileConfig.qml:70
 #, kde-format
 msgctxt "@accessible:name:combobox"
 msgid "Action to perform when the system is idle"
 msgstr "ქმედება, რომელიც შესრულდება, როცა სისტემა უქმადაა"
 
-#: ui/ProfileConfig.qml:106
+#: ui/ProfileConfig.qml:101
 #, kde-format
 msgctxt "@option:combobox"
 msgid "After %1 second"
@@ -565,7 +565,7 @@ msgid_plural "After %1 seconds"
 msgstr[0] "%1 წამის შემდეგ"
 msgstr[1] "%1 წამის შემდეგ"
 
-#: ui/ProfileConfig.qml:108
+#: ui/ProfileConfig.qml:103
 #, kde-format
 msgctxt "@option:combobox"
 msgid "After %1 minute"
@@ -573,28 +573,28 @@ msgid_plural "After %1 minutes"
 msgstr[0] "%1 წუთის შემდეგ"
 msgstr[1] "%1 წუთის შემდეგ"
 
-#: ui/ProfileConfig.qml:121 ui/ProfileConfig.qml:416 ui/ProfileConfig.qml:557
-#: ui/ProfileConfig.qml:870
+#: ui/ProfileConfig.qml:116 ui/ProfileConfig.qml:433 ui/ProfileConfig.qml:580
+#: ui/ProfileConfig.qml:905
 #, kde-format
 msgctxt ""
 "@option:combobox Choose a custom value outside the list of preset values"
 msgid "Custom…"
 msgstr "ხელით…"
 
-#: ui/ProfileConfig.qml:167
+#: ui/ProfileConfig.qml:165
 #, kde-format
 msgctxt "@info:status"
 msgid "Disabling automatic suspend will result in higher energy consumption."
 msgstr ""
 "ავტომატური ძილის გათიშვამ, შეიძლება, უფრო მეტი ენერგიის ხარჯვამდე მიგიყვანოთ."
 
-#: ui/ProfileConfig.qml:169
+#: ui/ProfileConfig.qml:167
 #, kde-format
 msgctxt "@info:status A long duration until suspend/shutdown"
 msgid "A long duration will result in higher energy consumption."
 msgstr "დიდი ხანგრძლივობა უფრო მეტი ენერგიის ხარჯვას გამოიწვევს."
 
-#: ui/ProfileConfig.qml:181
+#: ui/ProfileConfig.qml:182
 #, kde-format
 msgctxt "@info:status"
 msgid ""
@@ -604,7 +604,7 @@ msgstr ""
 "ქმედება, რომელიც ადრე ჩართვის ღილაკის დაჭერისთვის დააყენეთ, თქვენს სისტემაზე "
 "მხარდაჭერილი აღარაა. აირჩიეთ სხვა ქმედება."
 
-#: ui/ProfileConfig.qml:188
+#: ui/ProfileConfig.qml:189
 #, kde-format
 msgctxt ""
 "@label:combobox Suspend action such as sleep/hibernate to perform when the "
@@ -612,13 +612,13 @@ msgctxt ""
 msgid "When &power button pressed:"
 msgstr "როცა &კვების ღილაკს დააწვებით:"
 
-#: ui/ProfileConfig.qml:190
+#: ui/ProfileConfig.qml:195
 #, kde-format
 msgctxt "@accessible:name:combobox"
 msgid "Action to perform when the power button is pressed"
 msgstr "ქმედება რომელის შესრულდება, როცა ჩართვის ღილაკს დააწვებით"
 
-#: ui/ProfileConfig.qml:220
+#: ui/ProfileConfig.qml:227
 #, kde-format
 msgctxt "@info:status"
 msgid ""
@@ -628,7 +628,7 @@ msgstr ""
 "ქმედება, რომელიც ადრე ნოუთბუქის დახურვისას შესასრულებლად დააყენეთ, თქვენს "
 "სისტემაზე მხარდაჭერილი აღარაა. აირჩიეთ სხვა ქმედება."
 
-#: ui/ProfileConfig.qml:227
+#: ui/ProfileConfig.qml:234
 #, kde-format
 msgctxt ""
 "@label:combobox Suspend action such as sleep/hibernate to perform when the "
@@ -636,13 +636,13 @@ msgctxt ""
 msgid "When laptop &lid closed:"
 msgstr "როცა ლეპტოპს &დახურავთ:"
 
-#: ui/ProfileConfig.qml:229
+#: ui/ProfileConfig.qml:240
 #, kde-format
 msgctxt "@accessible:name:combobox"
 msgid "Action to perform when the laptop lid is closed"
 msgstr "ქმედება, როცა ლეპტოპს დახურავთ"
 
-#: ui/ProfileConfig.qml:258
+#: ui/ProfileConfig.qml:272
 #, kde-format
 msgctxt ""
 "@text:checkbox Trigger laptop lid action even when an external monitor is "
@@ -650,13 +650,13 @@ msgctxt ""
 msgid "Even when an external monitor is connected"
 msgstr "მაშინაც კი, როცა გარე ეკრანია მიერთებული"
 
-#: ui/ProfileConfig.qml:260
+#: ui/ProfileConfig.qml:274
 #, kde-format
 msgid "Perform laptop lid action even when an external monitor is connected"
 msgstr ""
 "ლეპტოპის დახურვის ქმედების შესრულება მაშინაც კი, როცა გარე ეკრანია მიერთებული"
 
-#: ui/ProfileConfig.qml:278
+#: ui/ProfileConfig.qml:294
 #, kde-format
 msgctxt "@info:status"
 msgid ""
@@ -666,44 +666,44 @@ msgstr ""
 "ძილის რეჟიმი, რომელიც ადრე მოირგეთ, თქვენს სისტემაზე მხარდაჭერილი აღარაა. "
 "აირჩიეთ სხვა რეჟიმი."
 
-#: ui/ProfileConfig.qml:285
+#: ui/ProfileConfig.qml:301
 #, kde-format
 msgctxt ""
 "@label:combobox Sleep mode selection - suspend to memory, disk or both"
 msgid "When sleeping, enter:"
 msgstr "ძილისას, გადასვლა:"
 
-#: ui/ProfileConfig.qml:287
+#: ui/ProfileConfig.qml:307
 #, kde-format
 msgctxt "@accessible:name:combobox"
 msgid "When sleeping, enter this power-save mode"
 msgstr "ძილისას, გადასვლა ამ ენერგის დაზოგვის რეჟიმზე"
 
-#: ui/ProfileConfig.qml:336
+#: ui/ProfileConfig.qml:353
 #, kde-format
 msgctxt "@title:group"
 msgid "Display and Brightness"
 msgstr "ეკრანი და სიკაშკაშე"
 
-#: ui/ProfileConfig.qml:346
+#: ui/ProfileConfig.qml:357
 #, kde-format
 msgctxt "@label:slider Brightness level"
 msgid "Change scr&een brightness:"
 msgstr "&ეკრანის სიკაშკაშის შეცვლა:"
 
-#: ui/ProfileConfig.qml:393
+#: ui/ProfileConfig.qml:405
 #, kde-format
 msgctxt "@label:combobox Dim screen after X minutes"
 msgid "Di&m automatically:"
 msgstr "&ავტომატური მინავლება:"
 
-#: ui/ProfileConfig.qml:395
+#: ui/ProfileConfig.qml:412
 #, kde-format
 msgctxt "@label:spinbox Dim screen after X minutes"
 msgid "Di&m automatically after:"
 msgstr "&ავტომატური მინავლება:"
 
-#: ui/ProfileConfig.qml:400
+#: ui/ProfileConfig.qml:417
 #, kde-format
 msgctxt "@option:combobox"
 msgid "%1 second"
@@ -711,7 +711,7 @@ msgid_plural "%1 seconds"
 msgstr[0] "%1 წამი"
 msgstr[1] "%1 წამი"
 
-#: ui/ProfileConfig.qml:402
+#: ui/ProfileConfig.qml:419
 #, kde-format
 msgctxt "@option:combobox"
 msgid "%1 minute"
@@ -719,32 +719,32 @@ msgid_plural "%1 minutes"
 msgstr[0] "%1 წუთი"
 msgstr[1] "%1 წუთი"
 
-#: ui/ProfileConfig.qml:409
+#: ui/ProfileConfig.qml:426
 #, kde-format
 msgctxt "@option:combobox Dim screen automatically"
 msgid "Never"
 msgstr "არასდროს"
 
-#: ui/ProfileConfig.qml:461
+#: ui/ProfileConfig.qml:481
 #, kde-format
 msgctxt "@info:status"
 msgid ""
 "The screen will not be dimmed because it is configured to turn off sooner."
 msgstr "ეკრანი არ გამუქდება, რადგან ის უფრო მალე გამოირთვება."
 
-#: ui/ProfileConfig.qml:466
+#: ui/ProfileConfig.qml:486
 #, kde-format
 msgctxt "@label:combobox After X minutes"
 msgid "&Turn off screen:"
 msgstr "&ეკრანის გამორთვა:"
 
-#: ui/ProfileConfig.qml:478
+#: ui/ProfileConfig.qml:501
 #, kde-format
 msgctxt "@label:spinbox After X minutes"
 msgid "Turn off screen after:"
 msgstr "&ეკრანის გამორთვა:"
 
-#: ui/ProfileConfig.qml:482
+#: ui/ProfileConfig.qml:505
 #, kde-format
 msgctxt "@option:combobox Turn off screen (caution: watch for string length)"
 msgid "%1 second"
@@ -752,7 +752,7 @@ msgid_plural "%1 seconds"
 msgstr[0] "%1 წამი"
 msgstr[1] "%1 წამი"
 
-#: ui/ProfileConfig.qml:484
+#: ui/ProfileConfig.qml:507
 #, kde-format
 msgctxt "@option:combobox Turn off screen (caution: watch for string length)"
 msgid "%1 minute"
@@ -760,13 +760,13 @@ msgid_plural "%1 minutes"
 msgstr[0] "%1 წუთი"
 msgstr[1] "%1 წუთი"
 
-#: ui/ProfileConfig.qml:491
+#: ui/ProfileConfig.qml:514
 #, kde-format
 msgctxt "@option:combobox Turn off screen (caution: watch for string length)"
 msgid "Never"
 msgstr "არასდროს"
 
-#: ui/ProfileConfig.qml:498
+#: ui/ProfileConfig.qml:521
 #, kde-format
 msgctxt ""
 "@option:combobox Choose a custom value outside the list of preset values "
@@ -774,13 +774,13 @@ msgctxt ""
 msgid "Custom…"
 msgstr "ხელით…"
 
-#: ui/ProfileConfig.qml:537
+#: ui/ProfileConfig.qml:560
 #, kde-format
 msgctxt "@label:spinbox After X minutes"
 msgid "When locked, turn off screen after:"
 msgstr "&როცა ჩაკეტილია, ეკრანის გამორთვა:"
 
-#: ui/ProfileConfig.qml:541
+#: ui/ProfileConfig.qml:564
 #, kde-format
 msgctxt "@option:combobox Turn off screen (caution: watch for string length)"
 msgid "When locked: %1 second"
@@ -788,7 +788,7 @@ msgid_plural "When locked: %1 seconds"
 msgstr[0] "როცა დაბლოკილია: %1 წამი"
 msgstr[1] "როცა დაბლოკილია: %1 წამი"
 
-#: ui/ProfileConfig.qml:543
+#: ui/ProfileConfig.qml:566
 #, kde-format
 msgctxt "@option:combobox Turn off screen (caution: watch for string length)"
 msgid "When locked: %1 minute"
@@ -796,7 +796,7 @@ msgid_plural "When locked: %1 minutes"
 msgstr[0] "როცა დაბლოკილია: %1 წთ"
 msgstr[1] "როცა დაბლოკილია: %1 წთ"
 
-#: ui/ProfileConfig.qml:550
+#: ui/ProfileConfig.qml:573
 #, kde-format
 msgctxt ""
 "@option:combobox Turn off screen after X minutes regardless of lock screen "
@@ -804,25 +804,25 @@ msgctxt ""
 msgid "When locked and unlocked"
 msgstr "როცა დაბლოკილია და განბლოკილია"
 
-#: ui/ProfileConfig.qml:552
+#: ui/ProfileConfig.qml:575
 #, kde-format
 msgctxt "@option:combobox Turn off screen (caution: watch for string length)"
 msgid "When locked: Immediately"
 msgstr "როცა დაბლოკილია: დაუყოვნებლივ"
 
-#: ui/ProfileConfig.qml:591
+#: ui/ProfileConfig.qml:615
 #, kde-format
 msgctxt "@label:slider Brightness level"
 msgid "Change key&board brightness:"
 msgstr "კლავიატურის &სიკაშკაშის შეცვლა:"
 
-#: ui/ProfileConfig.qml:639
+#: ui/ProfileConfig.qml:663
 #, kde-format
 msgctxt "@title:group"
 msgid "Other Settings"
 msgstr "სხვა პარამეტრები"
 
-#: ui/ProfileConfig.qml:647
+#: ui/ProfileConfig.qml:669
 #, kde-format
 msgctxt ""
 "@label:combobox Power Save, Balanced or Performance profile - same options "
@@ -830,7 +830,7 @@ msgctxt ""
 msgid "Switch to po&wer profile:"
 msgstr "გადართვა &კვების პროფილზე:"
 
-#: ui/ProfileConfig.qml:651
+#: ui/ProfileConfig.qml:677
 #, kde-format
 msgctxt ""
 "@accessible:name:combobox Power Save, Balanced or Performance profile - same "
@@ -838,13 +838,13 @@ msgctxt ""
 msgid "Switch to power profile"
 msgstr "გადართვა კვების პროფილზე"
 
-#: ui/ProfileConfig.qml:678
+#: ui/ProfileConfig.qml:703
 #, kde-format
 msgctxt "@label:button"
 msgid "Run command or script:"
 msgstr "ბრძანების ან სკრიპტის გაშვება:"
 
-#: ui/ProfileConfig.qml:688
+#: ui/ProfileConfig.qml:716
 #, kde-format
 msgctxt ""
 "@text:button Determine what will trigger a command or script to run in this "
@@ -852,13 +852,13 @@ msgctxt ""
 msgid "Choose run conditions"
 msgstr "აირჩიეთ გაშვების პირობები"
 
-#: ui/ProfileConfig.qml:690
+#: ui/ProfileConfig.qml:718
 #, kde-format
 msgctxt "@accessible:name:button"
 msgid "Choose run conditions for command or script"
 msgstr "აირჩიეთ სკრიპტის ან ბრძანების გაშვების პირობა"
 
-#: ui/ProfileConfig.qml:710
+#: ui/ProfileConfig.qml:738
 #, kde-format
 msgctxt ""
 "@text:action:menu Command or script to run for power state (On AC Power, On "
@@ -866,7 +866,7 @@ msgctxt ""
 msgid "When entering \"%1\" state"
 msgstr "\"%1\" მდგომარეობაზე გადასვლისას"
 
-#: ui/ProfileConfig.qml:728
+#: ui/ProfileConfig.qml:756
 #, kde-format
 msgctxt ""
 "@text:action:menu Command or script to run for power state (On AC Power, On "
@@ -874,13 +874,13 @@ msgctxt ""
 msgid "When exiting \"%1\" state"
 msgstr "\"%1\" მდგომარეობიდან გამოსვლისას"
 
-#: ui/ProfileConfig.qml:746
+#: ui/ProfileConfig.qml:774
 #, kde-format
 msgctxt "@text:action:menu Command or script to run"
 msgid "When inactive"
 msgstr "როცა არააქტიურია"
 
-#: ui/ProfileConfig.qml:769
+#: ui/ProfileConfig.qml:797
 #, kde-format
 msgctxt ""
 "@label:textfield Command or script to run for power state (On AC Power, On "
@@ -888,13 +888,13 @@ msgctxt ""
 msgid "When e&ntering \"%1\" state:"
 msgstr "\"%1\" მდგომარეობაზე გადასვლისას:"
 
-#: ui/ProfileConfig.qml:773
+#: ui/ProfileConfig.qml:804
 #, kde-format
 msgctxt "@label:textfield for power state (On AC Power, On Battery, ...)"
 msgid "Command or script when entering \"%1\" state"
 msgstr "სკრიპტი ან ბრძანება \"%1\" მდგომარეობაზე გადასვლისას"
 
-#: ui/ProfileConfig.qml:804
+#: ui/ProfileConfig.qml:834
 #, kde-format
 msgctxt ""
 "@label:textfield Command or script to run for power state (On AC Power, On "
@@ -902,31 +902,31 @@ msgctxt ""
 msgid "When e&xiting \"%1\" state:"
 msgstr "\"%1\" მდგომარეობიდან &გამოსვლისას:"
 
-#: ui/ProfileConfig.qml:808
+#: ui/ProfileConfig.qml:841
 #, kde-format
 msgctxt "@label:textfield for power state (On AC Power, On Battery, ...)"
 msgid "Command or script when exiting \"%1\" state"
 msgstr "სკრიპტი ან ბრძანება \"%1\" მდგომარეობიდან გასვლისას"
 
-#: ui/ProfileConfig.qml:837
-#, kde-format
-msgctxt "@accessible:name:spinbox"
-msgid "Duration of inactivity before the command or script runs"
-msgstr "არააქტიურობის პერიოდი, სანამ სკრიპტი ან ბრძანება გაეშვება"
-
-#: ui/ProfileConfig.qml:843
+#: ui/ProfileConfig.qml:871
 #, kde-format
 msgctxt "@label:textfield Command or script to run"
 msgid "When i&nactive:"
 msgstr "როცა ა&რააქტიურია:"
 
-#: ui/ProfileConfig.qml:846
+#: ui/ProfileConfig.qml:877
+#, kde-format
+msgctxt "@accessible:name:spinbox"
+msgid "Duration of inactivity before the command or script runs"
+msgstr "არააქტიურობის პერიოდი, სანამ სკრიპტი ან ბრძანება გაეშვება"
+
+#: ui/ProfileConfig.qml:881
 #, kde-format
 msgctxt "@label:spinbox After X minutes"
 msgid "Run command or script after:"
 msgstr "ბრძანების ან სკრიპტის გაშვება დრის შემდეგ:"
 
-#: ui/ProfileConfig.qml:855
+#: ui/ProfileConfig.qml:890
 #, kde-format
 msgctxt "@option:combobox"
 msgid "Run after %1 second"
@@ -934,7 +934,7 @@ msgid_plural "Run after %1 seconds"
 msgstr[0] "გაშვება %1 წამის შემდეგ"
 msgstr[1] "გაშვება %1 წამის შემდეგ"
 
-#: ui/ProfileConfig.qml:857
+#: ui/ProfileConfig.qml:892
 #, kde-format
 msgctxt "@option:combobox"
 msgid "Run after %1 minute"
@@ -942,7 +942,7 @@ msgid_plural "Run after %1 minutes"
 msgstr[0] "გაშვება %1 წუთის შემდეგ"
 msgstr[1] "გაშვება %1 წუთის შემდეგ"
 
-#: ui/ProfileConfig.qml:899
+#: ui/ProfileConfig.qml:937
 #, kde-format
 msgctxt "@accessible:name:textfield"
 msgid "Command or script when inactive"
