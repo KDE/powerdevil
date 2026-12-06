@@ -50,6 +50,7 @@
         "Description[tr]": "Bir güç yönetimi profili uygulayın",
         "Description[ug]": "توك مەنبە باشقۇرۇش سەپلىمە ھۆججىتىنى قوللىنىدۇ",
         "Description[uk]": "Застосувати профіль керування живленням",
+        "Description[uz]": "Quvvatni boşqariş profilini qöllaş",
         "Description[zh_CN]": "应用电源管理方案",
         "Description[zh_TW]": "套用電源管理設定檔",
         "Icon": "preferences-system-power-management-profile",
@@ -104,6 +105,7 @@
         "Name[tr]": "Güç Yönetimi Profili",
         "Name[ug]": "توك مەنبە باشقۇرۇش سەپلىمە ھۆججىتى",
         "Name[uk]": "Профіль керування живленням",
+        "Name[uz]": "Quvvat boşqaruvi profili",
         "Name[zh_CN]": "电源管理方案",
         "Name[zh_TW]": "電源管理設定檔"
     },

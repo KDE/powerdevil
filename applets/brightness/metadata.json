@@ -51,6 +51,7 @@
                 "Name[tr]": "Sebastian Kügler",
                 "Name[ug]": "Sebastian Kügler",
                 "Name[uk]": "Sebastian Kügler",
+                "Name[uz]": "Sebastian Kügler",
                 "Name[zh_CN]": "Sebastian Kügler",
                 "Name[zh_TW]": "Sebastian Kügler"
             },
@@ -104,6 +105,7 @@
                 "Name[tr]": "Kai Uwe Broulik",
                 "Name[ug]": "Kai Uwe Broulik",
                 "Name[uk]": "Kai Uwe Broulik",
+                "Name[uz]": "Kai Uwe Broulik",
                 "Name[zh_CN]": "Kai Uwe Broulik",
                 "Name[zh_TW]": "Kai Uwe Broulik"
             },
@@ -157,6 +159,7 @@
                 "Name[tr]": "Natalie Clarius",
                 "Name[ug]": "Natalie Clarius",
                 "Name[uk]": "Natalie Clarius",
+                "Name[uz]": "Natalie Clarius",
                 "Name[zh_CN]": "Natalie Clarius",
                 "Name[zh_TW]": "Natalie Clarius"
             }
@@ -212,6 +215,7 @@
         "Description[tr]": "Ekranların veya klavyelerin parlaklığını ve rengini denetleyin",
         "Description[ug]": "ئېكران ۋە ھەرپتاختىنىڭ رەڭ ۋە يورۇقلۇقىنى تىزگىنلەيدۇ",
         "Description[uk]": "Керування яскравістю і кольором екранів та підсвічування клавіатури",
+        "Description[uz]": "Ekran va klaviaturalarning yorqinligi hamda rangini boşqariş",
         "Description[zh_CN]": "控制屏幕和键盘的亮度和颜色",
         "Description[zh_TW]": "控制您的螢幕與鍵盤的亮度及顏色",
         "EnabledByDefault": true,
@@ -263,6 +267,7 @@
         "Name[tr]": "Parlaklık ve Renk",
         "Name[ug]": "يورۇقلۇق ۋە رەڭ",
         "Name[uk]": "Яскравість і колір",
+        "Name[uz]": "Yorqinlik va rang",
         "Name[zh_CN]": "亮度和色彩",
         "Name[zh_TW]": "亮度與顏色",
         "Website": "https://kde.org/plasma-desktop/"

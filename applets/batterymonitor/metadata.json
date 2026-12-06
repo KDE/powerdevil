@@ -51,6 +51,7 @@
                 "Name[tr]": "Sebastian Kügler",
                 "Name[ug]": "Sebastian Kügler",
                 "Name[uk]": "Sebastian Kügler",
+                "Name[uz]": "Sebastian Kügler",
                 "Name[zh_CN]": "Sebastian Kügler",
                 "Name[zh_TW]": "Sebastian Kügler"
             },
@@ -104,6 +105,7 @@
                 "Name[tr]": "Kai Uwe Broulik",
                 "Name[ug]": "Kai Uwe Broulik",
                 "Name[uk]": "Kai Uwe Broulik",
+                "Name[uz]": "Kai Uwe Broulik",
                 "Name[zh_CN]": "Kai Uwe Broulik",
                 "Name[zh_TW]": "Kai Uwe Broulik"
             }
@@ -159,6 +161,7 @@
         "Description[tr]": "Güç yönetimi ayarlarını denetleyin ve pilin güç durumunu görün",
         "Description[ug]": "توكدانىڭىزنىڭ توك مەنبە باشقۇرۇش تەڭشىكى ۋە توك مەنبە ھالىتىنى كۆرسىتىشنى تىزگىنلەيدۇ",
         "Description[uk]": "Керування параметрами керування живленням та перегляд стану заряду акумулятора",
+        "Description[uz]": "Quvvat boşqaruvi parametrlarini sozlaş va batareya holatini köriş",
         "Description[zh_CN]": "控制电源管理设置和查看电池的电量状态",
         "Description[zh_TW]": "控制電源管理設定或查看您的電池的電力狀態",
         "EnabledByDefault": true,
@@ -210,6 +213,7 @@
         "Name[tr]": "Güç ve Pil",
         "Name[ug]": "توك مەنبەسى ۋە توكدان",
         "Name[uk]": "Живлення і акумулятор",
+        "Name[uz]": "Quvvat va batareya",
         "Name[zh_CN]": "电源和电池",
         "Name[zh_TW]": "電源與電池",
         "Website": "https://kde.org/plasma-desktop/"

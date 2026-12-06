@@ -51,6 +51,7 @@
                 "Name[tr]": "Dario Freddi",
                 "Name[ug]": "Dario Freddi",
                 "Name[uk]": "Dario Freddi",
+                "Name[uz]": "Dario Freddi",
                 "Name[zh_CN]": "Dario Freddi",
                 "Name[zh_TW]": "Dario Freddi"
             }
@@ -103,6 +104,7 @@
         "Description[tr]": "Temel güç yönetimi işlemleri",
         "Description[ug]": "ئاساسىي توك مەنبە باشقۇرۇش مەشغۇلاتى",
         "Description[uk]": "Керування базовими операціями з керування живленням",
+        "Description[uz]": "Quvvat boşqaruvining asosiy amallari",
         "Description[zh_CN]": "基本电源管理操作",
         "Description[zh_TW]": "基本的電源管理操作",
         "EnabledByDefault": true,
@@ -157,6 +159,7 @@
         "Name[tr]": "Güç",
         "Name[ug]": "توك مەنبە",
         "Name[uk]": "Живлення",
+        "Name[uz]": "Quvvat",
         "Name[zh_CN]": "电源",
         "Name[zh_TW]": "電源"
     },

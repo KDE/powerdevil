@@ -51,6 +51,7 @@
         "Description[tr]": "Güç yönetimi",
         "Description[ug]": "توك مەنبە باشقۇرۇش",
         "Description[uk]": "Керування живленням",
+        "Description[uz]": "Quvvat boşqaruvi",
         "Description[zh_CN]": "电源管理",
         "Description[zh_TW]": "電源管理",
         "FormFactors": [
@@ -111,6 +112,7 @@
         "Name[tr]": "Güç Yönetimi",
         "Name[ug]": "توك مەنبە باشقۇرۇش",
         "Name[uk]": "Керування живленням",
+        "Name[uz]": "Quvvat boşqaruvi",
         "Name[zh_CN]": "电源管理",
         "Name[zh_TW]": "電源管理"
     },
@@ -160,6 +162,7 @@
     "X-KDE-Keywords[tr]": "sistem,güç,güç yönetimi,enerji,enerji tasarrufu,laptop,dizüstü,pil,batarya,askıya al,derin uyku,parlaklık,performans,başarım,kapat,güç tasarrufu,şarj,dolum,dolma,limit,sınır,şarj sınırı,doldurma sınırı,şarj limiti,doldurma limiti,şarj boşalt,şarj boşalıyor,ekranı karart,uyku,uyut,ekranı kilitle,kilit ekranı,ekranı kapat,kapat,güç düğmesi,düğme,güç düğmeleri,pil düzeyi,pil seviyesi,batarya düzeyi,batarya seviyesi,düşük pil,düşük batarya,düşük seviye,düşük düzey,kritik düzey,kritik seviye,güç bildirimi,tak,çıkar,şarz",
     "X-KDE-Keywords[ug]": "system,power,power management,energy,energy saving,laptop,battery,suspension,AC,suspend,suspending,hibernating,hibernate,brightness,performance,lid,power saving,charging,charge,limit,charge limit,charging limit,discharge,discharging,dim screen,sleep,lock screen,lockscreen,turn screen off,turn off,power button,power buttons,battery levels,low battery,low level,critical level,power notifications,plug,unplug,سىستېما,توك مەنبە,توك مەنبە باشقۇرۇش,ئېنېرگىيە,توك تېجەش,يان كومپيۇتېر,توكدان,ئۆزگىرىشچان توك,ئۈچەك,يورۇقلۇق,توكلاش,چەكلىمە,توكسىزلاش,غۇۋا ئېكران,ئېكراننى غۇۋالاشتۇر,ئۇخلات,قۇلۇپ ئېكران,ئېكران قۇلۇپلا,ئېكراننى ئاچ,ئېكراننى تاقا,توك مەنبە توپچە,توكدان دەرىجىسى,توك ئاز, توك ئىنتايىن ئاز,ئۇقتۇرۇش,چات,ئۈز",
     "X-KDE-Keywords[uk]": "system,power,power management,energy,energy saving,laptop,battery,suspension,AC,suspend,suspending,hibernating,hibernate,brightness,performance,lid,power saving,charging,charge,limit,charge limit,charging limit,discharge,discharging,dim screen,sleep,lock screen,lockscreen,turn screen off,turn off,power button,power buttons,battery levels,low battery,low level,critical level,power notifications,plug,unplug,система,живлення,мережа,струм,керування,енергія,ноутбук,акумулятор,батарея,батареї,присипляння,призупинення,призупинка,яскравість,швидкодія,кришка,кришки,простір,дій,простори,активність,рівні,критичний,заряд,заряджання,межа,межа заряджання,обмеження,розряджання,розрядка,притлумлення,сон,блокування екрана,вимикання екрана,кнопка живлення,кнопки живлення,рівні заряду,низький заряд,низький рівень,критичний рівень,сповіщення про живлення,з'єднання,роз'єднання",
+    "X-KDE-Keywords[uz]": "tizim,quvvat,quvvatni boşqariş,energiya,energiyani tejaş,noutbuk,batareya,kutiş rejimi,tarmoq,uyqu,uyquga ketiş,gibernatsiya,yorqinlik,samaradorlik,qopqoq,quvvatni tejaş,zaryadlaş,zaryad,çeklov,zaryad çeklovi,zaryadsizlaniş,ekranni xiralaştiriş,uyqu,ekranni qulflaş,ekranni öçiriş,quvvat tugmasi,batareya darajalari,past batareya,kritik daraja,quvvat bildirişnomalari,ulaş,uziş",
     "X-KDE-Keywords[zh_CN]": "system,power,power management,energy,energy saving,laptop,battery,suspension,AC,suspend,suspending,hibernating,hibernate,brightness,performance,lid,power saving,charging,charge,limit,charge limit,charging limit,discharge,discharging,dim screen,sleep,lock screen,lockscreen,turn screen off,turn off,power button,power buttons,battery levels,low battery,low level,critical level,power notifications,plug,unplug,xitong,dianyuan,dianyuanguanli,dianliang,jieneng,nengyuan,bijiben,dianchi,guaqi,jiaoliudian,xiumian,liangdu,xingneng,xingnengmoshi,gaizi,shengdian,shengdianmoshi,chongdian,xianzhi,chongdianxianzhi,chongdianyuzhi,fangdian,pingmubianan,shuimian,suoping,guanbipingmu,guanbi,hegai,dianyuananniu,dianliangshuiping,shengyudianliang,didianliang,weijidianliang,jididianliang,dianyuantongzhi,charu,chatou,chazuo,bachu,系统,电源,电源管理,电量,节能,能源,笔记本,电池,挂起,交流电,休眠,亮度,性能,性能模式,盖子,省电,省电模式,充电,限制,充电限制,充电阈值,放电,屏幕变暗,睡眠,锁屏,关闭屏幕,合盖,关闭,电源按钮,电量水平,剩余电量,低电量,危急电量,极低电量,电源通知,插入,插头,插座,拔出",
     "X-KDE-Keywords[zh_TW]": "系統,電源,電源管理,能源,能耗,省電,筆電,筆記型電腦,電池,暫停,市電,休眠,睡眠,亮度,效能,上蓋,充電,限制,充電限制,放電,鎖定螢幕,關閉螢幕,電源按鈕,電量,低電量,電源通知",
     "X-KDE-System-Settings-Parent-Category": "system-administration",

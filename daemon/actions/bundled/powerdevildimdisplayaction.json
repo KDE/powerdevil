@@ -50,6 +50,7 @@
         "Description[tr]": "Zamana bağlı olarak görüntüyü yavaşça karartır",
         "Description[ug]": "مەلۇم ۋاقىتتا ئېكراننى تەدرىجىي غۇۋالاشتۇرىدۇ",
         "Description[uk]": "Поступове зменшення яскравості дисплея з часом",
+        "Description[uz]": "Belgilangan vaqt asosida ekranni asta-sekin xiralaştiradi",
         "Description[zh_CN]": "按照设置的时间逐渐降低屏幕亮度",
         "Description[zh_TW]": "依時間逐漸讓顯示變暗",
         "Icon": "preferences-desktop-display",
@@ -108,6 +109,7 @@
         "Name[tr]": "Ekranı Karart",
         "Name[ug]": "غۇۋا ئېكران",
         "Name[uk]": "Зменшення яскравості екрана",
+        "Name[uz]": "Ekranni xiralaştiriş",
         "Name[zh_CN]": "降低屏幕亮度",
         "Name[zh_TW]": "將螢幕變暗"
     },
