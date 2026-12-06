@@ -1,0 +1,173 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_runner_powerdevil\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: PowerDevilRunner.cpp:31
+#, kde-format
+msgctxt "Note this is a KRunner keyword; 'power' as in 'power saving mode'"
+msgid "power"
+msgstr "quvvat"
+
+#: PowerDevilRunner.cpp:32
+#, kde-format
+msgctxt "Note this is a KRunner keyword"
+msgid "suspend"
+msgstr "töxtatib turiş"
+
+#: PowerDevilRunner.cpp:33
+#, kde-format
+msgctxt "Note this is a KRunner keyword"
+msgid "to ram"
+msgstr "tezkor xotiraga"
+
+#: PowerDevilRunner.cpp:34
+#, kde-format
+msgctxt "Note this is a KRunner keyword"
+msgid "sleep"
+msgstr "kutiş rejimi"
+
+#: PowerDevilRunner.cpp:35
+#, kde-format
+msgctxt "Note this is a KRunner keyword"
+msgid "hibernate"
+msgstr "gipernatsiya"
+
+#: PowerDevilRunner.cpp:36
+#, kde-format
+msgctxt "Note this is a KRunner keyword"
+msgid "to disk"
+msgstr "diskka"
+
+#: PowerDevilRunner.cpp:37
+#, kde-format
+msgctxt "Note this is a KRunner keyword"
+msgid "hybrid sleep"
+msgstr "gibrid kutiş rejimi"
+
+#: PowerDevilRunner.cpp:38
+#, kde-format
+msgctxt "Note this is a KRunner keyword"
+msgid "hybrid"
+msgstr "gibrid"
+
+#: PowerDevilRunner.cpp:39 PowerDevilRunner.cpp:40 PowerDevilRunner.cpp:66
+#, kde-format
+msgctxt "Note this is a KRunner keyword"
+msgid "dim screen"
+msgstr "ekranni xiralaştiriş"
+
+#: PowerDevilRunner.cpp:50
+#, kde-format
+msgid ""
+"Lists system suspend (e.g. sleep, hibernate) options and allows them to be "
+"activated"
+msgstr ""
+"Tizimni töxtatib turiş parametrlarini (masalan, kutiş, gipernatsiya) "
+"röyxatlaydi va ularni faollaştiriş imkonini beradi"
+
+#: PowerDevilRunner.cpp:54
+#, kde-format
+msgid "Suspends the system to RAM"
+msgstr "Tizimni tezkor xotiraga (RAM) töxtatib turadi"
+
+#: PowerDevilRunner.cpp:58
+#, kde-format
+msgid "Suspends the system to disk"
+msgstr "Tizimni diskka töxtatib turadi (gipernatsiya)"
+
+#: PowerDevilRunner.cpp:62
+#, kde-format
+msgid "Sleeps now and falls back to hibernate"
+msgstr "Hozir kutiş rejimiga ötadi va keyin gipernatsiyaga ötadi"
+
+#: PowerDevilRunner.cpp:65
+#, kde-format
+msgctxt ""
+"Note this is a KRunner keyword, <> is a placeholder and should be at the end"
+msgid "screen brightness <percent value>"
+msgstr "ekran yorqinligi <foiz qiymati>"
+
+#: PowerDevilRunner.cpp:68
+#, no-c-format, kde-format
+msgid ""
+"Lists screen brightness options or sets it to the brightness defined by the "
+"search term; e.g. screen brightness 50 would dim the screen to 50% maximum "
+"brightness"
+msgstr ""
+"Ekran yorqinligi parametrlarini röyxatlaydi yoki uni qidiruv sözi bilan "
+"belgilangan yorqinlikka örnatadi; masalan, ekran yorqinligi 50 ekranni "
+"maksimal yorqinlikning 50% igaça xiralaştiradi"
+
+#: PowerDevilRunner.cpp:89
+#, kde-format
+msgid "Set Brightness to %1%"
+msgstr "Yorqinlikni %1% ga örnatiş"
+
+#: PowerDevilRunner.cpp:98
+#, kde-format
+msgid "Dim screen totally"
+msgstr "Ekranni butunlay xiralaştiriş"
+
+#: PowerDevilRunner.cpp:106
+#, kde-format
+msgid "Dim screen by half"
+msgstr "Ekranni yarmigaça xiralaştiriş"
+
+#: PowerDevilRunner.cpp:135
+#, kde-format
+msgctxt "Suspend to RAM"
+msgid "Sleep"
+msgstr "Kutiş rejimi"
+
+#: PowerDevilRunner.cpp:136
+#, kde-format
+msgid "Suspend to RAM"
+msgstr "Tezkor xotirada töxtatib turiş"
+
+#: PowerDevilRunner.cpp:141
+#, kde-format
+msgctxt "Suspend to disk"
+msgid "Hibernate"
+msgstr "Gipenatsiya"
+
+#: PowerDevilRunner.cpp:142
+#, kde-format
+msgid "Suspend to disk"
+msgstr "Diskda töxtatib turiş"
+
+#: PowerDevilRunner.cpp:147
+#, kde-format
+msgctxt "Suspend to both RAM and disk"
+msgid "Hybrid sleep"
+msgstr "Gibrid kutiş rejimi"
+
+#: PowerDevilRunner.cpp:148
+#, kde-format
+msgid "Sleep now and fall back to hibernate"
+msgstr "Hozir kutiş rejimiga ötiş va keyin gipernatsiyaga ötiş"
+
+#: PowerDevilRunner.cpp:226
+#, kde-format
+msgctxt "Note this is a KRunner keyword, it should end with a space"
+msgid "screen brightness "
+msgstr "ekran yorqinligi "
+
+#: PowerDevilRunner.cpp:228
+#, kde-format
+msgctxt "Note this is a KRunner keyword, it should end with a space"
+msgid "dim screen "
+msgstr "ekranni xiralaştiriş"

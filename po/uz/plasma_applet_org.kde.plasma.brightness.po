@@ -1,0 +1,383 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_applet_org.kde.plasma.brightness\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-07 10:09+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: BrightnessItem.qml:30
+#, kde-format
+msgctxt "Backlight on or off"
+msgid "Off"
+msgstr "Öçirilgan"
+
+#: BrightnessItem.qml:31
+#, kde-format
+msgctxt "Brightness level"
+msgid "Low"
+msgstr "Past"
+
+#: BrightnessItem.qml:32
+#, kde-format
+msgctxt "Brightness level"
+msgid "Medium"
+msgstr "Örtaça"
+
+#: BrightnessItem.qml:33
+#, kde-format
+msgctxt "Brightness level"
+msgid "High"
+msgstr "Yuqori"
+
+#: BrightnessItem.qml:34
+#, kde-format
+msgctxt "Backlight on or off"
+msgid "On"
+msgstr "Yoqilgan"
+
+#: BrightnessItem.qml:46
+#, kde-format
+msgctxt "Placeholder is brightness percentage"
+msgid "%1%"
+msgstr "%1%"
+
+#: BrightnessItem.qml:91
+#, kde-format
+msgctxt "Display brightness"
+msgid "Brightness"
+msgstr "Yorqinlik"
+
+#: BrightnessItem.qml:112
+#, kde-format
+msgctxt "only used for sizing, should be widest possible string"
+msgid "100%"
+msgstr "100%"
+
+#: BrightnessItem.qml:126
+#, kde-format
+msgctxt "Placeholder is display name"
+msgid "Display Brightness - %1"
+msgstr "Ekran yoruğligi - %1"
+
+#: DarkModeItem.qml:76
+#, kde-format
+msgctxt "@action:button"
+msgid "Dark Mode"
+msgstr "Qoronği rejim"
+
+#: DarkModeItem.qml:86 NightLightItem.qml:378
+#, kde-format
+msgid "Configure…"
+msgstr "Sozlaş…"
+
+#: DarkModeItem.qml:104
+#, kde-format
+msgctxt "Describes what theme dark mode toggle would switch to"
+msgid "Switch to %1"
+msgstr "%1 ga ötiş"
+
+#: KeyboardColorItem.qml:76
+#, kde-format
+msgid "Follow accent color"
+msgstr "Urguli rangga ergaşiş"
+
+#: main.qml:63
+#, kde-format
+msgid "Brightness & Color"
+msgstr "Yorqinlik va rang"
+
+#: main.qml:103
+#, kde-format
+msgid "Screen brightness at %1%"
+msgstr "Ekran yorqinligi: %1%"
+
+#: main.qml:104
+#, kde-format
+msgctxt "Brightness of named display at percentage"
+msgid "Brightness of %1 at %2%"
+msgstr "%1 yorqinligi: %2%"
+
+#: main.qml:109
+#, kde-format
+msgid "Keyboard brightness at %1%"
+msgstr "Klaviatura yorqinligi: %1%"
+
+#: main.qml:115
+#, kde-format
+msgctxt "Status"
+msgid "Night Light at day color temperature"
+msgstr "Kunduzgi rang haroratidagi tungi çiroq"
+
+#: main.qml:117
+#, kde-format
+msgctxt "Status"
+msgid "Night Light at night color temperature"
+msgstr "Tungi rang haroratidagi tungi çiroq"
+
+#: main.qml:122
+#, kde-format
+msgctxt "Status; placeholder is a time"
+msgid "Night Light in morning transition (complete by %1)"
+msgstr "Ertalabki ötişdagi tungi çiroq (%1 gaça yakunlanadi)"
+
+#: main.qml:124
+#, kde-format
+msgctxt "Status; placeholder is a time"
+msgid "Night Light in evening transition (complete by %1)"
+msgstr "Keçki ötişdagi tungi çiroq (%1 gaça yakunlanadi)"
+
+#: main.qml:138
+#, kde-format
+msgid "Night Light is temporarily active until manually disabled"
+msgstr "Tungi çiroq qölda öçirilgunça vaqtinça faol"
+
+#: main.qml:140
+#, kde-format
+msgctxt "Status; placeholder is a time"
+msgid "Night Light is temporarily active until %1"
+msgstr "Tungi çiroq %1 gaça vaqtinça faol"
+
+#: main.qml:142
+#, kde-format
+msgid "Night Light is temporarily inactive until manually resumed"
+msgstr "Tungi çiroq qölda davom ettirilgunça vaqtinça nofaol"
+
+#: main.qml:144
+#, kde-format
+msgctxt "Status; placeholder is a time"
+msgid "Night Light is temporarily inactive until %1"
+msgstr "Tungi çiroq %1 gaça vaqtinça nofaol"
+
+#: main.qml:149
+#, kde-format
+msgctxt "Status; placeholder is a time"
+msgid "Night Light evening transition scheduled for %1"
+msgstr "Tungi çiroqning keçki ötişi %1 ga rejalaştirilgan"
+
+#: main.qml:151
+#, kde-format
+msgctxt "Status; placeholder is a time"
+msgid "Night Light morning transition scheduled for %1"
+msgstr "Tungi çiroqning ertalabki ötişi %1 ga rejalaştirilgan"
+
+#: main.qml:155
+#, kde-format
+msgid "Scroll to adjust screen brightness"
+msgstr "Ekran yorqinligini sozlaş uçun aylantiring"
+
+#: main.qml:159 main.qml:165
+#, kde-format
+msgid "Middle-click to resume normal Night Light operation"
+msgstr ""
+"Tungi çiroqning odatiy işlaşini davom ettiriş uçun siçqonçaning örta "
+"tugmasini bosing"
+
+#: main.qml:161
+#, kde-format
+msgid "Middle-click to deactivate Night Light"
+msgstr "Tungi çiroqni öçiriş uçun siçqonçaning örta tugmasini bosing"
+
+#: main.qml:167
+#, kde-format
+msgid "Middle-click to activate Night Light"
+msgstr "Tungi çiroqni yoqiş uçun siçqonçaning örta tugmasini bosing"
+
+#: main.qml:171
+#, kde-format
+msgid "Middle-click to temporarily activate Night Light"
+msgstr "Tungi çiroqni vaqtinça yoqiş uçun siçqonçaning örta tugmasini bosing"
+
+#: main.qml:173
+#, kde-format
+msgid "Middle-click to temporarily deactivate Night Light"
+msgstr "Tungi çiroqni vaqtinça öçiriş uçun siçqonçaning örta tugmasini bosing"
+
+#: main.qml:258
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Configure Night Light…"
+msgstr "Tungi çiroqni sozlaş…"
+
+#: main.qml:264
+#, kde-format
+msgid "&Configure Power Management…"
+msgstr "Quvvat boşqaruvini &sozlaş…"
+
+#: NightLightItem.qml:200
+#, kde-format
+msgctxt "Night light status"
+msgid "Suspended"
+msgstr "Töxtatib turilgan"
+
+#: NightLightItem.qml:203 NightLightItem.qml:215
+#, kde-format
+msgctxt "Night light status"
+msgid "On"
+msgstr "Yoqilgan"
+
+#: NightLightItem.qml:206
+#, kde-format
+msgctxt "Night light status"
+msgid "Paused"
+msgstr "Pauzada"
+
+#: NightLightItem.qml:209
+#, kde-format
+msgctxt "Night light status"
+msgid "Not enabled"
+msgstr "Yoqilmagan"
+
+#: NightLightItem.qml:212
+#, kde-format
+msgctxt "Night light status"
+msgid "Not running"
+msgstr "Işlamayapti"
+
+#: NightLightItem.qml:219
+#, kde-format
+msgctxt "Night light phase"
+msgid "Morning Transition"
+msgstr "Ertalabki ötiş"
+
+#: NightLightItem.qml:221
+#, kde-format
+msgctxt "Night light phase"
+msgid "Evening Transition"
+msgstr "Keçki ötiş"
+
+#: NightLightItem.qml:225
+#, kde-format
+msgctxt "Night light phase"
+msgid "Day"
+msgstr "Kun"
+
+#: NightLightItem.qml:227
+#, kde-format
+msgctxt "Night light phase"
+msgid "Night"
+msgstr "Tun"
+
+#: NightLightItem.qml:238
+#, kde-format
+msgctxt "Placeholder is screen color temperature"
+msgid "%1K"
+msgstr "%1K"
+
+#: NightLightItem.qml:255 NightLightItem.qml:263
+#, kde-format
+msgctxt "@action:button Night Light"
+msgid "Suspend"
+msgstr "Kutiş rejimiga ötkaziş"
+
+#: NightLightItem.qml:257 NightLightItem.qml:261
+#, kde-format
+msgctxt "@action:button Night Light"
+msgid "Activate"
+msgstr "Faollaştiriş"
+
+#: NightLightItem.qml:305
+#, kde-format
+msgctxt "Part of 'Activate Night Light for 1 hour'"
+msgid "For 1 hour"
+msgstr "1 soat davomida"
+
+#: NightLightItem.qml:312
+#, kde-format
+msgctxt "Part of 'Activate Night Light until this morning'"
+msgid "Until this morning"
+msgstr "Bugun ertalabgaça"
+
+#: NightLightItem.qml:313
+#, kde-format
+msgctxt "Part of 'Activate Night Light until tomorrow morning'"
+msgid "Until tomorrow morning"
+msgstr "Ertaga ertalabgaça"
+
+#: NightLightItem.qml:319
+#, kde-format
+msgctxt "Part of 'Activate Night Light until manually disabled'"
+msgid "Until manually disabled"
+msgstr "Qölda öçirib qöyilgunça"
+
+#: NightLightItem.qml:334
+#, kde-format
+msgctxt "Part of 'Suspend Night Light for 1 hour'"
+msgid "For 1 hour"
+msgstr "1 soat davomida"
+
+#: NightLightItem.qml:341
+#, kde-format
+msgctxt "Part of 'Suspend Night Light until this evening'"
+msgid "Until this evening"
+msgstr "Bugun keçqurungaça"
+
+#: NightLightItem.qml:342
+#, kde-format
+msgctxt "Part of 'Suspend Night Light until tomorrow evening'"
+msgid "Until tomorrow evening"
+msgstr "Ertaga keçqurungaça"
+
+#: NightLightItem.qml:348
+#, kde-format
+msgctxt "Part of 'Suspend Night Light until manually resumed'"
+msgid "Until manually resumed"
+msgstr "Qölda davom ettirilgunça"
+
+#: NightLightItem.qml:396
+#, kde-format
+msgid "Activated until manually disabled"
+msgstr "Qölda öçirilgunça faollaştirilgan"
+
+#: NightLightItem.qml:399
+#, kde-format
+msgctxt "Label for a time"
+msgid "Activated until: %1"
+msgstr "Faollaştirilgan vaqti: %1 gaça"
+
+#: NightLightItem.qml:401
+#, kde-format
+msgid "Suspended until manually resumed"
+msgstr "Qölda davom ettirilgunça töxtatib turilgan"
+
+#: NightLightItem.qml:404
+#, kde-format
+msgctxt "Label for a time"
+msgid "Suspended until: %1"
+msgstr "Töxtatib turilgan vaqti: %1 gaça"
+
+#: NightLightItem.qml:426
+#, kde-format
+msgctxt "The placeholder is for time"
+msgid "Tomorrow at %1"
+msgstr "Ertaga %1 da"
+
+#: PopupDialog.qml:122
+#, kde-format
+msgid "Keyboard Backlight"
+msgstr "Klaviaturaning orqa nuri"
+
+#: PopupDialog.qml:147
+#, kde-format
+msgid "Keyboard Color"
+msgstr "Klaviatura rangi"
+
+#: PopupDialog.qml:160
+#, kde-format
+msgid "Night Light"
+msgstr "Tungi çiroq"
+
+#: PopupDialog.qml:168
+#, kde-format
+msgid "Theme"
+msgstr "Mavzu"

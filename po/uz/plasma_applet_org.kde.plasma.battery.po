@@ -1,0 +1,524 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_applet_org.kde.plasma.battery\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-30 00:56+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: BatteryItem.qml:102
+#, kde-format
+msgid "Charging"
+msgstr "Quvvatlanmoqda"
+
+#: BatteryItem.qml:104
+#, kde-format
+msgid "Discharging"
+msgstr "Quvvati sarflanmoqda"
+
+#: BatteryItem.qml:106 main.qml:122
+#, kde-format
+msgid "Fully Charged"
+msgstr "Töliq quvvatlangan"
+
+#: BatteryItem.qml:108
+#, kde-format
+msgid "Not Charging"
+msgstr "Quvvatlanmayapti"
+
+#: BatteryItem.qml:111
+#, kde-format
+msgctxt "Battery is currently not present in the bay"
+msgid "Not present"
+msgstr "Mavjud emas"
+
+#: BatteryItem.qml:129
+#, kde-format
+msgctxt "Placeholder is battery percentage"
+msgid "%1%"
+msgstr "%1%"
+
+#: BatteryItem.qml:130
+#, kde-format
+msgctxt "@info Battery percentage is unknown"
+msgid "Unknown"
+msgstr "Nomalum"
+
+#: BatteryItem.qml:195
+#, kde-format
+msgid ""
+"This battery's health is at only %1% and it should be replaced. Contact the "
+"manufacturer."
+msgstr ""
+"Uşbu batareya salomatligi atigi %1% va uni almaştiriş kerak. Işlab çiqaruvçi "
+"bilan boğlaning."
+
+#: BatteryItem.qml:214
+#, kde-format
+msgid "Time To Full:"
+msgstr "Töliş vaqti:"
+
+#: BatteryItem.qml:215
+#, kde-format
+msgid "Remaining Time:"
+msgstr "Qolgan vaqt:"
+
+#: BatteryItem.qml:221
+#, kde-format
+msgctxt "@info"
+msgid "Estimating…"
+msgstr "Baholanmoqda…"
+
+#: BatteryItem.qml:231
+#, kde-format
+msgid "Battery Health:"
+msgstr "Batareya salomatligi:"
+
+#: BatteryItem.qml:237
+#, kde-format
+msgctxt "Placeholder is battery health percentage"
+msgid "%1%"
+msgstr "%1%"
+
+#: BatteryItem.qml:250
+#, kde-format
+msgid "Battery is configured to charge up to approximately %1%."
+msgstr "Batareya taxminan %1% gaça quvvatlaniş uçun sozlangan."
+
+#: CompactRepresentation.qml:104 CompactRepresentation.qml:167
+#, kde-format
+msgctxt "battery percentage below battery icon"
+msgid "%1%"
+msgstr "%1%"
+
+#: InhibitionItem.qml:51
+#, kde-format
+msgctxt "@title:group"
+msgid "Sleep and Screen Locking after Inactivity"
+msgstr "Harakatsizlikdan keyin kutiş rejimi va ekranni qulflaş"
+
+#: InhibitionItem.qml:58 main.qml:97 PowerProfileItem.qml:75
+#, kde-format
+msgid "Power Management"
+msgstr "Quvvat boşqaruvi"
+
+#: InhibitionItem.qml:63
+#, kde-format
+msgctxt "accessible-only status text"
+msgid "Automatic sleep and screen locking are currently blocked."
+msgstr "Avtomatik kutiş rejimi va ekranni qulflaş ayni paytda bloklangan."
+
+#: InhibitionItem.qml:65
+#, kde-format
+msgctxt "accessible-only status text"
+msgid ""
+"Screen locking is currently blocked. Sleep is automatic after inactivity."
+msgstr ""
+"Ekranni qulflaş ayni paytda bloklangan. Harakatsizlikdan keyin kutiş "
+"rejimiga ötiş avtomatik."
+
+#: InhibitionItem.qml:67
+#, kde-format
+msgctxt "accessible-only status text"
+msgid ""
+"Sleep is currently blocked. Screen locking is automatic after inactivity."
+msgstr ""
+"Kutiş rejimi ayni paytda bloklangan. Harakatsizlikdan keyin ekranni qulflaş "
+"avtomatik."
+
+#: InhibitionItem.qml:69
+#, kde-format
+msgctxt "accessible-only status text"
+msgid "Sleep and screen locking are automatic after inactivity."
+msgstr "Harakatsizlikdan keyin kutiş rejimi va ekranni qulflaş avtomatik."
+
+#: InhibitionItem.qml:93
+#, kde-format
+msgctxt "@action:button Block sleep and screen locking after inactivity"
+msgid "Manually Block Sleep and Screen Locking"
+msgstr "Kutiş rejimi va ekranni qulflaşni qölda bloklaş"
+
+#: InhibitionItem.qml:115
+#, kde-format
+msgid "Failed to unblock automatic sleep and screen locking"
+msgstr "Avtomatik kutiş rejimi va ekranni qulflaşni blokdan çiqarib bölmadi"
+
+#: InhibitionItem.qml:118
+#, kde-format
+msgid "Failed to block automatic sleep and screen locking"
+msgstr "Avtomatik kutiş rejimi va ekranni qulflaşni bloklab bölmadi"
+
+#: InhibitionItem.qml:132
+#, kde-format
+msgctxt ""
+"@label corresponding to Manually Block Sleep and Screen Locking toggle"
+msgid "This will result in higher energy consumption."
+msgstr "Bu yuqoriroq energiya sarfiga olib keladi."
+
+#: InhibitionItem.qml:133
+#, kde-format
+msgctxt ""
+"@label accessible - the sentence about higher energy consumption must be "
+"included (EU regulations)"
+msgid ""
+"You have manually blocked automatic sleep and screen locking. This will "
+"result in higher energy consumption."
+msgstr ""
+"Siz avtomatik kutiş rejimi va ekranni qulflaşni qölda blokladingiz. Bu "
+"yuqoriroq energiya sarfiga olib keladi."
+
+#: InhibitionItem.qml:140
+#, kde-format
+msgctxt "Minimize the length of this string as much as possible"
+msgid ""
+"Your laptop is configured not to sleep when closing the lid while an "
+"external monitor is connected."
+msgstr ""
+"Noutbukingiz taşqi monitor ulangan holda qopqoq yopilganda kutiş rejimiga "
+"ötmaslik uçun sozlangan."
+
+#: InhibitionItem.qml:160
+#, kde-format
+msgctxt "An application's reason for inhibiting sleep and/or screen locking"
+msgid "Unknown reason."
+msgstr "Nomaʼlum sabab."
+
+#: InhibitionItem.qml:167
+#, kde-format
+msgctxt ""
+"Application (1) with reason (2) has been prevented from blocking this "
+"inactivity behavior. The user can choose to allow it again."
+msgid "%1 wants to block sleep and screen locking. (%2)"
+msgstr "%1 kutiş rejimi va ekranni qulflaşni bloklamoqçi. (%2)"
+
+#: InhibitionItem.qml:169
+#, kde-format
+msgctxt ""
+"Application (1) with reason (2) has been prevented from blocking this "
+"inactivity behavior. The user can choose to allow it again."
+msgid "%1 wants to block screen locking. (%2)"
+msgstr "%1 ekranni qulflaşni bloklamoqçi. (%2)"
+
+#: InhibitionItem.qml:171
+#, kde-format
+msgctxt ""
+"Application (1) with reason (2) has been prevented from blocking this "
+"inactivity behavior. The user can choose to allow it again."
+msgid "%1 wants to block sleep. (%2)"
+msgstr "%1 kutiş rejimini bloklamoqçi. (%2)"
+
+#: InhibitionItem.qml:175
+#, kde-format
+msgctxt ""
+"Application (1) with reason (2) is currently blocking this inactivity "
+"behavior, in addition to the user's manual block switch."
+msgid "%1 is also blocking sleep and screen locking. (%2)"
+msgstr "%1 ham kutiş rejimi va ekranni qulflaşni bloklamoqda. (%2)"
+
+#: InhibitionItem.qml:177
+#, kde-format
+msgctxt ""
+"Application (1) with reason (2) is currently blocking this inactivity "
+"behavior, in addition to the user's manual block switch."
+msgid "%1 is also blocking screen locking. (%2)"
+msgstr "%1 ham ekranni qulflaşni bloklamoqda. (%2)"
+
+#: InhibitionItem.qml:179
+#, kde-format
+msgctxt ""
+"Application (1) with reason (2) is currently blocking this inactivity "
+"behavior, in addition to the user's manual block switch."
+msgid "%1 is also blocking sleep. (%2)"
+msgstr "%1 ham kutiş rejimini bloklamoqda. (%2)"
+
+#: InhibitionItem.qml:183
+#, kde-format
+msgctxt ""
+"Application (1) with reason (2) is currently blocking this inactivity "
+"behavior, the user can choose to unblock it."
+msgid "%1 is blocking sleep and screen locking. (%2)"
+msgstr "%1 kutiş rejimi va ekranni qulflaşni bloklamoqda. (%2)"
+
+#: InhibitionItem.qml:185
+#, kde-format
+msgctxt ""
+"Application (1) with reason (2) is currently blocking this inactivity "
+"behavior, the user can choose to unblock it."
+msgid "%1 is blocking screen locking. (%2)"
+msgstr "%1 ekranni qulflaşni bloklamoqda. (%2)"
+
+#: InhibitionItem.qml:187
+#, kde-format
+msgctxt ""
+"Application (1) with reason (2) is currently blocking this inactivity "
+"behavior, the user can choose to unblock it."
+msgid "%1 is blocking sleep. (%2)"
+msgstr "%1 kutiş rejimini bloklamoqda. (%2)"
+
+#: InhibitionItem.qml:195
+#, kde-format
+msgctxt ""
+"@action:button Prevent an app from blocking automatic sleep and screen "
+"locking after inactivity"
+msgid "Unblock"
+msgstr "Blokdan çiqariş"
+
+#: InhibitionItem.qml:203
+#, kde-format
+msgctxt ""
+"@action:button Undo preventing an app from blocking automatic sleep and "
+"screen locking after inactivity"
+msgid "Allow"
+msgstr "Ruxsat beriş"
+
+#: main.qml:76
+#, kde-format
+msgid "The battery applet has enabled suppressing sleep and screen locking"
+msgstr ""
+"Batareya apleti kutiş rejimi va ekranni qulflaşni töxtatib turişni yoqdi"
+
+#: main.qml:97
+#, kde-format
+msgid "Power & Battery"
+msgstr "Quvvat va batareya"
+
+#: main.qml:116
+#, kde-format
+msgid "Battery is not present in the bay"
+msgstr "Batareya bölmada mavjud emas"
+
+#: main.qml:127
+#, kde-format
+msgctxt "@info:status"
+msgid "Battery level unknown"
+msgstr "Batareya darajasi nomaʼlum"
+
+#: main.qml:133
+#, kde-format
+msgid "Battery at %1%, not Charging"
+msgstr "Batareya %1%, quvvatlanmayapti"
+
+#: main.qml:135
+#, kde-format
+msgid "Battery at %1%, plugged in but still discharging"
+msgstr "Batareya %1%, ulangan, lekin baribir quvvat sarflanmoqda"
+
+#: main.qml:137
+#, kde-format
+msgid "Battery at %1%, Charging"
+msgstr "Batareya %1%, quvvatlanmoqda"
+
+#: main.qml:140
+#, kde-format
+msgid "Battery at %1%"
+msgstr "Batareya: %1%"
+
+#: main.qml:148
+#, kde-format
+msgid "The power supply is not powerful enough to charge the battery"
+msgstr "Quvvat manbai batareyani quvvatlaş uçun yetarliça kuçli emas"
+
+#: main.qml:152
+#, kde-format
+msgid "No batteries available"
+msgstr "Mavjud batareyalar yöq"
+
+#: main.qml:159
+#, kde-format
+msgctxt "time until fully charged - HH:MM"
+msgid "%1 until fully charged"
+msgstr "Töliq quvvatlangunça %1"
+
+#: main.qml:161
+#, kde-format
+msgctxt "remaining time left of battery usage - HH:MM"
+msgid "%1 remaining"
+msgstr "%1 qoldi"
+
+#: main.qml:164
+#, kde-format
+msgid "Not charging"
+msgstr "Quvvatlanmayapti"
+
+#: main.qml:169
+#, kde-format
+msgid ""
+"Automatic sleep and screen locking are disabled; middle-click to re-enable"
+msgstr ""
+"Avtomatik kutiş rejimi va ekranni qulflaş öçirilgan; qayta yoqiş uçun "
+"siçqonçaning örta tugmasini bosing"
+
+#: main.qml:171
+#, kde-format
+msgid "Middle-click to disable automatic sleep and screen locking"
+msgstr ""
+"Avtomatik kutiş rejimi va ekranni qulflaşni öçiriş uçun siçqonçaning örta "
+"tugmasini bosing"
+
+#: main.qml:177
+#, kde-format
+msgid "An application has requested activating Performance mode"
+msgid_plural "%1 applications have requested activating Performance mode"
+msgstr[0] "Bitta ilova Unumdorlik rejimini faollaştişni söradi"
+msgstr[1] "%1 ta ilova Unumdorlik rejimini faollaştişni söradi"
+
+#: main.qml:181
+#, kde-format
+msgid "System is in Performance mode; scroll to change"
+msgstr "Tizim yuqori unumdorlik rejimida; özgartiriş uçun aylantiring"
+
+#: main.qml:185
+#, kde-format
+msgid "An application has requested activating Power Save mode"
+msgid_plural "%1 applications have requested activating Power Save mode"
+msgstr[0] "Bitta ilova Quvvat tejaş rejimini faollaştişni söradi"
+msgstr[1] "%1 ta ilova Quvvat tejaş rejimini faollaştişni söradi"
+
+#: main.qml:189
+#, kde-format
+msgid "System is in Power Save mode; scroll to change"
+msgstr "Tizim quvvatni tejaş rejimida; özgartiriş uçun aylantiring"
+
+#: main.qml:192
+#, kde-format
+msgid "System is in Balanced Power mode; scroll to change"
+msgstr "Tizim muvozanatli quvvat rejimida; özgartiriş uçun aylantiring"
+
+#: main.qml:310
+#, kde-format
+msgid "&Show Energy Information…"
+msgstr "Energiya maʼlumotlarini &körsatiş…"
+
+#: main.qml:316
+#, kde-format
+msgid "Show Battery Percentage on Icon When Not Fully Charged"
+msgstr "Töliq quvvatlanmagan holda belgida batareya foizini körsatiş"
+
+#: main.qml:327
+#, kde-format
+msgid "&Configure Power Management…"
+msgstr "Quvvat boşqaruvini &sozlaş…"
+
+#: PowerProfileItem.qml:40
+#, kde-format
+msgid "Power Save"
+msgstr "Quvvatni tejaş"
+
+#: PowerProfileItem.qml:44
+#, kde-format
+msgid "Balanced"
+msgstr "Muvozanatli"
+
+#: PowerProfileItem.qml:48
+#, kde-format
+msgid "Performance"
+msgstr "Yuqori unumdorlik"
+
+#: PowerProfileItem.qml:65
+#, kde-format
+msgid "Power Profile"
+msgstr "Quvvat profili"
+
+#: PowerProfileItem.qml:109
+#, kde-format
+msgctxt "Power profile"
+msgid "Automatic"
+msgstr "Avtomatik"
+
+#: PowerProfileItem.qml:110
+#, kde-format
+msgctxt "Power profile"
+msgid "Not available"
+msgstr "Mavjud emas"
+
+#: PowerProfileItem.qml:150
+#, kde-format
+msgid "Failed to activate %1 mode"
+msgstr "%1 rejimini faollaştirib bölmadi"
+
+#: PowerProfileItem.qml:227
+#, kde-format
+msgid ""
+"Performance mode has been disabled to reduce heat generation because the "
+"computer has detected that it may be sitting on your lap."
+msgstr ""
+"Issiqlik hosil bölişini kamaytiriş uçun yuqori unumdorlik rejimi öçirildi, "
+"çunki kompyuter tizzangizda turgan bölişi mumkinligini aniqladi."
+
+#: PowerProfileItem.qml:229
+#, kde-format
+msgid ""
+"Performance mode is unavailable because the computer is running too hot."
+msgstr ""
+"Kompyuter juda qizib ketganligi sababli yuqori unumdorlik rejimi mavjud emas."
+
+#: PowerProfileItem.qml:231
+#, kde-format
+msgid "Performance mode is unavailable."
+msgstr "Yuqori unumdorlik rejimi mavjud emas."
+
+#: PowerProfileItem.qml:247
+#, kde-format
+msgid ""
+"Performance may be lowered to reduce heat generation because the computer "
+"has detected that it may be sitting on your lap."
+msgstr ""
+"Issiqlik hosil bölişini kamaytiriş uçun unumdorlik pasaytirilişi mumkin, "
+"çunki kompyuter tizzangizda turgan bölişi mumkinligini aniqladi."
+
+#: PowerProfileItem.qml:249
+#, kde-format
+msgid "Performance may be reduced because the computer is running too hot."
+msgstr ""
+"Kompyuter juda qizib ketganligi sababli unumdorlik pasaytirilişi mumkin."
+
+#: PowerProfileItem.qml:251
+#, kde-format
+msgid "Performance may be reduced."
+msgstr "Unumdorlik pasaytirilişi mumkin."
+
+#: PowerProfileItem.qml:264
+#, kde-format
+msgid "One application has requested activating %2:"
+msgid_plural "%1 applications have requested activating %2:"
+msgstr[0] "Bitta ilova %2 ni faollaştişni söradi:"
+msgstr[1] "%1 ta ilova %2 ni faollaştişni söradi:"
+
+#: PowerProfileItem.qml:287
+#, kde-format
+msgctxt ""
+"%1 is the name of the application, %2 is the reason provided by it for "
+"activating performance mode"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: PowerProfileItem.qml:305
+#, kde-format
+msgid "The TLP service automatically controls power profiles"
+msgstr "TLP xizmati quvvat profillarini avtomatik boşqaradi"
+
+#: PowerProfileItem.qml:307
+#, kde-format
+msgid "Power profiles are not supported on your device."
+msgstr "Qurilmangizda quvvat profillari qöllab-quvvatlanmaydi."
+
+#: PowerProfileItem.qml:308
+#, kde-kuit-format
+msgid ""
+"Power profiles may be supported on your device.<nl/>Try installing the "
+"<command>power-profiles-daemon</command> package using your distribution's "
+"package manager and restarting the system."
+msgstr ""
+"Qurilmangizda quvvat profillari qöllab-quvvatlanişi mumkin.<nl/"
+">Distributivingiz paket boşqaruvçisidan foydalanib <command>power-profiles-"
+"daemon</command> paketini örnatib köring va tizimni qayta işga tuşiring."

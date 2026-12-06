@@ -1,0 +1,358 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: powerdevil\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-19 01:10+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: actions/bundled/dpms.cpp:60 actions/bundled/handlebuttonevents.cpp:46
+#: actions/bundled/keyboardbrightnesscontrol.cpp:47
+#: actions/bundled/powerprofile.cpp:67 powerdevilscreenbrightnessagent.cpp:139
+#, kde-format
+msgctxt "Name for powerdevil shortcuts category"
+msgid "Power Management"
+msgstr "Quvvat boşqaruvi"
+
+#: actions/bundled/dpms.cpp:63
+#, kde-format
+msgctxt "@action:inmenu Global shortcut"
+msgid "Turn Off Screen"
+msgstr "Ekranni öçiriş"
+
+#: actions/bundled/handlebuttonevents.cpp:51
+#, kde-format
+msgctxt "@action:inmenu Global shortcut"
+msgid "Suspend"
+msgstr "Kutiş rejimiga ötkaziş"
+
+#: actions/bundled/handlebuttonevents.cpp:56
+#, kde-format
+msgctxt "@action:inmenu Global shortcut"
+msgid "Hibernate"
+msgstr "Gipenatsiya"
+
+#: actions/bundled/handlebuttonevents.cpp:61
+#, kde-format
+msgctxt "@action:inmenu Global shortcut"
+msgid "Power Off"
+msgstr "Öçiriş"
+
+#: actions/bundled/handlebuttonevents.cpp:75
+#, kde-format
+msgctxt ""
+"@action:inmenu Global shortcut, used for long presses of the power button"
+msgid "Power Down"
+msgstr "Quvvatni öçiriş"
+
+#: actions/bundled/keyboardbrightnesscontrol.cpp:51
+#, kde-format
+msgctxt "@action:inmenu Global shortcut"
+msgid "Increase Keyboard Brightness"
+msgstr "Klaviatura yorqinligini oşiriş"
+
+#: actions/bundled/keyboardbrightnesscontrol.cpp:56
+#, kde-format
+msgctxt "@action:inmenu Global shortcut"
+msgid "Decrease Keyboard Brightness"
+msgstr "Klaviatura yorqinligini kamaytiriş"
+
+#: actions/bundled/keyboardbrightnesscontrol.cpp:61
+#, kde-format
+msgctxt "@action:inmenu Global shortcut"
+msgid "Toggle Keyboard Backlight"
+msgstr "Klaviaturaning orqa nurini yoqiş/öçiriş"
+
+#: actions/bundled/powerprofile.cpp:70
+#, kde-format
+msgid "Switch Power Profile"
+msgstr "Quvvat profilini almaştiriş"
+
+#: controllers/backlightbrightness.cpp:190 controllers/kwinbrightness.cpp:51
+#, kde-format
+msgctxt "Display label"
+msgid "Built-in Screen"
+msgstr "Örnatilgan ekran"
+
+#: controllers/kwinbrightness.cpp:55
+#, kde-format
+msgctxt "Display label: vendor + product name"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: powerdevilapp.cpp:102
+#, kde-format
+msgid "KDE Power Management System"
+msgstr "KDE quvvat boşqaruvi tizimi"
+
+#: powerdevilapp.cpp:104
+#, kde-format
+msgctxt "@title"
+msgid ""
+"PowerDevil, an advanced, modular and lightweight power management daemon"
+msgstr "PowerDevil — ilğor, modulli va yengil quvvat boşqaruvi demoni"
+
+#: powerdevilapp.cpp:106
+#, kde-format
+msgctxt "@info:credit"
+msgid "© 2015–2019 Kai Uwe Broulik"
+msgstr "© 2015–2019 Kai Uwe Broulik"
+
+#: powerdevilapp.cpp:107
+#, kde-format
+msgctxt "@info:credit"
+msgid "Kai Uwe Broulik"
+msgstr "Kai Uwe Broulik"
+
+#: powerdevilapp.cpp:107
+#, kde-format
+msgctxt "@info:credit"
+msgid "Maintainer"
+msgstr "Taʼminotçi"
+
+#: powerdevilapp.cpp:108
+#, kde-format
+msgctxt "@info:credit"
+msgid "Dario Freddi"
+msgstr "Dario Freddi"
+
+#: powerdevilapp.cpp:108
+#, kde-format
+msgctxt "@info:credit"
+msgid "Previous maintainer"
+msgstr "Oldingi taʼminotçi"
+
+#: powerdevilapp.cpp:116
+#, kde-format
+msgid "Replace an existing instance"
+msgstr "Mavjud nusxani almaştiriş"
+
+#: powerdevilcore.cpp:400 powerdevilcore.cpp:411
+#, kde-format
+msgid "Activity Manager"
+msgstr "Faoliyatlar boşqaruvçisi"
+
+#: powerdevilcore.cpp:401
+#, kde-format
+msgid "This activity's policies prevent the system from going to sleep"
+msgstr ""
+"Uşbu faoliyat qoidalari tizimning kutiş rejimiga ötişiga tösqinlik qiladi"
+
+#: powerdevilcore.cpp:412
+#, kde-format
+msgid "This activity's policies prevent screen power management"
+msgstr "Uşbu faoliyat qoidalari ekranning quvvat boşqaruviga tösqinlik qiladi"
+
+#: powerdevilcore.cpp:472
+#, kde-format
+msgid "Extra Battery Added"
+msgstr "Qöşimça batareya qöşildi"
+
+#: powerdevilcore.cpp:473
+#, kde-format
+msgid "The system will no longer go to sleep."
+msgstr "Tizim endi kutiş rejimiga ötmaydi."
+
+#: powerdevilcore.cpp:539
+#, kde-format
+msgctxt "%1 is vendor name, %2 is product name"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: powerdevilcore.cpp:542
+#, kde-format
+msgctxt "The battery in an external device"
+msgid "Device Battery Low (%1% Remaining)"
+msgstr "Qurilma batareyasi kam (%1% qoldi)"
+
+#: powerdevilcore.cpp:545
+#, kde-format
+msgctxt "Placeholder is device name"
+msgid "The battery in “%1” is running low. Please recharge the battery."
+msgstr "“%1” dagi batareya quvvati kam qoldi. Iltimos, batareyani quvvatlang."
+
+#: powerdevilcore.cpp:547
+#, kde-format
+msgctxt "Placeholder is device name"
+msgid "The battery in “%1” is running low."
+msgstr "“%1” dagi batareya quvvati kam qoldi."
+
+#: powerdevilcore.cpp:553
+#, kde-format
+msgid "Mouse Battery Low (%1% Remaining)"
+msgstr "Siçqonça batareyasi kam (%1% qoldi)"
+
+#: powerdevilcore.cpp:557
+#, kde-format
+msgid "Keyboard Battery Low (%1% Remaining)"
+msgstr "Klaviatura batareyasi kam (%1% qoldi)"
+
+#: powerdevilcore.cpp:567
+#, kde-format
+msgid "Phone Battery Low (%1% Remaining)"
+msgstr "Telefon batareyasi kam (%1% qoldi)"
+
+#: powerdevilcore.cpp:571
+#, kde-format
+msgid "Bluetooth Device Battery Low (%1% Remaining)"
+msgstr "Bluetooth qurilmasi batareyasi kam (%1% qoldi)"
+
+#: powerdevilcore.cpp:611
+#, kde-format
+msgid ""
+"Ensure that the power cord is plugged in all the way and provides enough "
+"power."
+msgstr ""
+"Quvvat kabeli töliq ulanganligiga va yetarli quvvat bilan "
+"taʼminlayotganligiga işonç hosil qiling."
+
+#: powerdevilcore.cpp:613
+#, kde-format
+msgid "Plug in the power cord."
+msgstr "Quvvat kabelini ulang."
+
+#: powerdevilcore.cpp:637
+#, kde-format
+msgid "The system will shut down in 60 seconds."
+msgstr "Tizim 60 soniyadan keyin öçadi."
+
+#: powerdevilcore.cpp:639
+#, kde-format
+msgctxt ""
+"@action:button Shut down without waiting for the battery critical timer"
+msgid "Shut Down Now"
+msgstr "Hozir öçiriş"
+
+#: powerdevilcore.cpp:645
+#, kde-format
+msgid "The system will hibernate in 60 seconds."
+msgstr "Tizim 60 soniyadan keyin gipernatsiyaga ötadi."
+
+#: powerdevilcore.cpp:647
+#, kde-format
+msgctxt ""
+"@action:button Enter hibernation mode without waiting for the battery "
+"critical timer"
+msgid "Hibernate Now"
+msgstr "Hozir gipernatsiyaga ötiş"
+
+#: powerdevilcore.cpp:653
+#, kde-format
+msgid "The system will go to sleep in 60 seconds."
+msgstr "Tizim 60 soniyadan keyin kutiş rejimiga ötadi."
+
+#: powerdevilcore.cpp:655
+#, kde-format
+msgctxt ""
+"@action:button Suspend to ram without waiting for the battery critical timer"
+msgid "Sleep Now"
+msgstr "Hozir kutiş rejimiga ötiş"
+
+#: powerdevilcore.cpp:661
+#, kde-format
+msgid "Please save your work."
+msgstr "Iltimos, işingizni saqlang."
+
+#: powerdevilcore.cpp:667
+#, kde-format
+msgctxt ""
+"Cancel timeout that will automatically put system to sleep because of low "
+"battery"
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: powerdevilcore.cpp:682
+#, kde-format
+msgid "Battery Low (%1% Remaining)"
+msgstr "Batareya quvvati kam (%1% qoldi)"
+
+#: powerdevilcore.cpp:689
+#, kde-format
+msgid "Battery Critical (%1% Remaining)"
+msgstr "Batareya quvvati juda kam (%1% qoldi)"
+
+#: powerdevilcore.cpp:719
+#, kde-format
+msgid "Power Cord Plugged In"
+msgstr "Quvvat kabeli ulandi"
+
+#: powerdevilcore.cpp:720
+#, kde-format
+msgid "The computer will no longer go to sleep."
+msgstr "Kompyuter endi kutiş rejimiga ötmaydi."
+
+#: powerdevilcore.cpp:722
+#, kde-format
+msgid "Running on AC Power"
+msgstr "Tarmoq quvvatida işlamoqda"
+
+#: powerdevilcore.cpp:723
+#, kde-format
+msgid "The power cord has been plugged in."
+msgstr "Quvvat kabeli ulandi."
+
+#: powerdevilcore.cpp:739
+#, kde-format
+msgid "Running on Battery Power"
+msgstr "Batareya quvvatida işlamoqda"
+
+#: powerdevilcore.cpp:740
+#, kde-format
+msgid "The power cord has been unplugged."
+msgstr "Quvvat kabeli uzildi."
+
+#: powerdevilcore.cpp:805
+#, kde-format
+msgid "Charging Complete"
+msgstr "Quvvatlaş yakunlandi"
+
+#: powerdevilcore.cpp:805
+#, kde-format
+msgid "Battery now fully charged."
+msgstr "Batareya endi töliq quvvatlandi."
+
+#: powerdevilscreenbrightnessagent.cpp:142
+#, kde-format
+msgctxt "@action:inmenu Global shortcut"
+msgid "Increase Screen Brightness"
+msgstr "Ekran yorqinligini oşiriş"
+
+#: powerdevilscreenbrightnessagent.cpp:149
+#, kde-format
+msgctxt "@action:inmenu Global shortcut"
+msgid "Increase Screen Brightness by 1%"
+msgstr "Ekran yorqinligini 1% ga oşiriş"
+
+#: powerdevilscreenbrightnessagent.cpp:156
+#, kde-format
+msgctxt "@action:inmenu Global shortcut"
+msgid "Decrease Screen Brightness"
+msgstr "Ekran yorqinligini kamaytiriş"
+
+#: powerdevilscreenbrightnessagent.cpp:163
+#, kde-format
+msgctxt "@action:inmenu Global shortcut"
+msgid "Decrease Screen Brightness by 1%"
+msgstr "Ekran yorqinligini 1% ga kamaytiriş"
