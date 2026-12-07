@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-07 10:09+0000\n"
-"PO-Revision-Date: 2026-02-25 19:10+0200\n"
+"PO-Revision-Date: 2026-11-05 11:14+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -143,23 +143,24 @@ msgstr "Yövalo iltasiirtymässä (valmiina %1)"
 #, kde-format
 msgid "Night Light is temporarily active until manually disabled"
 msgstr ""
+"Yövalo on väliaikaisesti aktiivinen, kunnes käyttäjä poistaa sen käytöstä"
 
 #: main.qml:140
 #, kde-format
 msgctxt "Status; placeholder is a time"
 msgid "Night Light is temporarily active until %1"
-msgstr ""
+msgstr "Yövalo on väliaikaisesti aktiivinen %1 asti"
 
 #: main.qml:142
 #, kde-format
 msgid "Night Light is temporarily inactive until manually resumed"
-msgstr ""
+msgstr "Yövalo on väliaikaisesti passiivinen, kunnes käyttäjä jatkaa sitä"
 
 #: main.qml:144
 #, kde-format
 msgctxt "Status; placeholder is a time"
 msgid "Night Light is temporarily inactive until %1"
-msgstr ""
+msgstr "Yövalo on väliaikaisesti passiivinen %1 asti"
 
 #: main.qml:149
 #, kde-format
@@ -179,34 +180,29 @@ msgid "Scroll to adjust screen brightness"
 msgstr "Säädä näytön kirkkautta vierittämällä"
 
 #: main.qml:159 main.qml:165
-#, fuzzy, kde-format
-#| msgid "Middle-click to suspend Night Light"
+#, kde-format
 msgid "Middle-click to resume normal Night Light operation"
-msgstr "Keskeytä yövalo keskinapsautuksella"
+msgstr "Jatka tavallista yövalotoimintoa keskinapsautuksella"
 
 #: main.qml:161
-#, fuzzy, kde-format
-#| msgid "Middle-click to suspend Night Light"
+#, kde-format
 msgid "Middle-click to deactivate Night Light"
-msgstr "Keskeytä yövalo keskinapsautuksella"
+msgstr "Passivoi yövalo keskinapsautuksella"
 
 #: main.qml:167
-#, fuzzy, kde-format
-#| msgid "Middle-click to suspend Night Light"
+#, kde-format
 msgid "Middle-click to activate Night Light"
-msgstr "Keskeytä yövalo keskinapsautuksella"
+msgstr "Aktivoi yövalo keskinapsautuksella"
 
 #: main.qml:171
-#, fuzzy, kde-format
-#| msgid "Middle-click to suspend Night Light"
+#, kde-format
 msgid "Middle-click to temporarily activate Night Light"
-msgstr "Keskeytä yövalo keskinapsautuksella"
+msgstr "Aktivoi yövalo väliaikaisesti keskinapsautuksella"
 
 #: main.qml:173
-#, fuzzy, kde-format
-#| msgid "Middle-click to suspend Night Light"
+#, kde-format
 msgid "Middle-click to temporarily deactivate Night Light"
-msgstr "Keskeytä yövalo keskinapsautuksella"
+msgstr "Passivoi yövalo väliaikaisesti keskinapsautuksella"
 
 #: main.qml:258
 #, kde-format
@@ -235,7 +231,7 @@ msgstr "Käytössä"
 #, kde-format
 msgctxt "Night light status"
 msgid "Paused"
-msgstr ""
+msgstr "Keskeytetty"
 
 #: NightLightItem.qml:209
 #, kde-format
@@ -289,85 +285,83 @@ msgstr "Keskeytä"
 #, kde-format
 msgctxt "@action:button Night Light"
 msgid "Activate"
-msgstr ""
+msgstr "Aktivoi"
 
 #: NightLightItem.qml:305
 #, kde-format
 msgctxt "Part of 'Activate Night Light for 1 hour'"
 msgid "For 1 hour"
-msgstr ""
+msgstr "tunniksi"
 
 #: NightLightItem.qml:312
 #, kde-format
 msgctxt "Part of 'Activate Night Light until this morning'"
 msgid "Until this morning"
-msgstr ""
+msgstr "aamuun asti"
 
 #: NightLightItem.qml:313
 #, kde-format
 msgctxt "Part of 'Activate Night Light until tomorrow morning'"
 msgid "Until tomorrow morning"
-msgstr ""
+msgstr "huomisaamuun asti"
 
 #: NightLightItem.qml:319
 #, kde-format
 msgctxt "Part of 'Activate Night Light until manually disabled'"
 msgid "Until manually disabled"
-msgstr ""
+msgstr "kunnes käyttäjä poistaa käytöstä"
 
 #: NightLightItem.qml:334
 #, kde-format
 msgctxt "Part of 'Suspend Night Light for 1 hour'"
 msgid "For 1 hour"
-msgstr ""
+msgstr "tunniksi"
 
 #: NightLightItem.qml:341
 #, kde-format
 msgctxt "Part of 'Suspend Night Light until this evening'"
 msgid "Until this evening"
-msgstr ""
+msgstr "iltaan asti"
 
 #: NightLightItem.qml:342
 #, kde-format
 msgctxt "Part of 'Suspend Night Light until tomorrow evening'"
 msgid "Until tomorrow evening"
-msgstr ""
+msgstr "huomisiltaan asti"
 
 #: NightLightItem.qml:348
 #, kde-format
 msgctxt "Part of 'Suspend Night Light until manually resumed'"
 msgid "Until manually resumed"
-msgstr ""
+msgstr "kunnes käyttäjä jatkaa"
 
 #: NightLightItem.qml:396
 #, kde-format
 msgid "Activated until manually disabled"
-msgstr ""
+msgstr "Aktivoitu, kunnes käyttäjä poistaa käytöstä"
 
 #: NightLightItem.qml:399
 #, kde-format
 msgctxt "Label for a time"
 msgid "Activated until: %1"
-msgstr ""
+msgstr "Aktivoitu: %1 asti"
 
 #: NightLightItem.qml:401
 #, kde-format
 msgid "Suspended until manually resumed"
-msgstr ""
+msgstr "Keskeytetty, kunnes käyttäjä jatkaa"
 
 #: NightLightItem.qml:404
-#, fuzzy, kde-format
-#| msgctxt "Night light status"
-#| msgid "Suspended"
+#, kde-format
 msgctxt "Label for a time"
 msgid "Suspended until: %1"
-msgstr "Keskeytetty"
+msgstr "Keskeytetty: %1 asti"
 
 #: NightLightItem.qml:426
 #, kde-format
 msgctxt "The placeholder is for time"
 msgid "Tomorrow at %1"
-msgstr ""
+msgstr "huomenna %1"
 
 #: PopupDialog.qml:122
 #, kde-format
