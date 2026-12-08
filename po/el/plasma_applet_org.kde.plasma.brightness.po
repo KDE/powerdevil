@@ -1,0 +1,390 @@
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the powerdevil package.
+#
+# SPDX-FileCopyrightText: 2026 Petros Vidalis <pvidalis@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: powerdevil\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-07 10:09+0000\n"
+"PO-Revision-Date: 2026-12-07 22:31+0200\n"
+"Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
+"Language-Team: Greek <kde-i18n-el@kde.org>\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 25.12.3\n"
+
+#: BrightnessItem.qml:30
+#, kde-format
+msgctxt "Backlight on or off"
+msgid "Off"
+msgstr "Ανενεργό"
+
+#: BrightnessItem.qml:31
+#, kde-format
+msgctxt "Brightness level"
+msgid "Low"
+msgstr "Χαμηλή"
+
+#: BrightnessItem.qml:32
+#, kde-format
+msgctxt "Brightness level"
+msgid "Medium"
+msgstr "Μεσαία"
+
+#: BrightnessItem.qml:33
+#, kde-format
+msgctxt "Brightness level"
+msgid "High"
+msgstr "Υψηλή"
+
+#: BrightnessItem.qml:34
+#, kde-format
+msgctxt "Backlight on or off"
+msgid "On"
+msgstr "Ενεργό"
+
+#: BrightnessItem.qml:46
+#, kde-format
+msgctxt "Placeholder is brightness percentage"
+msgid "%1%"
+msgstr "%1%"
+
+#: BrightnessItem.qml:91
+#, kde-format
+msgctxt "Display brightness"
+msgid "Brightness"
+msgstr "Φωτεινότητα"
+
+#: BrightnessItem.qml:112
+#, kde-format
+msgctxt "only used for sizing, should be widest possible string"
+msgid "100%"
+msgstr "100%"
+
+#: BrightnessItem.qml:126
+#, kde-format
+msgctxt "Placeholder is display name"
+msgid "Display Brightness - %1"
+msgstr "Φωτεινότητα οθόνης - %1"
+
+#: DarkModeItem.qml:76
+#, kde-format
+msgctxt "@action:button"
+msgid "Dark Mode"
+msgstr "Σκοτεινή λειτουργία"
+
+#: DarkModeItem.qml:86 NightLightItem.qml:378
+#, kde-format
+msgid "Configure…"
+msgstr "Διαμόρφωση…"
+
+#: DarkModeItem.qml:104
+#, kde-format
+msgctxt "Describes what theme dark mode toggle would switch to"
+msgid "Switch to %1"
+msgstr "Εναλλαγή σε %1"
+
+#: KeyboardColorItem.qml:76
+#, kde-format
+msgid "Follow accent color"
+msgstr "Σύμφωνα με το χρώμα έμφασης"
+
+#: main.qml:63
+#, kde-format
+msgid "Brightness & Color"
+msgstr "Φωτεινότητα και χρώμα"
+
+#: main.qml:103
+#, kde-format
+msgid "Screen brightness at %1%"
+msgstr "Φωτεινότητα οθόνης στο %1%"
+
+#: main.qml:104
+#, kde-format
+msgctxt "Brightness of named display at percentage"
+msgid "Brightness of %1 at %2%"
+msgstr "Φωτεινότητα του %1 στο %2%"
+
+#: main.qml:109
+#, kde-format
+msgid "Keyboard brightness at %1%"
+msgstr "Φωτεινότητα πληκτρολογίου στο %1%"
+
+#: main.qml:115
+#, kde-format
+msgctxt "Status"
+msgid "Night Light at day color temperature"
+msgstr "Ο νυχτερινός φωτισμός σε θερμοκρασία χρώματος ημέρας"
+
+#: main.qml:117
+#, kde-format
+msgctxt "Status"
+msgid "Night Light at night color temperature"
+msgstr "Ο νυχτερινός φωτισμός σε θερμοκρασία χρώματος νύχτας"
+
+#: main.qml:122
+#, kde-format
+msgctxt "Status; placeholder is a time"
+msgid "Night Light in morning transition (complete by %1)"
+msgstr ""
+"Ο νυχτερινός φωτισμός βρίσκεται στην πρωινή μετάβαση (ολοκλήρωση έως %1)"
+
+#: main.qml:124
+#, kde-format
+msgctxt "Status; placeholder is a time"
+msgid "Night Light in evening transition (complete by %1)"
+msgstr ""
+"Ο νυχτερινός φωτισμός βρίσκεται στην απογευματινή μετάβαση (ολοκλήρωση έως "
+"%1)"
+
+#: main.qml:138
+#, kde-format
+msgid "Night Light is temporarily active until manually disabled"
+msgstr ""
+"Ο νυχτερινός φωτισμός είναι προσωρινά ενεργός μέχρι να τον απενεργοποιήσετε"
+
+#: main.qml:140
+#, kde-format
+msgctxt "Status; placeholder is a time"
+msgid "Night Light is temporarily active until %1"
+msgstr "Ο νυχτερινός φωτισμός είναι προσωρινά ενεργός έως τις %1"
+
+#: main.qml:142
+#, kde-format
+msgid "Night Light is temporarily inactive until manually resumed"
+msgstr ""
+"Ο νυχτερινός φωτισμός είναι προσωρινά ανενεργός μέχρι να τον ενεργοποιήσετε "
+"ξανά"
+
+#: main.qml:144
+#, kde-format
+msgctxt "Status; placeholder is a time"
+msgid "Night Light is temporarily inactive until %1"
+msgstr "Ο νυχτερινός φωτισμός είναι προσωρινά ανενεργός έως τις %1"
+
+#: main.qml:149
+#, kde-format
+msgctxt "Status; placeholder is a time"
+msgid "Night Light evening transition scheduled for %1"
+msgstr ""
+"Η απογευματινή μετάβαση του νυχτερινού φωτισμού έχει προγραμματιστεί για %1"
+
+#: main.qml:151
+#, kde-format
+msgctxt "Status; placeholder is a time"
+msgid "Night Light morning transition scheduled for %1"
+msgstr "Η πρωινή μετάβαση του νυχτερινού φωτισμού έχει προγραμματιστεί για %1"
+
+#: main.qml:155
+#, kde-format
+msgid "Scroll to adjust screen brightness"
+msgstr "Κυλίστε για ρύθμιση φωτεινότητας οθόνης"
+
+#: main.qml:159 main.qml:165
+#, kde-format
+msgid "Middle-click to resume normal Night Light operation"
+msgstr ""
+"Μεσαίο κλικ για επαναφορά της κανονικής λειτουργίας του νυχτερινού φωτισμού"
+
+#: main.qml:161
+#, kde-format
+msgid "Middle-click to deactivate Night Light"
+msgstr "Μεσαίο κλικ για απενεργοποίηση του νυχτερινού φωτισμού"
+
+#: main.qml:167
+#, kde-format
+msgid "Middle-click to activate Night Light"
+msgstr "Μεσαίο κλικ για ενεργοποίηση του νυχτερινού φωτισμού"
+
+#: main.qml:171
+#, kde-format
+msgid "Middle-click to temporarily activate Night Light"
+msgstr "Μεσαίο κλικ για προσωρινή ενεργοποίηση του νυχτερινού φωτισμού"
+
+#: main.qml:173
+#, kde-format
+msgid "Middle-click to temporarily deactivate Night Light"
+msgstr "Μεσαίο κλικ για προσωρινή απενεργοποίηση του νυχτερινού φωτισμού"
+
+#: main.qml:258
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Configure Night Light…"
+msgstr "Διαμόρφωση νυχτερινού φωτισμού…"
+
+#: main.qml:264
+#, kde-format
+msgid "&Configure Power Management…"
+msgstr "&Διαμόρφωση διαχείρισης ισχύος…"
+
+#: NightLightItem.qml:200
+#, kde-format
+msgctxt "Night light status"
+msgid "Suspended"
+msgstr "Σε αναστολή"
+
+#: NightLightItem.qml:203 NightLightItem.qml:215
+#, kde-format
+msgctxt "Night light status"
+msgid "On"
+msgstr "Ενεργός"
+
+#: NightLightItem.qml:206
+#, kde-format
+msgctxt "Night light status"
+msgid "Paused"
+msgstr "Σε παύση"
+
+#: NightLightItem.qml:209
+#, kde-format
+msgctxt "Night light status"
+msgid "Not enabled"
+msgstr "Μη ενεργοποιημένος"
+
+#: NightLightItem.qml:212
+#, kde-format
+msgctxt "Night light status"
+msgid "Not running"
+msgstr "Δεν εκτελείται"
+
+#: NightLightItem.qml:219
+#, kde-format
+msgctxt "Night light phase"
+msgid "Morning Transition"
+msgstr "Πρωινή μετάβαση"
+
+#: NightLightItem.qml:221
+#, kde-format
+msgctxt "Night light phase"
+msgid "Evening Transition"
+msgstr "Απογευματινή μετάβαση"
+
+#: NightLightItem.qml:225
+#, kde-format
+msgctxt "Night light phase"
+msgid "Day"
+msgstr "Ημέρα"
+
+#: NightLightItem.qml:227
+#, kde-format
+msgctxt "Night light phase"
+msgid "Night"
+msgstr "Νύχτα"
+
+#: NightLightItem.qml:238
+#, kde-format
+msgctxt "Placeholder is screen color temperature"
+msgid "%1K"
+msgstr "%1K"
+
+#: NightLightItem.qml:255 NightLightItem.qml:263
+#, kde-format
+msgctxt "@action:button Night Light"
+msgid "Suspend"
+msgstr "Αναστολή"
+
+#: NightLightItem.qml:257 NightLightItem.qml:261
+#, kde-format
+msgctxt "@action:button Night Light"
+msgid "Activate"
+msgstr "Ενεργοποίηση"
+
+#: NightLightItem.qml:305
+#, kde-format
+msgctxt "Part of 'Activate Night Light for 1 hour'"
+msgid "For 1 hour"
+msgstr "Για 1 ώρα"
+
+#: NightLightItem.qml:312
+#, kde-format
+msgctxt "Part of 'Activate Night Light until this morning'"
+msgid "Until this morning"
+msgstr "Μέχρι σήμερα το πρωί"
+
+#: NightLightItem.qml:313
+#, kde-format
+msgctxt "Part of 'Activate Night Light until tomorrow morning'"
+msgid "Until tomorrow morning"
+msgstr "Μέχρι αύριο το πρωί"
+
+#: NightLightItem.qml:319
+#, kde-format
+msgctxt "Part of 'Activate Night Light until manually disabled'"
+msgid "Until manually disabled"
+msgstr "Μέχρι να τον απενεργοποιήσετε"
+
+#: NightLightItem.qml:334
+#, kde-format
+msgctxt "Part of 'Suspend Night Light for 1 hour'"
+msgid "For 1 hour"
+msgstr "Για 1 ώρα"
+
+#: NightLightItem.qml:341
+#, kde-format
+msgctxt "Part of 'Suspend Night Light until this evening'"
+msgid "Until this evening"
+msgstr "Μέχρι σήμερα το βράδυ"
+
+#: NightLightItem.qml:342
+#, kde-format
+msgctxt "Part of 'Suspend Night Light until tomorrow evening'"
+msgid "Until tomorrow evening"
+msgstr "Μέχρι αύριο το βράδυ"
+
+#: NightLightItem.qml:348
+#, kde-format
+msgctxt "Part of 'Suspend Night Light until manually resumed'"
+msgid "Until manually resumed"
+msgstr "Μέχρι να τον ενεργοποιήσετε ξανά"
+
+#: NightLightItem.qml:396
+#, kde-format
+msgid "Activated until manually disabled"
+msgstr "Ενεργός μέχρι να τον απενεργοποιήσετε"
+
+#: NightLightItem.qml:399
+#, kde-format
+msgctxt "Label for a time"
+msgid "Activated until: %1"
+msgstr "Ενεργός έως: %1"
+
+#: NightLightItem.qml:401
+#, kde-format
+msgid "Suspended until manually resumed"
+msgstr "Σε αναστολή μέχρι να τον ενεργοποιήσετε ξανά"
+
+#: NightLightItem.qml:404
+#, kde-format
+msgctxt "Label for a time"
+msgid "Suspended until: %1"
+msgstr "Σε αναστολή έως: %1"
+
+#: NightLightItem.qml:426
+#, kde-format
+msgctxt "The placeholder is for time"
+msgid "Tomorrow at %1"
+msgstr "Αύριο στις %1"
+
+#: PopupDialog.qml:122
+#, kde-format
+msgid "Keyboard Backlight"
+msgstr "Οπίσθιος φωτισμός πληκτρολογίου"
+
+#: PopupDialog.qml:147
+#, kde-format
+msgid "Keyboard Color"
+msgstr "Χρώμα πληκτρολογίου"
+
+#: PopupDialog.qml:160
+#, kde-format
+msgid "Night Light"
+msgstr "Νυχτερινός φωτισμός"
+
+#: PopupDialog.qml:168
+#, kde-format
+msgid "Theme"
+msgstr "Θέμα"

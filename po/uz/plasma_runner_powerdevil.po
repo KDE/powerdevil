@@ -142,7 +142,7 @@ msgstr "Tezkor xotirada töxtatib turiş"
 #, kde-format
 msgctxt "Suspend to disk"
 msgid "Hibernate"
-msgstr "Gipenatsiya"
+msgstr "Gibernatsiya"
 
 #: PowerDevilRunner.cpp:142
 #, kde-format

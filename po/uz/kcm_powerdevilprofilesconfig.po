@@ -30,7 +30,7 @@ msgstr "Kutiş rejimi"
 #: PowerButtonActionModel.cpp:50
 #, kde-format
 msgid "Hibernate"
-msgstr "Gipenatsiya"
+msgstr "Gibernatsiya"
 
 #: PowerButtonActionModel.cpp:59
 #, kde-format

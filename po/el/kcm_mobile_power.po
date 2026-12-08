@@ -1,0 +1,310 @@
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the powerdevil package.
+#
+# SPDX-FileCopyrightText: 2026 Petros Vidalis <pvidalis@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: powerdevil\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-06-06 00:45+0000\n"
+"PO-Revision-Date: 2026-12-07 22:30+0200\n"
+"Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
+"Language-Team: Greek <kde-i18n-el@kde.org>\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 25.12.3\n"
+
+#: mobilepower.cpp:36
+#, kde-format
+msgid "30 sec"
+msgstr "30 δευτ"
+
+#: mobilepower.cpp:37
+#, kde-format
+msgid "1 min"
+msgstr "1 λεπ"
+
+#: mobilepower.cpp:38
+#, kde-format
+msgid "2 min"
+msgstr "2 λεπ"
+
+#: mobilepower.cpp:39
+#, kde-format
+msgid "5 min"
+msgstr "5 λεπ"
+
+#: mobilepower.cpp:40
+#, kde-format
+msgid "10 min"
+msgstr "10 λεπ"
+
+#: mobilepower.cpp:41
+#, kde-format
+msgid "15 min"
+msgstr "15 λεπ"
+
+#: mobilepower.cpp:42
+#, kde-format
+msgid "30 min"
+msgstr "30 λεπ"
+
+#: mobilepower.cpp:43
+#, kde-format
+msgid "Never"
+msgstr "Ποτέ"
+
+#: PowerProfileModel.cpp:41
+#, kde-format
+msgctxt "@option:combobox Power profile"
+msgid "Power Save"
+msgstr "Εξοικονόμηση ενέργειας"
+
+#: PowerProfileModel.cpp:42
+#, kde-format
+msgctxt "@option:combobox Power profile"
+msgid "Balanced"
+msgstr "Ισορροπημένο"
+
+#: PowerProfileModel.cpp:43
+#, kde-format
+msgctxt "@option:combobox Power profile"
+msgid "Performance"
+msgstr "Επιδόσεις"
+
+#: ui/BatteryPage.qml:23
+#, kde-format
+msgid "Battery Information"
+msgstr "Πληροφορίες μπαταρίας"
+
+#: ui/BatteryPage.qml:34
+#, kde-format
+msgid "Usage Graph"
+msgstr "Γράφημα χρήσης"
+
+#: ui/BatteryPage.qml:77
+#, kde-format
+msgid "Information"
+msgstr "Πληροφορίες"
+
+#: ui/BatteryPage.qml:83
+#, kde-format
+msgid "Is Rechargeable"
+msgstr "Είναι επαναφορτιζόμενη"
+
+#: ui/BatteryPage.qml:84
+#, kde-format
+msgid "Yes"
+msgstr "Ναι"
+
+#: ui/BatteryPage.qml:84
+#, kde-format
+msgid "No"
+msgstr "Όχι"
+
+#: ui/BatteryPage.qml:91
+#, kde-format
+msgid "Charge State"
+msgstr "Κατάσταση φόρτισης"
+
+#: ui/BatteryPage.qml:94
+#, kde-format
+msgid "Not charging"
+msgstr "Δε φορτίζεται"
+
+#: ui/BatteryPage.qml:95
+#, kde-format
+msgid "Charging"
+msgstr "Σε φόρτιση"
+
+#: ui/BatteryPage.qml:96
+#, kde-format
+msgid "Discharging"
+msgstr "Αποφόρτιση"
+
+#: ui/BatteryPage.qml:97
+#, kde-format
+msgid "Fully charged"
+msgstr "Πλήρως φορτισμένη"
+
+#: ui/BatteryPage.qml:98
+#, kde-format
+msgid "Unknown"
+msgstr "Άγνωστο"
+
+#: ui/BatteryPage.qml:107
+#, kde-format
+msgid "Current Charge"
+msgstr "Τρέχουσα φόρτιση"
+
+#: ui/BatteryPage.qml:108 ui/BatteryPage.qml:116
+#, kde-format
+msgctxt "%1 is percentage value"
+msgid "%1 %"
+msgstr "%1 %"
+
+#: ui/BatteryPage.qml:115
+#, kde-format
+msgid "Health"
+msgstr "Υγεία"
+
+#: ui/BatteryPage.qml:123
+#, kde-format
+msgid "Vendor"
+msgstr "Προμηθευτής"
+
+#: ui/BatteryPage.qml:131
+#, kde-format
+msgid "Model"
+msgstr "Μοντέλο"
+
+#: ui/BatteryPage.qml:139
+#, kde-format
+msgid "Serial Number"
+msgstr "Σειριακός αριθμός"
+
+#: ui/BatteryPage.qml:147
+#, kde-format
+msgid "Technology"
+msgstr "Τεχνολογία"
+
+#: ui/BatteryPage.qml:150
+#, kde-format
+msgid "Lithium ion"
+msgstr "Ιόντων λιθίου"
+
+#: ui/BatteryPage.qml:151
+#, kde-format
+msgid "Lithium polymer"
+msgstr "Πολυμερές λιθίου"
+
+#: ui/BatteryPage.qml:152
+#, kde-format
+msgid "Lithium iron phosphate"
+msgstr "Φωσφορικός σίδηρος λιθίου"
+
+#: ui/BatteryPage.qml:153
+#, kde-format
+msgid "Lead acid"
+msgstr "Μολύβδου οξέος"
+
+#: ui/BatteryPage.qml:154
+#, kde-format
+msgid "Nickel cadmium"
+msgstr "Καδμίου νικελίου"
+
+#: ui/BatteryPage.qml:155
+#, kde-format
+msgid "Nickel metal hydride"
+msgstr "Υδρίδιο νικελίου μετάλλου"
+
+#: ui/BatteryPage.qml:156
+#, kde-format
+msgid "Unknown technology"
+msgstr "Άγνωστη τεχνολογία"
+
+#: ui/Graph.qml:141
+#, kde-format
+msgctxt "%1 is a percentage value"
+msgid "%1%"
+msgstr "%1%"
+
+#: ui/main.qml:33
+#, kde-format
+msgid "Devices"
+msgstr "Συσκευές"
+
+#: ui/main.qml:79
+#, kde-format
+msgid "Internal battery"
+msgstr "Εσωτερική μπαταρία"
+
+#: ui/main.qml:80
+#, kde-format
+msgid "UPS battery"
+msgstr "Μπαταρία UPS"
+
+#: ui/main.qml:81
+#, kde-format
+msgid "Monitor battery"
+msgstr "Μπαταρία οθόνης"
+
+#: ui/main.qml:82
+#, kde-format
+msgid "Mouse battery"
+msgstr "Μπαταρία ποντικιού"
+
+#: ui/main.qml:83
+#, kde-format
+msgid "Keyboard battery"
+msgstr "Μπαταρία πληκτρολογίου"
+
+#: ui/main.qml:84
+#, kde-format
+msgid "PDA battery"
+msgstr "Μπαταρία PDA"
+
+#: ui/main.qml:85
+#, kde-format
+msgid "Phone battery"
+msgstr "Μπαταρία τηλεφώνου"
+
+#: ui/main.qml:86
+#, kde-format
+msgid "Unknown battery"
+msgstr "Άγνωστη μπαταρία"
+
+#: ui/main.qml:89
+#, kde-format
+msgctxt "%1 is the charge percent, % is the percent sign"
+msgid "%1%"
+msgstr "%1%"
+
+#: ui/main.qml:91
+#, kde-format
+msgctxt "%1 is battery type, %2 is charge percent"
+msgid "%1 %2 (Charging)"
+msgstr "%1 %2 (Σε φόρτιση)"
+
+#: ui/main.qml:91
+#, kde-format
+msgctxt "%1 is battery type, %2 is charge percent"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: ui/main.qml:115
+#, kde-format
+msgid "Screen"
+msgstr "Οθόνη"
+
+#: ui/main.qml:121
+#, kde-format
+msgctxt "Part of a sentence like 'Dim screen after 5 minutes'"
+msgid "Dim screen after"
+msgstr "Μείωση φωτεινότητας οθόνης μετά από"
+
+#: ui/main.qml:131
+#, kde-format
+msgctxt "Part of a sentence like 'Turn off screen after 5 minutes'"
+msgid "Turn off screen after"
+msgstr "Απενεργοποίηση οθόνης μετά από"
+
+#: ui/main.qml:141
+#, kde-format
+msgctxt "Part of a sentence like 'Suspend device after 5 minutes'"
+msgid "Suspend device after"
+msgstr "Αναστολή συσκευής μετά από"
+
+#: ui/main.qml:149
+#, kde-format
+msgid "Power Profile"
+msgstr "Προφίλ ενέργειας"
+
+#: ui/main.qml:158
+#, kde-format
+msgctxt "@label:combobox Power Save, Balanced or Performance profile"
+msgid "Power profile"
+msgstr "Προφίλ ενέργειας"

@@ -52,7 +52,7 @@ msgstr "%1%"
 #, kde-format
 msgctxt "@info Battery percentage is unknown"
 msgid "Unknown"
-msgstr "Nomalum"
+msgstr "Nomaʼlum"
 
 #: BatteryItem.qml:195
 #, kde-format

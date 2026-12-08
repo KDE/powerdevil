@@ -4,62 +4,63 @@
 # Antonis Geralis <capoiosct@gmail.com>, 2011, 2012.
 # Dimitrios Glentadakis <dglent@gmail.com>, 2012.
 # Stelios <sstavra@gmail.com>, 2021.
+# SPDX-FileCopyrightText: 2026 Petros Vidalis <pvidalis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: powerdevilprofilesconfig\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 15:44+0000\n"
-"PO-Revision-Date: 2021-07-24 09:27+0300\n"
-"Last-Translator: Stelios <sstavra@gmail.com>\n"
+"PO-Revision-Date: 2026-12-07 22:30+0200\n"
+"Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 20.04.2\n"
+"X-Generator: Lokalize 25.12.3\n"
 
 #: PowerButtonActionModel.cpp:31
-#, fuzzy, kde-format
+#, kde-format
 msgid "Do nothing"
 msgstr "Καμία ενέργεια"
 
 #: PowerButtonActionModel.cpp:40
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Suspend to RAM"
 msgid "Sleep"
 msgstr "Αναστολή"
 
 #: PowerButtonActionModel.cpp:50
-#, fuzzy, kde-format
+#, kde-format
 msgid "Hibernate"
 msgstr "Αδρανοποίηση"
 
 #: PowerButtonActionModel.cpp:59
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Power down the computer"
 msgid "Shut down"
 msgstr "Τερματισμός"
 
 #: PowerButtonActionModel.cpp:67
-#, fuzzy, kde-format
+#, kde-format
 msgid "Lock screen"
 msgstr "Κλείδωμα οθόνης"
 
 #: PowerButtonActionModel.cpp:75
-#, fuzzy, kde-format
+#, kde-format
 msgid "Show logout screen"
 msgstr "Εμφάνιση οθόνης αποσύνδεσης"
 
 #: PowerButtonActionModel.cpp:83
-#, fuzzy, kde-format
+#, kde-format
 msgid "Turn off screen"
 msgstr "Απενεργοποίηση οθόνης"
 
 #: PowerButtonActionModel.cpp:91
-#, fuzzy, kde-format
+#, kde-format
 msgid "Toggle screen on/off"
-msgstr "Εναλλαγή μεταξύ ενεργοποίησης και απενεργοποίησης της οθόνης"
+msgstr "Ενεργοποίηση ή απενεργοποίηση οθόνης"
 
 #: PowerKCM.cpp:461
 #, kde-format
@@ -67,70 +68,70 @@ msgid "The Power Management Service appears not to be running."
 msgstr "Η υπηρεσία διαχείρισης ισχύος μάλλον δεν εκτελείται."
 
 #: PowerProfileModel.cpp:42
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@option:combobox Power profile"
 msgid "Power Save"
 msgstr "Εξοικονόμηση ενέργειας"
 
 #: PowerProfileModel.cpp:43
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@option:combobox Power profile"
 msgid "Balanced"
 msgstr "Ισορροπημένο"
 
 #: PowerProfileModel.cpp:44
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@option:combobox Power profile"
 msgid "Performance"
-msgstr "Απόδοση"
+msgstr "Επιδόσεις"
 
 #: PowerProfileModel.cpp:48
-#, fuzzy, kde-format
+#, kde-format
 msgid "Leave unchanged"
 msgstr "Χωρίς αλλαγή"
 
 #: SleepModeModel.cpp:20
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Suspend to RAM"
 msgid "Standby"
 msgstr "Αναμονή"
 
 #: SleepModeModel.cpp:21
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Subtitle description for 'Standby' sleep option"
 msgid "Save session to memory"
 msgstr "Αποθήκευση συνεδρίας στη μνήμη"
 
 #: SleepModeModel.cpp:28
-#, fuzzy, kde-format
+#, kde-format
 msgid "Hybrid sleep"
 msgstr "Υβριδική αναστολή"
 
 #: SleepModeModel.cpp:29
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Subtitle description for 'Hybrid sleep' sleep option"
 msgid "Save session to both memory and disk"
 msgstr "Αποθήκευση συνεδρίας στη μνήμη και στον δίσκο"
 
 #: SleepModeModel.cpp:36
-#, fuzzy, kde-format
+#, kde-format
 msgid "Standby, then hibernate"
 msgstr "Αναμονή και μετά αδρανοποίηση"
 
 #: SleepModeModel.cpp:38
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Subtitle description for 'Standby, then hibernate' sleep option"
 msgid "Switch to hibernation when battery runs low"
-msgstr "Μετάβαση σε αδρανοποίηση όταν η στάθμη της μπαταρίας πέσει"
+msgstr "Μετάβαση σε αδρανοποίηση όταν η στάθμη της μπαταρίας είναι χαμηλή"
 
 #: SleepModeModel.cpp:39
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Subtitle description for 'Standby, then hibernate' sleep option"
 msgid "Switch to hibernation after a period of inactivity"
 msgstr "Μετάβαση σε αδρανοποίηση μετά από ένα διάστημα αδράνειας"
 
 #: ui/DurationPromptDialog.qml:131
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "The unit of the time input field"
 msgid "millisecond"
 msgid_plural "milliseconds"
@@ -138,7 +139,7 @@ msgstr[0] "χιλιοστό του δευτερολέπτου"
 msgstr[1] "χιλιοστά του δευτερολέπτου"
 
 #: ui/DurationPromptDialog.qml:133
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "The unit of the time input field"
 msgid "second"
 msgid_plural "seconds"
@@ -146,7 +147,7 @@ msgstr[0] "δευτερόλεπτο"
 msgstr[1] "δευτερόλεπτα"
 
 #: ui/DurationPromptDialog.qml:135
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "The unit of the time input field"
 msgid "minute"
 msgid_plural "minutes"
@@ -154,7 +155,7 @@ msgstr[0] "λεπτό"
 msgstr[1] "λεπτά"
 
 #: ui/DurationPromptDialog.qml:137
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "The unit of the time input field"
 msgid "hour"
 msgid_plural "hours"
@@ -162,7 +163,7 @@ msgstr[0] "ώρα"
 msgstr[1] "ώρες"
 
 #: ui/DurationPromptDialog.qml:139
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "The unit of the time input field"
 msgid "day"
 msgid_plural "days"
@@ -170,7 +171,7 @@ msgstr[0] "ημέρα"
 msgstr[1] "ημέρες"
 
 #: ui/DurationPromptDialog.qml:141
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "The unit of the time input field"
 msgid "week"
 msgid_plural "weeks"
@@ -178,7 +179,7 @@ msgstr[0] "εβδομάδα"
 msgstr[1] "εβδομάδες"
 
 #: ui/DurationPromptDialog.qml:143
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "The unit of the time input field"
 msgid "month"
 msgid_plural "months"
@@ -186,7 +187,7 @@ msgstr[0] "μήνας"
 msgstr[1] "μήνες"
 
 #: ui/DurationPromptDialog.qml:145
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "The unit of the time input field"
 msgid "year"
 msgid_plural "years"
@@ -194,61 +195,61 @@ msgstr[0] "έτος"
 msgstr[1] "έτη"
 
 #: ui/DurationPromptDialog.qml:169
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@text:radiobutton Unit of the time input field"
 msgid "milliseconds"
 msgstr "χιλιοστά του δευτερολέπτου"
 
 #: ui/DurationPromptDialog.qml:171
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@text:radiobutton Unit of the time input field"
 msgid "seconds"
 msgstr "δευτερόλεπτα"
 
 #: ui/DurationPromptDialog.qml:173
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@text:radiobutton Unit of the time input field"
 msgid "minutes"
 msgstr "λεπτά"
 
 #: ui/DurationPromptDialog.qml:175
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@text:radiobutton Unit of the time input field"
 msgid "hours"
 msgstr "ώρες"
 
 #: ui/DurationPromptDialog.qml:177
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@text:radiobutton Unit of the time input field"
 msgid "days"
 msgstr "ημέρες"
 
 #: ui/DurationPromptDialog.qml:179
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@text:radiobutton Unit of the time input field"
 msgid "weeks"
 msgstr "εβδομάδες"
 
 #: ui/DurationPromptDialog.qml:181
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@text:radiobutton Unit of the time input field"
 msgid "months"
 msgstr "μήνες"
 
 #: ui/DurationPromptDialog.qml:183
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@text:radiobutton Unit of the time input field"
 msgid "years"
 msgstr "έτη"
 
 #: ui/GlobalConfig.qml:16
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title"
 msgid "Advanced Power Settings"
 msgstr "Προχωρημένες ρυθμίσεις ενέργειας"
 
 #: ui/GlobalConfig.qml:21
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "Percentage value example, used for formatting battery levels in the power "
 "management settings"
@@ -256,51 +257,51 @@ msgid "10%"
 msgstr "10%"
 
 #: ui/GlobalConfig.qml:60
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title:group"
 msgid "Battery Levels"
 msgstr "Επίπεδα μπαταρίας"
 
 #: ui/GlobalConfig.qml:66
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "@label:spinbox Low battery level percentage for the main power supply battery"
 msgid "&Low level:"
 msgstr "&Χαμηλό επίπεδο:"
 
 #: ui/GlobalConfig.qml:76
-#, fuzzy, kde-format
-#| msgid "On Low Battery"
+#, kde-format
 msgctxt "@accessible:name:spinbox"
 msgid "Low battery level"
-msgstr "Σε χαμηλή μπαταρία"
+msgstr "Χαμηλό επίπεδο μπαταρίας"
 
 #: ui/GlobalConfig.qml:101
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "The battery charge will be considered low when it drops to this level. "
 "Settings for low battery will be used instead of regular battery settings."
 msgstr ""
 "Η φόρτιση της μπαταρίας θεωρείται χαμηλή όταν πέσει σε αυτό το επίπεδο. Τότε "
-"χρησιμοποιούνται οι ρυθμίσεις χαμηλής μπαταρίας αντί για τις κανονικές."
+"χρησιμοποιούνται οι ρυθμίσεις για χαμηλή στάθμη μπαταρίας αντί για τις "
+"κανονικές."
 
 #: ui/GlobalConfig.qml:109
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "@label:spinbox Critical battery level percentage for the main power supply "
 "battery"
 msgid "Cr&itical level:"
-msgstr "Κρίσιμ&ο επίπεδο:"
+msgstr "Κρ&ίσιμο επίπεδο:"
 
 #: ui/GlobalConfig.qml:119
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@accessible:name:spinbox"
 msgid "Critical battery level"
 msgstr "Κρίσιμο επίπεδο μπαταρίας"
 
 #: ui/GlobalConfig.qml:144
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "The battery charge will be considered critical when it drops to this level. "
@@ -313,7 +314,7 @@ msgstr ""
 "επίπεδο."
 
 #: ui/GlobalConfig.qml:156
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:status"
 msgid ""
 "The action you had previously configured for reaching the critical battery "
@@ -323,7 +324,7 @@ msgstr ""
 "υποστηρίζεται πλέον στο σύστημά σας. Επιλέξτε μια άλλη."
 
 #: ui/GlobalConfig.qml:163
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "@label:combobox Power action such as sleep/hibernate that will be executed "
 "when the critical battery level is reached"
@@ -331,25 +332,25 @@ msgid "A&t critical level:"
 msgstr "Σ&το κρίσιμο επίπεδο:"
 
 #: ui/GlobalConfig.qml:169
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@accessible:name:combobox"
 msgid "Action performed at critical battery level"
 msgstr "Ενέργεια στο κρίσιμο επίπεδο μπαταρίας"
 
 #: ui/GlobalConfig.qml:194
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@label:spinbox Low battery level percentage for peripheral devices"
 msgid "Low level for peripheral d&evices:"
 msgstr "Χαμηλό επίπεδο για περιφερειακές σ&υσκευές:"
 
 #: ui/GlobalConfig.qml:204
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@accessible:name:spinbox"
 msgid "Low battery level for peripheral devices"
 msgstr "Χαμηλό επίπεδο μπαταρίας περιφερειακών συσκευών"
 
 #: ui/GlobalConfig.qml:229
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "The battery charge for peripheral devices will be considered low when it "
@@ -359,25 +360,25 @@ msgstr ""
 "φτάσει σε αυτό το επίπεδο."
 
 #: ui/GlobalConfig.qml:238
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title:group"
 msgid "Charge Limit"
 msgstr "Όριο φόρτισης"
 
 #: ui/GlobalConfig.qml:242
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@label:checkbox"
 msgid "&Battery protection:"
 msgstr "Προστασία &μπαταρίας:"
 
 #: ui/GlobalConfig.qml:250
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@text:checkbox"
 msgid "Limit the maximum battery charge"
 msgstr "Περιορισμός της μέγιστης φόρτισης μπαταρίας"
 
 #: ui/GlobalConfig.qml:258
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "@label:spinbox Battery will stop charging when this charge percentage is "
 "reached"
@@ -385,7 +386,7 @@ msgid "&Stop charging at:"
 msgstr "&Διακοπή φόρτισης στο:"
 
 #: ui/GlobalConfig.qml:312
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "@label:spinbox Battery will start charging again when this charge percentage "
 "is reached, after having hit the stop-charging threshold earlier"
@@ -393,7 +394,7 @@ msgid "Start charging once &below:"
 msgstr "Έναρξη φόρτισης όταν πέσει &κάτω από:"
 
 #: ui/GlobalConfig.qml:398
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:status"
 msgid ""
 "You might have to disconnect and re-connect the power source to start "
@@ -403,7 +404,7 @@ msgstr ""
 "ξεκινήσει ξανά η φόρτιση."
 
 #: ui/GlobalConfig.qml:413
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Regularly charging the battery close to 100%, or fully discharging it, may "
@@ -415,7 +416,7 @@ msgstr ""
 "να διαρκέσει περισσότερο η μπαταρία."
 
 #: ui/GlobalConfig.qml:419
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "@title:group Miscellaneous power management settings that didn't fit "
 "elsewhere"
@@ -423,91 +424,91 @@ msgid "Other Settings"
 msgstr "Άλλες ρυθμίσεις"
 
 #: ui/GlobalConfig.qml:422
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@label:checkbox"
 msgid "&Media playback:"
 msgstr "Αναπαραγωγή &πολυμέσων:"
 
 #: ui/GlobalConfig.qml:425
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@text:checkbox"
 msgid "Pause media players when suspending"
-msgstr "Παύση αναπαραγωγών πολυμέσων κατά την αναστολή"
+msgstr "Παύση αναπαραγωγής πολυμέσων κατά την αναστολή"
 
 #: ui/GlobalConfig.qml:438
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@label:button"
 msgid "Related pages:"
 msgstr "Σχετικές σελίδες:"
 
 #: ui/GlobalConfig.qml:458
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@text:button Name of KCM, plus Power Management notification category"
 msgid "Notifications: Power Management"
-msgstr "Ειδοποιήσεις: Διαχείριση ενέργειας"
+msgstr "Ειδοποιήσεις: Διαχείριση ισχύος"
 
 #: ui/GlobalConfig.qml:460
-#, fuzzy, kde-format
+#, kde-format
 msgid "Open \"Notifications\" settings page, \"Power Management\" section"
 msgstr ""
-"Άνοιγμα της σελίδας ρυθμίσεων «Ειδοποιήσεις», ενότητα «Διαχείριση ενέργειας»"
+"Άνοιγμα της σελίδας ρυθμίσεων «Ειδοποιήσεις», ενότητα «Διαχείριση ισχύος»"
 
 #: ui/GlobalConfig.qml:469
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@text:button Name of KCM, plus Power Management shortcut category"
 msgid "Shortcuts: Power Management"
-msgstr "Συντομεύσεις: Διαχείριση ενέργειας"
+msgstr "Συντομεύσεις: Διαχείριση ισχύος"
 
 #: ui/GlobalConfig.qml:471
-#, fuzzy, kde-format
+#, kde-format
 msgid "Open \"Shortcuts\" settings page, \"Power Management\" section"
 msgstr ""
-"Άνοιγμα της σελίδας ρυθμίσεων «Συντομεύσεις», ενότητα «Διαχείριση ενέργειας»"
+"Άνοιγμα της σελίδας ρυθμίσεων «Συντομεύσεις», ενότητα «Διαχείριση ισχύος»"
 
 #: ui/GlobalConfig.qml:478
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@text:button Name of KCM"
 msgid "Screen Locking"
 msgstr "Κλείδωμα οθόνης"
 
 #: ui/GlobalConfig.qml:479
-#, fuzzy, kde-format
+#, kde-format
 msgid "Open \"Screen Locking\" settings page"
 msgstr "Άνοιγμα της σελίδας ρυθμίσεων «Κλείδωμα οθόνης»"
 
 #: ui/GlobalConfig.qml:486
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@text:button Name of KCM"
 msgid "Desktop Session"
 msgstr "Συνεδρία επιφάνειας εργασίας"
 
 #: ui/GlobalConfig.qml:487
-#, fuzzy, kde-format
+#, kde-format
 msgid "Open \"Desktop Session\" settings page"
 msgstr "Άνοιγμα της σελίδας ρυθμίσεων «Συνεδρία επιφάνειας εργασίας»"
 
 #: ui/GlobalConfig.qml:494
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@text:button Name of KCM"
 msgid "Activities"
 msgstr "Δραστηριότητες"
 
 #: ui/GlobalConfig.qml:495
-#, fuzzy, kde-format
+#, kde-format
 msgid "Open \"Activities\" settings page"
 msgstr "Άνοιγμα της σελίδας ρυθμίσεων «Δραστηριότητες»"
 
 #: ui/main.qml:19
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure Advanced &Settings…"
-msgstr "Προχωρημένες &ρυθμίσεις…"
+msgstr "Διαμόρφωση προχωρημένων &ρυθμίσεων…"
 
 #: ui/main.qml:44
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@text:placeholdermessage"
 msgid "Power Management settings could not be loaded"
-msgstr "Δεν ήταν δυνατή η φόρτωση των ρυθμίσεων διαχείρισης ενέργειας"
+msgstr "Δεν ήταν δυνατή η φόρτωση των ρυθμίσεων διαχείρισης ισχύος"
 
 #: ui/main.qml:66
 #, kde-format
@@ -525,7 +526,7 @@ msgid "On Low Battery"
 msgstr "Σε χαμηλή μπαταρία"
 
 #: ui/ProfileConfig.qml:25
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "Percentage value example, used for formatting brightness levels in the power "
 "management settings"
@@ -533,13 +534,13 @@ msgid "10%"
 msgstr "10%"
 
 #: ui/ProfileConfig.qml:40
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title:group"
 msgid "Suspend Session"
 msgstr "Αναστολή συνεδρίας"
 
 #: ui/ProfileConfig.qml:50
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:status"
 msgid ""
 "The action you had previously configured to happen when inactive is now "
@@ -549,7 +550,7 @@ msgstr ""
 "σύστημά σας. Επιλέξτε μια άλλη."
 
 #: ui/ProfileConfig.qml:59
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "@label:combobox Suspend action such as sleep/hibernate to perform when the "
 "system is idle"
@@ -557,13 +558,13 @@ msgid "When &inactive:"
 msgstr "Σε &αδράνεια:"
 
 #: ui/ProfileConfig.qml:70
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@accessible:name:combobox"
 msgid "Action to perform when the system is idle"
 msgstr "Ενέργεια όταν το σύστημα είναι σε αδράνεια"
 
 #: ui/ProfileConfig.qml:101
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@option:combobox"
 msgid "After %1 second"
 msgid_plural "After %1 seconds"
@@ -571,7 +572,7 @@ msgstr[0] "Μετά από %1 δευτερόλεπτο"
 msgstr[1] "Μετά από %1 δευτερόλεπτα"
 
 #: ui/ProfileConfig.qml:103
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@option:combobox"
 msgid "After %1 minute"
 msgid_plural "After %1 minutes"
@@ -580,27 +581,27 @@ msgstr[1] "Μετά από %1 λεπτά"
 
 #: ui/ProfileConfig.qml:116 ui/ProfileConfig.qml:433 ui/ProfileConfig.qml:580
 #: ui/ProfileConfig.qml:905
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "@option:combobox Choose a custom value outside the list of preset values"
 msgid "Custom…"
 msgstr "Προσαρμογή…"
 
 #: ui/ProfileConfig.qml:165
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:status"
 msgid "Disabling automatic suspend will result in higher energy consumption."
 msgstr ""
 "Η απενεργοποίηση της αυτόματης αναστολής θα αυξήσει την κατανάλωση ενέργειας."
 
 #: ui/ProfileConfig.qml:167
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:status A long duration until suspend/shutdown"
 msgid "A long duration will result in higher energy consumption."
-msgstr "Μεγάλη διάρκεια θα αυξήσει την κατανάλωση ενέργειας."
+msgstr "Η μεγάλη διάρκεια θα αυξήσει την κατανάλωση ενέργειας."
 
 #: ui/ProfileConfig.qml:182
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:status"
 msgid ""
 "The action you had previously configured for when the power button is "
@@ -610,7 +611,7 @@ msgstr ""
 "υποστηρίζεται πλέον στο σύστημά σας. Επιλέξτε μια άλλη."
 
 #: ui/ProfileConfig.qml:189
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "@label:combobox Suspend action such as sleep/hibernate to perform when the "
 "power button is pressed"
@@ -618,13 +619,13 @@ msgid "When &power button pressed:"
 msgstr "Με το πάτημα του &κουμπιού λειτουργίας:"
 
 #: ui/ProfileConfig.qml:195
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@accessible:name:combobox"
 msgid "Action to perform when the power button is pressed"
 msgstr "Ενέργεια με το πάτημα του κουμπιού λειτουργίας"
 
 #: ui/ProfileConfig.qml:227
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:status"
 msgid ""
 "The action you had previously configured for when the lid is closed is now "
@@ -634,21 +635,21 @@ msgstr ""
 "υποστηρίζεται πλέον στο σύστημά σας. Επιλέξτε μια άλλη."
 
 #: ui/ProfileConfig.qml:234
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "@label:combobox Suspend action such as sleep/hibernate to perform when the "
 "power button is pressed"
 msgid "When laptop &lid closed:"
-msgstr "Με το κλείσιμο του &καπακιού:"
+msgstr "Με το κλείσιμο του κα&πακιού:"
 
 #: ui/ProfileConfig.qml:240
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@accessible:name:combobox"
 msgid "Action to perform when the laptop lid is closed"
-msgstr "Ενέργεια με το κλείσιμο του καπακιού του φορητού"
+msgstr "Ενέργεια με το κλείσιμο του καπακιού του φορητού υπολογιστή"
 
 #: ui/ProfileConfig.qml:272
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "@text:checkbox Trigger laptop lid action even when an external monitor is "
 "connected"
@@ -656,14 +657,14 @@ msgid "Even when an external monitor is connected"
 msgstr "Ακόμα και όταν είναι συνδεδεμένη εξωτερική οθόνη"
 
 #: ui/ProfileConfig.qml:274
-#, fuzzy, kde-format
+#, kde-format
 msgid "Perform laptop lid action even when an external monitor is connected"
 msgstr ""
-"Εκτέλεση της ενέργειας καπακιού ακόμα και όταν είναι συνδεδεμένη εξωτερική "
-"οθόνη"
+"Εκτέλεση της ενέργειας κατά το κλείσιμο του καπακιού, ακόμη και με "
+"συνδεδεμένη εξωτερική οθόνη"
 
 #: ui/ProfileConfig.qml:294
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:status"
 msgid ""
 "The sleep mode you had previously configured is now unsupported on your "
@@ -673,44 +674,44 @@ msgstr ""
 "σύστημά σας. Επιλέξτε μια άλλη."
 
 #: ui/ProfileConfig.qml:301
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "@label:combobox Sleep mode selection - suspend to memory, disk or both"
 msgid "When sleeping, enter:"
 msgstr "Κατά την αναστολή, μετάβαση σε:"
 
 #: ui/ProfileConfig.qml:307
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@accessible:name:combobox"
 msgid "When sleeping, enter this power-save mode"
 msgstr "Λειτουργία εξοικονόμησης κατά την αναστολή"
 
 #: ui/ProfileConfig.qml:353
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title:group"
 msgid "Display and Brightness"
 msgstr "Οθόνη και φωτεινότητα"
 
 #: ui/ProfileConfig.qml:357
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@label:slider Brightness level"
 msgid "Change scr&een brightness:"
 msgstr "Αλλαγή φωτεινότητας ο&θόνης:"
 
 #: ui/ProfileConfig.qml:405
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@label:combobox Dim screen after X minutes"
 msgid "Di&m automatically:"
 msgstr "Αυτόματη &μείωση φωτεινότητας:"
 
 #: ui/ProfileConfig.qml:412
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@label:spinbox Dim screen after X minutes"
 msgid "Di&m automatically after:"
-msgstr "Αυτόματη &μείωση φωτεινότητας μετά από:"
+msgstr "Αυτόματη μείωση &φωτεινότητας μετά από:"
 
 #: ui/ProfileConfig.qml:417
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@option:combobox"
 msgid "%1 second"
 msgid_plural "%1 seconds"
@@ -718,7 +719,7 @@ msgstr[0] "%1 δευτερόλεπτο"
 msgstr[1] "%1 δευτερόλεπτα"
 
 #: ui/ProfileConfig.qml:419
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@option:combobox"
 msgid "%1 minute"
 msgid_plural "%1 minutes"
@@ -726,13 +727,13 @@ msgstr[0] "%1 λεπτό"
 msgstr[1] "%1 λεπτά"
 
 #: ui/ProfileConfig.qml:426
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@option:combobox Dim screen automatically"
 msgid "Never"
 msgstr "Ποτέ"
 
 #: ui/ProfileConfig.qml:481
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:status"
 msgid ""
 "The screen will not be dimmed because it is configured to turn off sooner."
@@ -741,19 +742,19 @@ msgstr ""
 "νωρίτερα."
 
 #: ui/ProfileConfig.qml:486
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@label:combobox After X minutes"
 msgid "&Turn off screen:"
-msgstr "&Απενεργοποίηση οθόνης:"
+msgstr "Απενε&ργοποίηση οθόνης:"
 
 #: ui/ProfileConfig.qml:501
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@label:spinbox After X minutes"
 msgid "Turn off screen after:"
 msgstr "Απενεργοποίηση οθόνης μετά από:"
 
 #: ui/ProfileConfig.qml:505
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@option:combobox Turn off screen (caution: watch for string length)"
 msgid "%1 second"
 msgid_plural "%1 seconds"
@@ -761,7 +762,7 @@ msgstr[0] "%1 δευτερόλεπτο"
 msgstr[1] "%1 δευτερόλεπτα"
 
 #: ui/ProfileConfig.qml:507
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@option:combobox Turn off screen (caution: watch for string length)"
 msgid "%1 minute"
 msgid_plural "%1 minutes"
@@ -769,13 +770,13 @@ msgstr[0] "%1 λεπτό"
 msgstr[1] "%1 λεπτά"
 
 #: ui/ProfileConfig.qml:514
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@option:combobox Turn off screen (caution: watch for string length)"
 msgid "Never"
 msgstr "Ποτέ"
 
 #: ui/ProfileConfig.qml:521
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "@option:combobox Choose a custom value outside the list of preset values "
 "(caution: watch for string length)"
@@ -783,13 +784,13 @@ msgid "Custom…"
 msgstr "Προσαρμογή…"
 
 #: ui/ProfileConfig.qml:560
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@label:spinbox After X minutes"
 msgid "When locked, turn off screen after:"
-msgstr "Όταν είναι κλειδωμένη, απενεργοποίηση οθόνης μετά από:"
+msgstr "Απενεργοποίηση κλειδωμένης οθόνης μετά από:"
 
 #: ui/ProfileConfig.qml:564
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@option:combobox Turn off screen (caution: watch for string length)"
 msgid "When locked: %1 second"
 msgid_plural "When locked: %1 seconds"
@@ -797,7 +798,7 @@ msgstr[0] "Κλειδωμένη: %1 δευτερόλεπτο"
 msgstr[1] "Κλειδωμένη: %1 δευτερόλεπτα"
 
 #: ui/ProfileConfig.qml:566
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@option:combobox Turn off screen (caution: watch for string length)"
 msgid "When locked: %1 minute"
 msgid_plural "When locked: %1 minutes"
@@ -805,33 +806,33 @@ msgstr[0] "Κλειδωμένη: %1 λεπτό"
 msgstr[1] "Κλειδωμένη: %1 λεπτά"
 
 #: ui/ProfileConfig.qml:573
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "@option:combobox Turn off screen after X minutes regardless of lock screen "
 "(caution: watch for string length)"
 msgid "When locked and unlocked"
-msgstr "Κλειδωμένη και ξεκλείδωτη"
+msgstr "Με κλειδωμένη ή ξεκλείδωτη οθόνη"
 
 #: ui/ProfileConfig.qml:575
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@option:combobox Turn off screen (caution: watch for string length)"
 msgid "When locked: Immediately"
 msgstr "Κλειδωμένη: Αμέσως"
 
 #: ui/ProfileConfig.qml:615
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@label:slider Brightness level"
 msgid "Change key&board brightness:"
 msgstr "Αλλαγή φωτεινότητας πλη&κτρολογίου:"
 
 #: ui/ProfileConfig.qml:663
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title:group"
 msgid "Other Settings"
 msgstr "Άλλες ρυθμίσεις"
 
 #: ui/ProfileConfig.qml:669
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "@label:combobox Power Save, Balanced or Performance profile - same options "
 "as in the Battery applet"
@@ -839,7 +840,7 @@ msgid "Switch to po&wer profile:"
 msgstr "Αλλαγή σε προφίλ &ενέργειας:"
 
 #: ui/ProfileConfig.qml:677
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "@accessible:name:combobox Power Save, Balanced or Performance profile - same "
 "options as in the Battery applet"
@@ -847,13 +848,13 @@ msgid "Switch to power profile"
 msgstr "Αλλαγή σε προφίλ ενέργειας"
 
 #: ui/ProfileConfig.qml:703
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@label:button"
 msgid "Run command or script:"
 msgstr "Εκτέλεση εντολής ή σεναρίου:"
 
 #: ui/ProfileConfig.qml:716
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "@text:button Determine what will trigger a command or script to run in this "
 "power state"
@@ -861,13 +862,13 @@ msgid "Choose run conditions"
 msgstr "Επιλογή συνθηκών εκτέλεσης"
 
 #: ui/ProfileConfig.qml:718
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@accessible:name:button"
 msgid "Choose run conditions for command or script"
 msgstr "Επιλογή συνθηκών εκτέλεσης εντολής ή σεναρίου"
 
 #: ui/ProfileConfig.qml:738
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "@text:action:menu Command or script to run for power state (On AC Power, On "
 "Battery, ...)"
@@ -875,7 +876,7 @@ msgid "When entering \"%1\" state"
 msgstr "Κατά την είσοδο στην κατάσταση «%1»"
 
 #: ui/ProfileConfig.qml:756
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "@text:action:menu Command or script to run for power state (On AC Power, On "
 "Battery, ...)"
@@ -883,13 +884,13 @@ msgid "When exiting \"%1\" state"
 msgstr "Κατά την έξοδο από την κατάσταση «%1»"
 
 #: ui/ProfileConfig.qml:774
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@text:action:menu Command or script to run"
 msgid "When inactive"
 msgstr "Σε αδράνεια"
 
 #: ui/ProfileConfig.qml:797
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "@label:textfield Command or script to run for power state (On AC Power, On "
 "Battery, ...)"
@@ -897,13 +898,13 @@ msgid "When e&ntering \"%1\" state:"
 msgstr "Κατά την &είσοδο στην κατάσταση «%1»:"
 
 #: ui/ProfileConfig.qml:804
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@label:textfield for power state (On AC Power, On Battery, ...)"
 msgid "Command or script when entering \"%1\" state"
 msgstr "Εντολή ή σενάριο κατά την είσοδο στην κατάσταση «%1»"
 
 #: ui/ProfileConfig.qml:834
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "@label:textfield Command or script to run for power state (On AC Power, On "
 "Battery, ...)"
@@ -911,31 +912,31 @@ msgid "When e&xiting \"%1\" state:"
 msgstr "Κατά την έ&ξοδο από την κατάσταση «%1»:"
 
 #: ui/ProfileConfig.qml:841
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@label:textfield for power state (On AC Power, On Battery, ...)"
 msgid "Command or script when exiting \"%1\" state"
 msgstr "Εντολή ή σενάριο κατά την έξοδο από την κατάσταση «%1»"
 
 #: ui/ProfileConfig.qml:871
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@label:textfield Command or script to run"
 msgid "When i&nactive:"
 msgstr "Σε α&δράνεια:"
 
 #: ui/ProfileConfig.qml:877
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@accessible:name:spinbox"
 msgid "Duration of inactivity before the command or script runs"
 msgstr "Διάρκεια αδράνειας πριν από την εκτέλεση της εντολής ή του σεναρίου"
 
 #: ui/ProfileConfig.qml:881
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@label:spinbox After X minutes"
 msgid "Run command or script after:"
 msgstr "Εκτέλεση εντολής ή σεναρίου μετά από:"
 
 #: ui/ProfileConfig.qml:890
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@option:combobox"
 msgid "Run after %1 second"
 msgid_plural "Run after %1 seconds"
@@ -943,7 +944,7 @@ msgstr[0] "Εκτέλεση μετά από %1 δευτερόλεπτο"
 msgstr[1] "Εκτέλεση μετά από %1 δευτερόλεπτα"
 
 #: ui/ProfileConfig.qml:892
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@option:combobox"
 msgid "Run after %1 minute"
 msgid_plural "Run after %1 minutes"
@@ -951,43 +952,43 @@ msgstr[0] "Εκτέλεση μετά από %1 λεπτό"
 msgstr[1] "Εκτέλεση μετά από %1 λεπτά"
 
 #: ui/ProfileConfig.qml:937
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@accessible:name:textfield"
 msgid "Command or script when inactive"
 msgstr "Εντολή ή σενάριο σε αδράνεια"
 
 #: ui/RunScriptEdit.qml:35
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter command or script file"
 msgstr "Εισαγάγετε εντολή ή αρχείο σεναρίου"
 
 #: ui/RunScriptEdit.qml:36
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@label:textbox accessible"
 msgid "Enter command or choose script file"
 msgstr "Εισαγάγετε εντολή ή επιλέξτε αρχείο σεναρίου"
 
 #: ui/RunScriptEdit.qml:54
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:button opens file picker"
 msgid "Choose…"
 msgstr "Επιλογή…"
 
 #: ui/RunScriptEdit.qml:55
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:button opens file picker"
 msgid "Choose script file"
 msgstr "Επιλογή αρχείου σεναρίου"
 
 #: ui/RunScriptEdit.qml:68
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title:window"
 msgid "Choose script file"
 msgstr "Επιλογή αρχείου σεναρίου"
 
 #: ui/TimeDurationComboBox.qml:22
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title:window"
 msgid "Custom Duration"
 msgstr "Προσαρμοσμένη διάρκεια"

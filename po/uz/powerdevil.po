@@ -2,7 +2,7 @@
 # Copyright (C) 2026 KDE Community
 # This file is distributed under the same license as the package.
 #
-# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <idiyevmh@gmail.com>
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: powerdevil\n"
@@ -52,7 +52,7 @@ msgstr "Kutiş rejimiga ötkaziş"
 #, kde-format
 msgctxt "@action:inmenu Global shortcut"
 msgid "Hibernate"
-msgstr "Gipenatsiya"
+msgstr "Gibernatsiya"
 
 #: actions/bundled/handlebuttonevents.cpp:61
 #, kde-format
