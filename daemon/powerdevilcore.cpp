@@ -737,6 +737,9 @@ void Core::onAcAdapterStateChanged(BatteryController::AcAdapterState state)
         m_powerCordUnpluggedNotification->setText(i18n("The power cord has been unplugged."));
 
         m_powerCordUnpluggedNotification->sendEvent();
+
+        // warn again if the battery is still low
+        emitBatteryChargePercentNotification(currentChargePercent(), 1000 /* so current is always lower than previous */);
     }
 }
 
