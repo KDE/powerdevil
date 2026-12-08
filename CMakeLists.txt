@@ -44,11 +44,11 @@ find_package(KF6 ${KF6_MIN_VERSION} REQUIRED COMPONENTS
     IdleTime
     ItemModels
     GlobalAccel
-    KIO
     Kirigami
     KCMUtils
     Notifications
     Runner
+    Service
     Solid
     XmlGui
 )

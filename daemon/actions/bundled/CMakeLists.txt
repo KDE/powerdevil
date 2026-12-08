@@ -28,9 +28,9 @@ target_dbus_files(powerdevil_keyboardbrightnesscontrolaction
     keyboardbrightnesscontrol.h PowerDevil::BundledActions::KeyboardBrightnessControl)
 
 add_powerdevil_bundled_action(dimdisplay)
-add_powerdevil_bundled_action(runscript KF6::KIOCore KF6::KIOWidgets)
+add_powerdevil_bundled_action(runscript)
 
-add_powerdevil_bundled_action(suspendsession KF6::KIOCore KF6::KIOWidgets)
+add_powerdevil_bundled_action(suspendsession)
 target_dbus_files(powerdevil_suspendsessionaction
     org.kde.Solid.PowerManagement.Actions.SuspendSession.xml
     suspendsession.h PowerDevil::BundledActions::SuspendSession)
