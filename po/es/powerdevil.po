@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: powerdevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 03:23+0000\n"
+"POT-Creation-Date: 2026-12-09 03:15+0000\n"
 "PO-Revision-Date: 2026-08-20 01:47+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -325,12 +325,12 @@ msgstr "Funcionando con batería"
 msgid "The power cord has been unplugged."
 msgstr "Se ha desconectado el cable de alimentación."
 
-#: powerdevilcore.cpp:802
+#: powerdevilcore.cpp:805
 #, kde-format
 msgid "Charging Complete"
 msgstr "Carga completa"
 
-#: powerdevilcore.cpp:802
+#: powerdevilcore.cpp:805
 #, kde-format
 msgid "Battery now fully charged."
 msgstr "La batería está completamente cargada."

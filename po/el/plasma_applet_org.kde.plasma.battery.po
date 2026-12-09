@@ -8,20 +8,21 @@
 # Antonis Geralis <capoiosct@gmail.com>, 2012, 2014.
 # Stelios <sstavra@gmail.com>, 2012, 2016.
 # Dimitris Kardarakos <dimkard@gmail.com>, 2014, 2015, 2016, 2017.
+# SPDX-FileCopyrightText: 2026 Petros Vidalis <pvidalis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_battery\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-30 02:59+0000\n"
-"PO-Revision-Date: 2024-09-09 00:00+0300\n"
-"Last-Translator: Αντώνης Γέραλης <capoiosct@gmail.com>\n"
+"PO-Revision-Date: 2026-12-07 22:31+0200\n"
+"Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-doc@kde.org>\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 24.08.0\n"
+"X-Generator: Lokalize 25.12.3\n"
 
 #: BatteryItem.qml:102
 #, kde-format
@@ -59,20 +60,16 @@ msgstr "%1%"
 #, kde-format
 msgctxt "@info Battery percentage is unknown"
 msgid "Unknown"
-msgstr ""
+msgstr "Άγνωστο"
 
 #: BatteryItem.qml:195
-#, fuzzy, kde-format
-#| msgid ""
-#| "The capacity of this battery is %1%. This means it is broken and needs a "
-#| "replacement. Please contact your hardware vendor for more details."
+#, kde-format
 msgid ""
 "This battery's health is at only %1% and it should be replaced. Contact the "
 "manufacturer."
 msgstr ""
-"Η χωρητικότητα της μπαταρίας είναι στο %1%. Αυτό σημαίνει πως είναι "
-"κατεστραμμένη και χρειάζεται αντικατάσταση. Επικοινωνήστε με τον προμηθευτή "
-"του υλικού σας για λεπτομέρειες."
+"Η υγεία της μπαταρίας έχει πέσει στο %1%. Η μπαταρία χρειάζεται "
+"αντικατάσταση. Επικοινωνήστε με τον κατασκευαστή."
 
 #: BatteryItem.qml:214
 #, kde-format
@@ -82,19 +79,18 @@ msgstr "Χρόνος για πλήρη φόρτιση:"
 #: BatteryItem.qml:215
 #, kde-format
 msgid "Remaining Time:"
-msgstr ""
+msgstr "Υπολειπόμενος χρόνος:"
 
 #: BatteryItem.qml:221
 #, kde-format
 msgctxt "@info"
 msgid "Estimating…"
-msgstr ""
+msgstr "Υπολογισμός…"
 
 #: BatteryItem.qml:231
-#, fuzzy, kde-format
-#| msgid "Battery:"
+#, kde-format
 msgid "Battery Health:"
-msgstr "Μπαταρία:"
+msgstr "Υγεία μπαταρίας:"
 
 #: BatteryItem.qml:237
 #, kde-format
@@ -103,9 +99,9 @@ msgid "%1%"
 msgstr "%1%"
 
 #: BatteryItem.qml:250
-#, kde-format
+#, fuzzy, kde-format
 msgid "Battery is configured to charge up to approximately %1%."
-msgstr ""
+msgstr "Η μπαταρία έχει ρυθμιστεί να φορτίζει έως περίπου το %1%."
 
 #: CompactRepresentation.qml:104 CompactRepresentation.qml:167
 #, kde-format
@@ -117,19 +113,20 @@ msgstr "%1%"
 #, kde-format
 msgctxt "@title:group"
 msgid "Sleep and Screen Locking after Inactivity"
-msgstr ""
+msgstr "Αναστολή λειτουργίας και κλείδωμα οθόνης μετά από αδράνεια"
 
 #: InhibitionItem.qml:58 main.qml:97 PowerProfileItem.qml:75
-#, fuzzy, kde-format
-#| msgid "Enable Power Management"
+#, kde-format
 msgid "Power Management"
-msgstr "Ενεργοποίηση της διαχείρισης ενέργειας"
+msgstr "Διαχείριση ισχύος"
 
 #: InhibitionItem.qml:63
 #, kde-format
 msgctxt "accessible-only status text"
 msgid "Automatic sleep and screen locking are currently blocked."
 msgstr ""
+"Η αυτόματη αναστολή λειτουργίας και το κλείδωμα οθόνης είναι αυτή τη στιγμή "
+"αποκλεισμένα."
 
 #: InhibitionItem.qml:65
 #, kde-format
@@ -137,6 +134,8 @@ msgctxt "accessible-only status text"
 msgid ""
 "Screen locking is currently blocked. Sleep is automatic after inactivity."
 msgstr ""
+"Το κλείδωμα οθόνης είναι αυτή τη στιγμή αποκλεισμένο. Η αναστολή λειτουργίας "
+"γίνεται αυτόματα μετά από αδράνεια."
 
 #: InhibitionItem.qml:67
 #, kde-format
@@ -144,85 +143,88 @@ msgctxt "accessible-only status text"
 msgid ""
 "Sleep is currently blocked. Screen locking is automatic after inactivity."
 msgstr ""
+"Η αναστολή λειτουργίας είναι αυτή τη στιγμή αποκλεισμένη. Το κλείδωμα οθόνης "
+"γίνεται αυτόματα μετά από αδράνεια."
 
 #: InhibitionItem.qml:69
 #, kde-format
 msgctxt "accessible-only status text"
 msgid "Sleep and screen locking are automatic after inactivity."
 msgstr ""
+"Η αναστολή λειτουργίας και το κλείδωμα οθόνης γίνονται αυτόματα μετά από "
+"αδράνεια."
 
 #: InhibitionItem.qml:93
-#, fuzzy, kde-format
-#| msgid "The battery applet has enabled system-wide inhibition"
+#, kde-format
 msgctxt "@action:button Block sleep and screen locking after inactivity"
 msgid "Manually Block Sleep and Screen Locking"
-msgstr "Η μικροεφαρμογή μπαταρίας έχει ενεργοποιήσει καθολική αποτροπή"
+msgstr "Χειροκίνητος αποκλεισμός αναστολής και κλειδώματος οθόνης"
 
 #: InhibitionItem.qml:115
 #, kde-format
 msgid "Failed to unblock automatic sleep and screen locking"
 msgstr ""
+"Αποτυχία άρσης του αποκλεισμού της αυτόματης αναστολής και του κλειδώματος "
+"οθόνης"
 
 #: InhibitionItem.qml:118
 #, kde-format
 msgid "Failed to block automatic sleep and screen locking"
 msgstr ""
+"Αποτυχία αποκλεισμού της αυτόματης αναστολής και του κλειδώματος οθόνης"
 
 #: InhibitionItem.qml:132
-#, fuzzy, kde-format
-#| msgid "The battery applet has enabled system-wide inhibition"
+#, kde-format
 msgctxt ""
 "@label corresponding to Manually Block Sleep and Screen Locking toggle"
 msgid "This will result in higher energy consumption."
-msgstr "Η μικροεφαρμογή μπαταρίας έχει ενεργοποιήσει καθολική αποτροπή"
+msgstr "Αυτό θα αυξήσει την κατανάλωση ενέργειας."
 
 #: InhibitionItem.qml:133
-#, fuzzy, kde-format
-#| msgid "The battery applet has enabled system-wide inhibition"
+#, kde-format
 msgctxt ""
 "@label accessible - the sentence about higher energy consumption must be "
 "included (EU regulations)"
 msgid ""
 "You have manually blocked automatic sleep and screen locking. This will "
 "result in higher energy consumption."
-msgstr "Η μικροεφαρμογή μπαταρίας έχει ενεργοποιήσει καθολική αποτροπή"
+msgstr ""
+"Έχετε αποκλείσει χειροκίνητα την αυτόματη αναστολή και το κλείδωμα οθόνης. "
+"Αυτό θα οδηγήσει σε μεγαλύτερη κατανάλωση ενέργειας."
 
 #: InhibitionItem.qml:140
-#, fuzzy, kde-format
-#| msgid ""
-#| "Your notebook is configured not to suspend when closing the lid while an "
-#| "external monitor is connected."
+#, kde-format
 msgctxt "Minimize the length of this string as much as possible"
 msgid ""
 "Your laptop is configured not to sleep when closing the lid while an "
 "external monitor is connected."
 msgstr ""
-"Ο φορητός υπολογιστής σας είναι διαμορφωμένος να μην μπαίνει σε αναστολή "
-"όταν κλείνει το καπάκι, σε περίπτωση που έχει συνδεθεί εξωτερική οθόνη."
+"Ο φορητός υπολογιστής δεν τίθεται σε αναστολή όταν κλείνει το καπάκι με "
+"συνδεδεμένη εξωτερική οθόνη."
 
 #: InhibitionItem.qml:160
 #, kde-format
 msgctxt "An application's reason for inhibiting sleep and/or screen locking"
 msgid "Unknown reason."
-msgstr ""
+msgstr "Άγνωστος λόγος."
 
 #: InhibitionItem.qml:167
-#, fuzzy, kde-format
-#| msgid "The battery applet has enabled system-wide inhibition"
+#, kde-format
 msgctxt ""
 "Application (1) with reason (2) has been prevented from blocking this "
 "inactivity behavior. The user can choose to allow it again."
 msgid "%1 wants to block sleep and screen locking. (%2)"
-msgstr "Η μικροεφαρμογή μπαταρίας έχει ενεργοποιήσει καθολική αποτροπή"
+msgstr ""
+"Το %1 θέλει να εμποδίσει την αναστολή λειτουργίας και το κλείδωμα οθόνης. "
+"(%2)"
 
 #: InhibitionItem.qml:169
-#, fuzzy, kde-format
-#| msgid "The battery applet has enabled system-wide inhibition"
+#, kde-format
 msgctxt ""
 "Application (1) with reason (2) has been prevented from blocking this "
 "inactivity behavior. The user can choose to allow it again."
 msgid "%1 wants to block screen locking. (%2)"
-msgstr "Η μικροεφαρμογή μπαταρίας έχει ενεργοποιήσει καθολική αποτροπή"
+msgstr "Το %1 θέλει να εμποδίσει το κλείδωμα οθόνης. (%2)"
 
 #: InhibitionItem.qml:171
 #, kde-format
@@ -230,25 +232,24 @@ msgctxt ""
 "Application (1) with reason (2) has been prevented from blocking this "
 "inactivity behavior. The user can choose to allow it again."
 msgid "%1 wants to block sleep. (%2)"
-msgstr ""
+msgstr "Το %1 θέλει να εμποδίσει την αναστολή λειτουργίας. (%2)"
 
 #: InhibitionItem.qml:175
-#, fuzzy, kde-format
-#| msgid "The battery applet has enabled system-wide inhibition"
+#, kde-format
 msgctxt ""
 "Application (1) with reason (2) is currently blocking this inactivity "
 "behavior, in addition to the user's manual block switch."
 msgid "%1 is also blocking sleep and screen locking. (%2)"
-msgstr "Η μικροεφαρμογή μπαταρίας έχει ενεργοποιήσει καθολική αποτροπή"
+msgstr ""
+"Το %1 εμποδίζει επίσης την αναστολή λειτουργίας και το κλείδωμα οθόνης. (%2)"
 
 #: InhibitionItem.qml:177
-#, fuzzy, kde-format
-#| msgid "The battery applet has enabled system-wide inhibition"
+#, kde-format
 msgctxt ""
 "Application (1) with reason (2) is currently blocking this inactivity "
 "behavior, in addition to the user's manual block switch."
 msgid "%1 is also blocking screen locking. (%2)"
-msgstr "Η μικροεφαρμογή μπαταρίας έχει ενεργοποιήσει καθολική αποτροπή"
+msgstr "Το %1 εμποδίζει επίσης το κλείδωμα οθόνης. (%2)"
 
 #: InhibitionItem.qml:179
 #, kde-format
@@ -256,25 +257,23 @@ msgctxt ""
 "Application (1) with reason (2) is currently blocking this inactivity "
 "behavior, in addition to the user's manual block switch."
 msgid "%1 is also blocking sleep. (%2)"
-msgstr ""
+msgstr "Το %1 εμποδίζει επίσης την αναστολή λειτουργίας. (%2)"
 
 #: InhibitionItem.qml:183
-#, fuzzy, kde-format
-#| msgid "The battery applet has enabled system-wide inhibition"
+#, kde-format
 msgctxt ""
 "Application (1) with reason (2) is currently blocking this inactivity "
 "behavior, the user can choose to unblock it."
 msgid "%1 is blocking sleep and screen locking. (%2)"
-msgstr "Η μικροεφαρμογή μπαταρίας έχει ενεργοποιήσει καθολική αποτροπή"
+msgstr "Το %1 εμποδίζει την αναστολή λειτουργίας και το κλείδωμα οθόνης. (%2)"
 
 #: InhibitionItem.qml:185
-#, fuzzy, kde-format
-#| msgid "The battery applet has enabled system-wide inhibition"
+#, kde-format
 msgctxt ""
 "Application (1) with reason (2) is currently blocking this inactivity "
 "behavior, the user can choose to unblock it."
 msgid "%1 is blocking screen locking. (%2)"
-msgstr "Η μικροεφαρμογή μπαταρίας έχει ενεργοποιήσει καθολική αποτροπή"
+msgstr "Το %1 εμποδίζει το κλείδωμα οθόνης. (%2)"
 
 #: InhibitionItem.qml:187
 #, kde-format
@@ -282,7 +281,7 @@ msgctxt ""
 "Application (1) with reason (2) is currently blocking this inactivity "
 "behavior, the user can choose to unblock it."
 msgid "%1 is blocking sleep. (%2)"
-msgstr ""
+msgstr "Το %1 εμποδίζει την αναστολή λειτουργίας. (%2)"
 
 #: InhibitionItem.qml:195
 #, kde-format
@@ -290,7 +289,7 @@ msgctxt ""
 "@action:button Prevent an app from blocking automatic sleep and screen "
 "locking after inactivity"
 msgid "Unblock"
-msgstr ""
+msgstr "Άρση αποκλεισμού"
 
 #: InhibitionItem.qml:203
 #, kde-format
@@ -298,61 +297,55 @@ msgctxt ""
 "@action:button Undo preventing an app from blocking automatic sleep and "
 "screen locking after inactivity"
 msgid "Allow"
-msgstr ""
+msgstr "Να επιτρέπεται"
 
 #: main.qml:76
-#, fuzzy, kde-format
-#| msgid "The battery applet has enabled system-wide inhibition"
+#, kde-format
 msgid "The battery applet has enabled suppressing sleep and screen locking"
-msgstr "Η μικροεφαρμογή μπαταρίας έχει ενεργοποιήσει καθολική αποτροπή"
+msgstr ""
+"Η μικροεφαρμογή μπαταρίας έχει ενεργοποιήσει την αποτροπή αναστολής και "
+"κλειδώματος οθόνης"
 
 #: main.qml:97
-#, fuzzy, kde-format
-#| msgid "Power and Battery"
+#, kde-format
 msgid "Power & Battery"
 msgstr "Ενέργεια και μπαταρία"
 
 #: main.qml:116
 #, kde-format
 msgid "Battery is not present in the bay"
-msgstr ""
+msgstr "Η μπαταρία δεν βρίσκεται στη θέση της"
 
 #: main.qml:127
 #, kde-format
 msgctxt "@info:status"
 msgid "Battery level unknown"
-msgstr ""
+msgstr "Άγνωστο επίπεδο μπαταρίας"
 
 #: main.qml:133
-#, fuzzy, kde-format
-#| msgid "%1%. Plugged in, not Charging"
+#, kde-format
 msgid "Battery at %1%, not Charging"
-msgstr "%1%. Συνδεδεμένο, δεν φορτίζει"
+msgstr "Μπαταρία στο %1%, δεν φορτίζει"
 
 #: main.qml:135
-#, fuzzy, kde-format
-#| msgid "%1%. Plugged in, not Charging"
+#, kde-format
 msgid "Battery at %1%, plugged in but still discharging"
-msgstr "%1%. Συνδεδεμένο, δεν φορτίζει"
+msgstr "Μπαταρία στο %1%, συνδεδεμένη αλλά εξακολουθεί να αποφορτίζεται"
 
 #: main.qml:137
-#, fuzzy, kde-format
-#| msgid "%1%. Plugged in, not Charging"
+#, kde-format
 msgid "Battery at %1%, Charging"
-msgstr "%1%. Συνδεδεμένο, δεν φορτίζει"
+msgstr "Μπαταρία στο %1%. Φορτίζει"
 
 #: main.qml:140
-#, fuzzy, kde-format
-#| msgctxt "tooltip: placeholder is the battery ID"
-#| msgid "Battery %1:"
+#, kde-format
 msgid "Battery at %1%"
-msgstr "Μπαταρία %1:"
+msgstr "Μπαταρία στο %1%"
 
 #: main.qml:148
-#, fuzzy, kde-format
-#| msgid "Show the percentage of &charge on the battery"
+#, kde-format
 msgid "The power supply is not powerful enough to charge the battery"
-msgstr "Εμφάνιση ποσοστού &φόρτισης της μπαταρίας"
+msgstr "Το τροφοδοτικό δεν είναι αρκετά ισχυρό για να φορτίσει τη μπαταρία"
 
 #: main.qml:152
 #, kde-format
@@ -360,19 +353,16 @@ msgid "No Batteries Available"
 msgstr "Καμιά μπαταρία διαθέσιμη"
 
 #: main.qml:159
-#, fuzzy, kde-format
-#| msgid "Fully Charged"
+#, kde-format
 msgctxt "time until fully charged - HH:MM"
 msgid "%1 until fully charged"
-msgstr "Πλήρως φορτισμένη"
+msgstr "%1 έως την πλήρη φόρτιση"
 
 #: main.qml:161
-#, fuzzy, kde-format
-#| msgctxt "%1 is remaining time, %2 is percentage"
-#| msgid "%1 Remaining (%2%)"
+#, kde-format
 msgctxt "remaining time left of battery usage - HH:MM"
 msgid "%1 remaining"
-msgstr "%1 Απομένει (%2%)"
+msgstr "Απομένει %1"
 
 #: main.qml:164
 #, kde-format
@@ -380,78 +370,82 @@ msgid "Not charging"
 msgstr "Εκτός φόρτισης"
 
 #: main.qml:169
-#, kde-format
+#, fuzzy, kde-format
 msgid ""
 "Automatic sleep and screen locking are disabled; middle-click to re-enable"
 msgstr ""
+"Η αυτόματη αναστολή και το κλείδωμα οθόνης είναι απενεργοποιημένα· μεσαίο "
+"κλικ για επανενεργοποίηση"
 
 #: main.qml:171
 #, kde-format
 msgid "Middle-click to disable automatic sleep and screen locking"
 msgstr ""
+"Μεσαίο κλικ για απενεργοποίηση της αυτόματης αναστολής και του κλειδώματος "
+"οθόνης"
 
 #: main.qml:177
 #, kde-format
 msgid "An application has requested activating Performance mode"
 msgid_plural "%1 applications have requested activating Performance mode"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Μια εφαρμογή ζήτησε ενεργοποίηση της λειτουργίας επιδόσεων"
+msgstr[1] "%1 εφαρμογές ζήτησαν ενεργοποίηση της λειτουργίας επιδόσεων"
 
 #: main.qml:181
 #, kde-format
 msgid "System is in Performance mode; scroll to change"
-msgstr ""
+msgstr "Το σύστημα είναι σε λειτουργία επιδόσεων· κύλιση για αλλαγή"
 
 #: main.qml:185
-#, kde-format
+#, fuzzy, kde-format
 msgid "An application has requested activating Power Save mode"
 msgid_plural "%1 applications have requested activating Power Save mode"
 msgstr[0] ""
+"Μια εφαρμογή ζήτησε ενεργοποίηση της λειτουργίας εξοικονόμησης ενέργειας"
 msgstr[1] ""
+"%1 εφαρμογές ζήτησαν ενεργοποίηση της λειτουργίας εξοικονόμησης ενέργειας"
 
 #: main.qml:189
-#, kde-format
+#, fuzzy, kde-format
 msgid "System is in Power Save mode; scroll to change"
 msgstr ""
+"Το σύστημα είναι σε λειτουργία εξοικονόμησης ενέργειας· κύλιση για αλλαγή"
 
 #: main.qml:192
-#, kde-format
+#, fuzzy, kde-format
 msgid "System is in Balanced Power mode; scroll to change"
-msgstr ""
+msgstr "Το σύστημα είναι σε ισορροπημένη λειτουργία· κύλιση για αλλαγή"
 
 #: main.qml:310
-#, fuzzy, kde-format
-#| msgid "Show charge &information"
+#, kde-format
 msgid "&Show Energy Information…"
-msgstr "Εμφάνιση &πληροφοριών φόρτισης"
+msgstr "Εμφάνιση &πληροφοριών ενέργειας…"
 
 #: main.qml:316
-#, fuzzy, kde-format
-#| msgid "Show percentage"
+#, kde-format
 msgid "Show Battery Percentage on Icon When Not Fully Charged"
-msgstr "Εμφάνιση ποσοστού"
+msgstr ""
+"Εμφάνιση ποσοστού μπαταρίας στο εικονίδιο όταν δεν είναι πλήρως φορτισμένη"
 
 #: main.qml:327
-#, fuzzy, kde-format
-#| msgid "&Configure Power Saving..."
+#, kde-format
 msgid "&Configure Power Management…"
-msgstr "&Διαμόρφωση της εξοικονόμησης ενέργειας..."
+msgstr "&Διαμόρφωση διαχείρισης ισχύος…"
 
 #: PowerProfileItem.qml:40
-#, fuzzy, kde-format
-#| msgid "Power Settings"
+#, kde-format
 msgid "Power Save"
-msgstr "Ρυθμίσεις ενέργειας"
+msgstr "Εξοικονόμηση ενέργειας"
 
 #: PowerProfileItem.qml:44
 #, kde-format
 msgid "Balanced"
-msgstr ""
+msgstr "Ισορροπημένη"
 
 #: PowerProfileItem.qml:48
 #, kde-format
 msgid "Performance"
-msgstr ""
+msgstr "Επιδόσεις"
 
 #: PowerProfileItem.qml:65
 #, kde-format
@@ -462,19 +456,18 @@ msgstr "Προφίλ ενέργειας"
 #, kde-format
 msgctxt "Power profile"
 msgid "Automatic"
-msgstr ""
+msgstr "Αυτόματο"
 
 #: PowerProfileItem.qml:110
-#, fuzzy, kde-format
-#| msgid "No Batteries Available"
+#, kde-format
 msgctxt "Power profile"
 msgid "Not available"
-msgstr "Καμιά μπαταρία διαθέσιμη"
+msgstr "Μη διαθέσιμο"
 
 #: PowerProfileItem.qml:150
-#, kde-format
+#, fuzzy, kde-format
 msgid "Failed to activate %1 mode"
-msgstr ""
+msgstr "Αποτυχία ενεργοποίησης της λειτουργίας %1"
 
 #: PowerProfileItem.qml:227
 #, kde-format
@@ -482,18 +475,21 @@ msgid ""
 "Performance mode has been disabled to reduce heat generation because the "
 "computer has detected that it may be sitting on your lap."
 msgstr ""
+"Η λειτουργία επιδόσεων απενεργοποιήθηκε για να μειωθεί η θερμότητα, επειδή ο "
+"υπολογιστής εντόπισε ότι ίσως βρίσκεται στα γόνατά σας."
 
 #: PowerProfileItem.qml:229
 #, kde-format
 msgid ""
 "Performance mode is unavailable because the computer is running too hot."
 msgstr ""
+"Η λειτουργία επιδόσεων δεν είναι διαθέσιμη, επειδή ο υπολογιστής έχει "
+"υπερθερμανθεί."
 
 #: PowerProfileItem.qml:231
-#, fuzzy, kde-format
-#| msgid "Power management is disabled"
+#, kde-format
 msgid "Performance mode is unavailable."
-msgstr "Η διαχείριση ενέργειας είναι απενεργοποιημένη"
+msgstr "Η λειτουργία επιδόσεων δεν είναι διαθέσιμη."
 
 #: PowerProfileItem.qml:247
 #, kde-format
@@ -501,24 +497,26 @@ msgid ""
 "Performance may be lowered to reduce heat generation because the computer "
 "has detected that it may be sitting on your lap."
 msgstr ""
+"Οι επιδόσεις μπορεί να μειωθούν για να περιοριστεί η θερμότητα, επειδή ο "
+"υπολογιστής εντόπισε ότι ίσως βρίσκεται στα γόνατά σας."
 
 #: PowerProfileItem.qml:249
 #, kde-format
 msgid "Performance may be reduced because the computer is running too hot."
 msgstr ""
+"Οι επιδόσεις μπορεί να μειωθούν, επειδή ο υπολογιστής έχει υπερθερμανθεί."
 
 #: PowerProfileItem.qml:251
-#, fuzzy, kde-format
-#| msgid "Power management is disabled"
+#, kde-format
 msgid "Performance may be reduced."
-msgstr "Η διαχείριση ενέργειας είναι απενεργοποιημένη"
+msgstr "Οι επιδόσεις ίσως είναι μειωμένες."
 
 #: PowerProfileItem.qml:264
-#, kde-format
+#, fuzzy, kde-format
 msgid "One application has requested activating %2:"
 msgid_plural "%1 applications have requested activating %2:"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Μια εφαρμογή ζήτησε ενεργοποίηση του %2:"
+msgstr[1] "%1 εφαρμογές ζήτησαν ενεργοποίηση του %2:"
 
 #: PowerProfileItem.qml:287
 #, kde-format
@@ -526,17 +524,17 @@ msgctxt ""
 "%1 is the name of the application, %2 is the reason provided by it for "
 "activating performance mode"
 msgid "%1: %2"
-msgstr ""
+msgstr "%1: %2"
 
 #: PowerProfileItem.qml:305
 #, kde-format
 msgid "The TLP service automatically controls power profiles"
-msgstr ""
+msgstr "Η υπηρεσία TLP ελέγχει αυτόματα τα προφίλ ενέργειας"
 
 #: PowerProfileItem.qml:307
 #, kde-format
 msgid "Power profiles are not supported on your device."
-msgstr ""
+msgstr "Τα προφίλ ενέργειας δεν υποστηρίζονται στη συσκευή σας."
 
 #: PowerProfileItem.qml:308
 #, kde-kuit-format
@@ -545,6 +543,9 @@ msgid ""
 "<command>power-profiles-daemon</command> package using your distribution's "
 "package manager and restarting the system."
 msgstr ""
+"Τα προφίλ ενέργειας ίσως υποστηρίζονται στη συσκευή σας.<nl/>Δοκιμάστε να "
+"εγκαταστήσετε το πακέτο <command>power-profiles-daemon</command> από τον "
+"διαχειριστή πακέτων της διανομής σας και επανεκκινήστε το σύστημα."
 
 #, fuzzy
 #~| msgctxt "tooltip: placeholder is the battery ID"

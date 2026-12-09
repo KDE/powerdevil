@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fc57ad16a28d02dea100ceb1c60de14e\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 03:23+0000\n"
+"POT-Creation-Date: 2026-12-09 03:15+0000\n"
 "PO-Revision-Date: 2026-04-07 20:35\n"
 "Last-Translator: Zmicier <zmicerturok@gmail.com>\n"
 "Language-Team: Belarusian\n"
@@ -333,12 +333,12 @@ msgstr "Сілкуецца ад батарэі"
 msgid "The power cord has been unplugged."
 msgstr "Провад сілкавання адлучаны."
 
-#: powerdevilcore.cpp:802
+#: powerdevilcore.cpp:805
 #, kde-format
 msgid "Charging Complete"
 msgstr "Зараджанне завершана"
 
-#: powerdevilcore.cpp:802
+#: powerdevilcore.cpp:805
 #, kde-format
 msgid "Battery now fully charged."
 msgstr "Батарэя цалкам зараджаная."

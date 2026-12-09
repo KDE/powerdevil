@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the PACKAGE package.
 #
 # Toussis Manolis <manolis@koppermind.homelinux.org>, 2008, 2009.
-# Petros Vidalis <p_vidalis@hotmail.com>, 2009, 2010.
+# SPDX-FileCopyrightText: 2009, 2010, 2026 Petros Vidalis <p_vidalis@hotmail.com>
 # Dimitrios Glentadakis <dglent@gmail.com>, 2011, 2012.
 # SPDX-FileCopyrightText: 2012, 2014, 2024 Antonis Geralis <capoiosct@gmail.com>
 # Stelios <sstavra@gmail.com>, 2012, 2013, 2021.
@@ -11,16 +11,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: powerdevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 03:23+0000\n"
-"PO-Revision-Date: 2024-09-19 16:39+0300\n"
-"Last-Translator: Antonis Geralis <capoiosct@gmail.com>\n"
+"POT-Creation-Date: 2026-12-09 03:15+0000\n"
+"PO-Revision-Date: 2026-12-07 22:32+0200\n"
+"Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 24.08.1\n"
+"X-Generator: Lokalize 25.12.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -90,18 +90,15 @@ msgid "Toggle Keyboard Backlight"
 msgstr "Εναλλαγή φωτισμού πληκτρολογίου"
 
 #: actions/bundled/powerprofile.cpp:70
-#, fuzzy, kde-format
-#| msgctxt "Note this is a KRunner keyword"
-#| msgid "power profile"
+#, kde-format
 msgid "Switch Power Profile"
-msgstr "προφίλ ενέργειας"
+msgstr "Εναλλαγή προφίλ ενέργειας"
 
 #: controllers/backlightbrightness.cpp:190 controllers/kwinbrightness.cpp:51
-#, fuzzy, kde-format
-#| msgid "Locking Screen"
+#, kde-format
 msgctxt "Display label"
 msgid "Built-in Screen"
-msgstr "Κλείδωμα οθόνης"
+msgstr "Ενσωματωμένη οθόνη"
 
 #: controllers/kwinbrightness.cpp:55
 #, kde-format
@@ -124,12 +121,10 @@ msgstr ""
 "διαχείριση ισχύος"
 
 #: powerdevilapp.cpp:106
-#, fuzzy, kde-format
-#| msgctxt "@info:credit"
-#| msgid "(c) 2015-2019 Kai Uwe Broulik"
+#, kde-format
 msgctxt "@info:credit"
 msgid "© 2015–2019 Kai Uwe Broulik"
-msgstr "(c) 2015-2019 Kai Uwe Broulik"
+msgstr "© 2015–2019 Kai Uwe Broulik"
 
 #: powerdevilapp.cpp:107
 #, kde-format
@@ -184,10 +179,9 @@ msgid "Extra Battery Added"
 msgstr "Προστέθηκε επιπλέον μπαταρία"
 
 #: powerdevilcore.cpp:472
-#, fuzzy, kde-format
-#| msgid "The computer will no longer go to sleep."
+#, kde-format
 msgid "The system will no longer go to sleep."
-msgstr "Ο υπολογιστής δεν θα εισέρχεται πλέον σε κοίμηση."
+msgstr "Το σύστημα δεν θα εισέρχεται πλέον σε αναστολή."
 
 #: powerdevilcore.cpp:538
 #, kde-format
@@ -202,22 +196,16 @@ msgid "Device Battery Low (%1% Remaining)"
 msgstr "Χαμηλή ισχύς μπαταρίας συσκευής (απομένει %1%)"
 
 #: powerdevilcore.cpp:544
-#, fuzzy, kde-format
-#| msgctxt "Placeholder is device name"
-#| msgid ""
-#| "The battery in \"%1\" is running low, and the device may turn off at any "
-#| "time. Please recharge or replace the battery."
+#, kde-format
 msgctxt "Placeholder is device name"
 msgid "The battery in “%1” is running low. Please recharge the battery."
-msgstr ""
-"Η ισχύς της μπαταρίας στο \"%1\" είναι χαμηλή και η συσκευή ενδέχεται να "
-"απενεργοποιηθεί οποιαδήποτε στιγμή. Φορτίστε ή αντικαταστήστε τη μπαταρία."
+msgstr "Η στάθμη της μπαταρίας στο «%1» πέφτει. Φορτίστε τη μπαταρία."
 
 #: powerdevilcore.cpp:546
 #, kde-format
 msgctxt "Placeholder is device name"
 msgid "The battery in “%1” is running low."
-msgstr ""
+msgstr "Η στάθμη της μπαταρίας στο «%1» πέφτει."
 
 #: powerdevilcore.cpp:552
 #, kde-format
@@ -230,10 +218,9 @@ msgid "Keyboard Battery Low (%1% Remaining)"
 msgstr "Χαμηλή ισχύς μπαταρίας πληκτρολογίου (απομένει %1%)"
 
 #: powerdevilcore.cpp:566
-#, fuzzy, kde-format
-#| msgid "Mouse Battery Low (%1% Remaining)"
+#, kde-format
 msgid "Phone Battery Low (%1% Remaining)"
-msgstr "Χαμηλή ισχύς μπαταρίας ποντικιού (απομένει %1%)"
+msgstr "Χαμηλή στάθμη μπαταρίας τηλεφώνου (απομένει %1%)"
 
 #: powerdevilcore.cpp:570
 #, kde-format
@@ -241,75 +228,60 @@ msgid "Bluetooth Device Battery Low (%1% Remaining)"
 msgstr "Χαμηλή ισχύς μπαταρίας συσκευής bluetooth (απομένει %1%)"
 
 #: powerdevilcore.cpp:610
-#, fuzzy, kde-format
-#| msgid ""
-#| "Battery running low - to continue using your computer, plug it in or shut "
-#| "it down and change the battery."
+#, kde-format
 msgid ""
 "Ensure that the power cord is plugged in all the way and provides enough "
 "power."
 msgstr ""
-"Η ισχύς της μπαταρίας σας είναι χαμηλή - gia na xrhsimopoi;hsete τον "
-"υπολογιστή σας, συνδέστε τον στο ρεύμα ή απενεργοποιήστε τον και αλλάξτε τη "
-"μπαταρία."
+"Βεβαιωθείτε ότι το καλώδιο τροφοδοσίας έχει μπει μέχρι τέρμα και παρέχει "
+"αρκετή ισχύ."
 
 #: powerdevilcore.cpp:612
 #, kde-format
 msgid "Plug in the power cord."
-msgstr ""
+msgstr "Συνδέστε το καλώδιο τροφοδοσίας."
 
 #: powerdevilcore.cpp:636
-#, fuzzy, kde-format
-#| msgid "The computer will be put into standby in 1 second."
-#| msgid_plural "The computer will be put into standby in %1 seconds."
+#, kde-format
 msgid "The system will shut down in 60 seconds."
-msgstr "Ο υπολογιστής θα μεταβεί σε κατάσταση αναμονής σε 1 δευτερόλεπτο."
+msgstr "Ο υπολογιστής θα τερματιστεί σε 60 δευτερόλεπτα."
 
 #: powerdevilcore.cpp:638
-#, fuzzy, kde-format
-#| msgid "Shut down"
+#, kde-format
 msgctxt ""
 "@action:button Shut down without waiting for the battery critical timer"
 msgid "Shut Down Now"
-msgstr "Τερματισμός"
+msgstr "Τερματισμός τώρα"
 
 #: powerdevilcore.cpp:644
-#, fuzzy, kde-format
-#| msgid "The computer will be suspended to RAM in 1 second."
-#| msgid_plural "The computer will be suspended to RAM in %1 seconds."
+#, kde-format
 msgid "The system will hibernate in 60 seconds."
-msgstr "Θα γίνει αναστολή του υπολογιστή στη μνήμη RAM σε 1 δευτερόλεπτο."
+msgstr "Το σύστημα θα τεθεί σε νάρκη σε 60 δευτερόλεπτα."
 
 #: powerdevilcore.cpp:646
-#, fuzzy, kde-format
-#| msgid "Hibernate"
+#, kde-format
 msgctxt ""
 "@action:button Enter hibernation mode without waiting for the battery "
 "critical timer"
 msgid "Hibernate Now"
-msgstr "Νάρκη"
+msgstr "Νάρκη τώρα"
 
 #: powerdevilcore.cpp:652
-#, fuzzy, kde-format
-#| msgid "The computer will be suspended to RAM in 1 second."
-#| msgid_plural "The computer will be suspended to RAM in %1 seconds."
+#, kde-format
 msgid "The system will go to sleep in 60 seconds."
-msgstr "Θα γίνει αναστολή του υπολογιστή στη μνήμη RAM σε 1 δευτερόλεπτο."
+msgstr "Θα γίνει αναστολή του συστήματος σε 60 δευτερόλεπτα."
 
 #: powerdevilcore.cpp:654
-#, fuzzy, kde-format
-#| msgctxt "Suspend to RAM"
-#| msgid "Sleep"
+#, kde-format
 msgctxt ""
 "@action:button Suspend to ram without waiting for the battery critical timer"
 msgid "Sleep Now"
-msgstr "Κοίμηση"
+msgstr "Αναστολή τώρα"
 
 #: powerdevilcore.cpp:660
-#, fuzzy, kde-format
-#| msgid "Battery level critical. Please save your work."
+#, kde-format
 msgid "Please save your work."
-msgstr "Το επίπεδο της μπαταρίας είναι κρίσιμο. Αποθηκεύστε την εργασία σας."
+msgstr "Αποθηκεύστε την εργασία σας."
 
 #: powerdevilcore.cpp:666
 #, kde-format
@@ -330,10 +302,9 @@ msgid "Battery Critical (%1% Remaining)"
 msgstr "Ισχύς μπαταρίας κρίσιμη (%1% απομένει)"
 
 #: powerdevilcore.cpp:717
-#, fuzzy, kde-format
-#| msgid "AC Adapter Plugged In"
+#, kde-format
 msgid "Power Cord Plugged In"
-msgstr "Ο μετασχηματιστής AC είναι συνδεδεμένος"
+msgstr "Το καλώδιο τροφοδοσίας συνδέθηκε"
 
 #: powerdevilcore.cpp:718
 #, kde-format
@@ -341,16 +312,14 @@ msgid "The computer will no longer go to sleep."
 msgstr "Ο υπολογιστής δεν θα εισέρχεται πλέον σε κοίμηση."
 
 #: powerdevilcore.cpp:720
-#, fuzzy, kde-format
-#| msgid "Running on AC power"
+#, kde-format
 msgid "Running on AC Power"
-msgstr "Εκτελείται με ισχύ εναλλασσόμενου ρεύματος"
+msgstr "Τροφοδοσία από το ρεύμα"
 
 #: powerdevilcore.cpp:721
-#, fuzzy, kde-format
-#| msgid "The power adapter has been plugged in."
+#, kde-format
 msgid "The power cord has been plugged in."
-msgstr "Ο φορτιστής ρεύματος συνδέθηκε."
+msgstr "Το καλώδιο τροφοδοσίας έχει συνδεθεί."
 
 #: powerdevilcore.cpp:736
 #, kde-format
@@ -358,17 +327,16 @@ msgid "Running on Battery Power"
 msgstr "Εκτελείται με την ισχύ της μπαταρίας"
 
 #: powerdevilcore.cpp:737
-#, fuzzy, kde-format
-#| msgid "The power adapter has been unplugged."
+#, kde-format
 msgid "The power cord has been unplugged."
-msgstr "Ο φορτιστής ρεύματος αποσυνδέθηκε."
+msgstr "Το καλώδιο τροφοδοσίας έχει αποσυνδεθεί."
 
-#: powerdevilcore.cpp:802
+#: powerdevilcore.cpp:805
 #, kde-format
 msgid "Charging Complete"
 msgstr "Φόρτιση πλήρης"
 
-#: powerdevilcore.cpp:802
+#: powerdevilcore.cpp:805
 #, kde-format
 msgid "Battery now fully charged."
 msgstr "Η μπαταρία είναι τώρα πλήρως φορτισμένη."
@@ -380,12 +348,10 @@ msgid "Increase Screen Brightness"
 msgstr "Αύξηση λαμπρότητας οθόνης"
 
 #: powerdevilscreenbrightnessagent.cpp:149
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu Global shortcut"
-#| msgid "Increase Screen Brightness"
+#, kde-format
 msgctxt "@action:inmenu Global shortcut"
 msgid "Increase Screen Brightness by 1%"
-msgstr "Αύξηση λαμπρότητας οθόνης"
+msgstr "Αύξηση φωτεινότητας οθόνης κατά 1%"
 
 #: powerdevilscreenbrightnessagent.cpp:156
 #, kde-format
@@ -394,12 +360,10 @@ msgid "Decrease Screen Brightness"
 msgstr "Μείωση λαμπρότητας οθόνης"
 
 #: powerdevilscreenbrightnessagent.cpp:163
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu Global shortcut"
-#| msgid "Decrease Screen Brightness"
+#, kde-format
 msgctxt "@action:inmenu Global shortcut"
 msgid "Decrease Screen Brightness by 1%"
-msgstr "Μείωση λαμπρότητας οθόνης"
+msgstr "Μείωση φωτεινότητας οθόνης κατά 1%"
 
 #~ msgctxt "Placeholder is device name"
 #~ msgid ""
