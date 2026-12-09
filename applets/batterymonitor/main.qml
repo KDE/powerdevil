@@ -19,7 +19,7 @@ import org.kde.plasma.core as PlasmaCore
 import org.kde.plasma.plasmoid
 import org.kde.kirigami as Kirigami
 
-import org.kde.plasma.private.batterymonitor
+import org.kde.plasma.private.inhibition
 import org.kde.plasma.private.battery
 
 PlasmoidItem {
