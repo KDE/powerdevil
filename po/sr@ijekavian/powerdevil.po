@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: powerdevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 01:10+0000\n"
+"POT-Creation-Date: 2026-12-09 01:09+0000\n"
 "PO-Revision-Date: 2026-10-02 11:27+0200\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -329,12 +329,12 @@ msgstr "На батеријском напајању"
 msgid "The power cord has been unplugged."
 msgstr "Кабл за напајање је извучен."
 
-#: powerdevilcore.cpp:805
+#: powerdevilcore.cpp:808
 #, kde-format
 msgid "Charging Complete"
 msgstr "Пуњење довршено"
 
-#: powerdevilcore.cpp:805
+#: powerdevilcore.cpp:808
 #, kde-format
 msgid "Battery now fully charged."
 msgstr "Батерија је сада потпуно напуњена."
