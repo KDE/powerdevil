@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_battery\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-30 00:56+0000\n"
+"POT-Creation-Date: 2026-12-09 17:57+0000\n"
 "PO-Revision-Date: 2026-10-05 18:11+0300\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -100,7 +100,7 @@ msgctxt "Placeholder is battery health percentage"
 msgid "%1%"
 msgstr "%1 %"
 
-#: BatteryItem.qml:250
+#: BatteryItem.qml:250 main.qml:150
 #, kde-format
 msgid "Battery is configured to charge up to approximately %1%."
 msgstr "Akku on asetettu latautumaan noin %1 prosenttiin."
@@ -337,34 +337,34 @@ msgstr "Varaus %1 %, latautuu"
 msgid "Battery at %1%"
 msgstr "Akun varaus %1 %"
 
-#: main.qml:148
+#: main.qml:152
 #, kde-format
 msgid "The power supply is not powerful enough to charge the battery"
 msgstr "Virtalähde ei ole tarpeeksi tehokas lataamaan akkua"
 
-#: main.qml:152
+#: main.qml:157
 #, kde-format
 msgid "No batteries available"
 msgstr "Ei akkuja käytettävissä"
 
-#: main.qml:159
+#: main.qml:164
 #, kde-format
 msgctxt "time until fully charged - HH:MM"
 msgid "%1 until fully charged"
 msgstr "%1 täyteen lataukseen"
 
-#: main.qml:161
+#: main.qml:166
 #, kde-format
 msgctxt "remaining time left of battery usage - HH:MM"
 msgid "%1 remaining"
 msgstr "%1 jäljellä"
 
-#: main.qml:164
+#: main.qml:169
 #, kde-format
 msgid "Not charging"
 msgstr "Ei lataudu"
 
-#: main.qml:169
+#: main.qml:174
 #, kde-format
 msgid ""
 "Automatic sleep and screen locking are disabled; middle-click to re-enable"
@@ -372,7 +372,7 @@ msgstr ""
 "Automaattinen valmiustila ja näytönlukitus on poistettu käytöstä; ota "
 "uudelleen käyttöön keskinapsautuksella"
 
-#: main.qml:171
+#: main.qml:176
 #, kde-format
 msgid "Middle-click to disable automatic sleep and screen locking"
 msgstr ""
@@ -380,47 +380,47 @@ msgstr ""
 "keskinapsautuksella"
 
 # Käännös on väännetty mutkalle, jotta %2:n sijaksi saadaan nominatiivi
-#: main.qml:177
+#: main.qml:182
 #, kde-format
 msgid "An application has requested activating Performance mode"
 msgid_plural "%1 applications have requested activating Performance mode"
 msgstr[0] "Sovellus on pyytänyt ottamaan käyttöön suorituskykytilan"
 msgstr[1] "%1 sovellusta on pyytänyt ottamaan käyttöön suorituskykytilan"
 
-#: main.qml:181
+#: main.qml:186
 #, kde-format
 msgid "System is in Performance mode; scroll to change"
 msgstr "Järjestelmä on suorituskykytilassa; muuta vierittämällä"
 
 # Käännös on väännetty mutkalle, jotta %2:n sijaksi saadaan nominatiivi
-#: main.qml:185
+#: main.qml:190
 #, kde-format
 msgid "An application has requested activating Power Save mode"
 msgid_plural "%1 applications have requested activating Power Save mode"
 msgstr[0] "Sovellus on pyytänyt ottamaan käyttöön virransäästötilan"
 msgstr[1] "%1 sovellusta on pyytänyt ottamaan käyttöön virransäästötilan"
 
-#: main.qml:189
+#: main.qml:194
 #, kde-format
 msgid "System is in Power Save mode; scroll to change"
 msgstr "Järjestelmä on virransäästötilassa; muuta vierittämällä"
 
-#: main.qml:192
+#: main.qml:197
 #, kde-format
 msgid "System is in Balanced Power mode; scroll to change"
 msgstr "Järjestelmä on tasapainoisessa tilassa; muuta vierittämällä"
 
-#: main.qml:310
+#: main.qml:315
 #, kde-format
 msgid "&Show Energy Information…"
 msgstr "Näytä &virrankulutustiedot…"
 
-#: main.qml:316
+#: main.qml:321
 #, kde-format
 msgid "Show Battery Percentage on Icon When Not Fully Charged"
 msgstr "Näytä kuvakkeessa akun varaus, ellei varaus ole täysi"
 
-#: main.qml:327
+#: main.qml:332
 #, kde-format
 msgid "&Configure Power Management…"
 msgstr "&Virransäästön asetukset…"

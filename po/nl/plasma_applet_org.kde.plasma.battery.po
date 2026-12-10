@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-30 00:56+0000\n"
+"POT-Creation-Date: 2026-12-09 17:57+0000\n"
 "PO-Revision-Date: 2026-10-02 12:13+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -91,7 +91,7 @@ msgctxt "Placeholder is battery health percentage"
 msgid "%1%"
 msgstr "%1%"
 
-#: BatteryItem.qml:250
+#: BatteryItem.qml:250 main.qml:150
 #, kde-format
 msgid "Battery is configured to charge up to approximately %1%."
 msgstr "Batterij is geconfigureerd om op te laden tot ongeveer %1%."
@@ -325,34 +325,34 @@ msgstr "Batterij op %1%, wordt opgeladen"
 msgid "Battery at %1%"
 msgstr "Batterij op %1%"
 
-#: main.qml:148
+#: main.qml:152
 #, kde-format
 msgid "The power supply is not powerful enough to charge the battery"
 msgstr "Het voedingsapparaat is niet krachtig genoeg om de batterij te laden"
 
-#: main.qml:152
+#: main.qml:157
 #, kde-format
 msgid "No batteries available"
 msgstr "Geen batterijen beschikbaar"
 
-#: main.qml:159
+#: main.qml:164
 #, kde-format
 msgctxt "time until fully charged - HH:MM"
 msgid "%1 until fully charged"
 msgstr "%1 tot volledig opgeladen"
 
-#: main.qml:161
+#: main.qml:166
 #, kde-format
 msgctxt "remaining time left of battery usage - HH:MM"
 msgid "%1 remaining"
 msgstr "%1 resterend"
 
-#: main.qml:164
+#: main.qml:169
 #, kde-format
 msgid "Not charging"
 msgstr "Niet bezig met laden"
 
-#: main.qml:169
+#: main.qml:174
 #, kde-format
 msgid ""
 "Automatic sleep and screen locking are disabled; middle-click to re-enable"
@@ -360,52 +360,52 @@ msgstr ""
 "Automatisch slapen en vergrendelen van scherm zijn uitgeschakeld; opnieuw "
 "inschakelen met midden-klik"
 
-#: main.qml:171
+#: main.qml:176
 #, kde-format
 msgid "Middle-click to disable automatic sleep and screen locking"
 msgstr ""
 "Midden-klik om automatisch slapen en vergrendelen van scherm uit te schakelen"
 
-#: main.qml:177
+#: main.qml:182
 #, kde-format
 msgid "An application has requested activating Performance mode"
 msgid_plural "%1 applications have requested activating Performance mode"
 msgstr[0] "Een toepassing heeft activering gevraagd van modus Prestatie"
 msgstr[1] "%1 toepassingen hebben activering gevraagd van modus Prestatie"
 
-#: main.qml:181
+#: main.qml:186
 #, kde-format
 msgid "System is in Performance mode; scroll to change"
 msgstr "Systeem is in modus prestatie; schuif om te wijzigen"
 
-#: main.qml:185
+#: main.qml:190
 #, kde-format
 msgid "An application has requested activating Power Save mode"
 msgid_plural "%1 applications have requested activating Power Save mode"
 msgstr[0] "Een toepassing heeft activering gevraagd van modus Energie sparen"
 msgstr[1] "%1 toepassingen hebben activering gevraagd van modus Energie sparen"
 
-#: main.qml:189
+#: main.qml:194
 #, kde-format
 msgid "System is in Power Save mode; scroll to change"
 msgstr "Systeem is in modus energie besparen; schuif om te wijzigen"
 
-#: main.qml:192
+#: main.qml:197
 #, kde-format
 msgid "System is in Balanced Power mode; scroll to change"
 msgstr "Systeem is in modus gebalanceerde energie; schuif om te wijzigen"
 
-#: main.qml:310
+#: main.qml:315
 #, kde-format
 msgid "&Show Energy Information…"
 msgstr "Energie-informatie &tonen…"
 
-#: main.qml:316
+#: main.qml:321
 #, kde-format
 msgid "Show Battery Percentage on Icon When Not Fully Charged"
 msgstr "Percentage batterij tonen op pictogram indien niet volledig geladen"
 
-#: main.qml:327
+#: main.qml:332
 #, kde-format
 msgid "&Configure Power Management…"
 msgstr "Energiebeheer &configureren…"

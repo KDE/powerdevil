@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_battery\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-30 00:56+0000\n"
+"POT-Creation-Date: 2026-12-09 17:57+0000\n"
 "PO-Revision-Date: 2026-10-15 13:49+0300\n"
 "Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -97,7 +97,7 @@ msgctxt "Placeholder is battery health percentage"
 msgid "%1%"
 msgstr "%1 %"
 
-#: BatteryItem.qml:250
+#: BatteryItem.qml:250 main.qml:150
 #, kde-format
 msgid "Battery is configured to charge up to approximately %1%."
 msgstr "Baterija ir konfigurēta uzlādēties līdz aptuveni %1%."
@@ -331,34 +331,34 @@ msgstr "Baterijas līmenis ir %1 %, lādē"
 msgid "Battery at %1%"
 msgstr "Baterijas līmenis ir %1 %"
 
-#: main.qml:148
+#: main.qml:152
 #, kde-format
 msgid "The power supply is not powerful enough to charge the battery"
 msgstr "Barošanas avots nav gana jaudīgs, lai lādētu bateriju"
 
-#: main.qml:152
+#: main.qml:157
 #, kde-format
 msgid "No batteries available"
 msgstr "Baterijas nav pieejamas"
 
-#: main.qml:159
+#: main.qml:164
 #, kde-format
 msgctxt "time until fully charged - HH:MM"
 msgid "%1 until fully charged"
 msgstr "%1 līdz pilnai uzlādei"
 
-#: main.qml:161
+#: main.qml:166
 #, kde-format
 msgctxt "remaining time left of battery usage - HH:MM"
 msgid "%1 remaining"
 msgstr "%1 atlicis"
 
-#: main.qml:164
+#: main.qml:169
 #, kde-format
 msgid "Not charging"
 msgstr "Nelādē"
 
-#: main.qml:169
+#: main.qml:174
 #, kde-format
 msgid ""
 "Automatic sleep and screen locking are disabled; middle-click to re-enable"
@@ -366,13 +366,13 @@ msgstr ""
 "Automātiskā ekrāna slēgšana un iesnaudināšana ir izslēgta. Ieslēdziet ar "
 "peles vidējo pogu."
 
-#: main.qml:171
+#: main.qml:176
 #, kde-format
 msgid "Middle-click to disable automatic sleep and screen locking"
 msgstr ""
 "Izslēdziet automātisko iesnaudināšanu un ekrāna slēgšanu ar peles vidējo pogu"
 
-#: main.qml:177
+#: main.qml:182
 #, kde-format
 msgid "An application has requested activating Performance mode"
 msgid_plural "%1 applications have requested activating Performance mode"
@@ -380,12 +380,12 @@ msgstr[0] "%1 programma ir pieprasījusi aktivizēt veiktspējas režīmu"
 msgstr[1] "%1 programmas ir pieprasījušas aktivizēt veiktspējas režīmu"
 msgstr[2] "%1 programmu ir pieprasījušas aktivizēt veiktspējas režīmu"
 
-#: main.qml:181
+#: main.qml:186
 #, kde-format
 msgid "System is in Performance mode; scroll to change"
 msgstr "Sistēma atrodas veiktspējas režīmā. Ritiniet, lai mainītu."
 
-#: main.qml:185
+#: main.qml:190
 #, kde-format
 msgid "An application has requested activating Power Save mode"
 msgid_plural "%1 applications have requested activating Power Save mode"
@@ -393,27 +393,27 @@ msgstr[0] "%1 programma ir pieprasījusi aktivizēt energotaupības režīmu"
 msgstr[1] "%1 programmas ir pieprasījušas aktivizēt energotaupības režīmu"
 msgstr[2] "%1 programmu ir pieprasījušas aktivizēt energotaupības režīmu"
 
-#: main.qml:189
+#: main.qml:194
 #, kde-format
 msgid "System is in Power Save mode; scroll to change"
 msgstr "Sistēma atrodas energotaupības režīmā. Ritiniet, lai mainītu"
 
-#: main.qml:192
+#: main.qml:197
 #, kde-format
 msgid "System is in Balanced Power mode; scroll to change"
 msgstr "Sistēma atrodas līdzsvara režīmā. Ritiniet, lai mainītu"
 
-#: main.qml:310
+#: main.qml:315
 #, kde-format
 msgid "&Show Energy Information…"
 msgstr "&Rādīt energopatēriņa informāciju..."
 
-#: main.qml:316
+#: main.qml:321
 #, kde-format
 msgid "Show Battery Percentage on Icon When Not Fully Charged"
 msgstr "Rādīt baterijas atlikumu procentos uz ikonas, kad nav pilnībā uzlādēta"
 
-#: main.qml:327
+#: main.qml:332
 #, kde-format
 msgid "&Configure Power Management…"
 msgstr "&Konfigurēt energokontroli..."

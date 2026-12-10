@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-30 00:56+0000\n"
+"POT-Creation-Date: 2026-12-09 17:57+0000\n"
 "PO-Revision-Date: 2023-01-08 09:43+0100\n"
 "Last-Translator: Phu Hung Nguyen <phu.nguyen@kdemail.net>\n"
 "Language-Team: Vietnamese <kde-l10n-vi@kde.org>\n"
@@ -94,7 +94,7 @@ msgctxt "Placeholder is battery health percentage"
 msgid "%1%"
 msgstr "%1%"
 
-#: BatteryItem.qml:250
+#: BatteryItem.qml:250 main.qml:150
 #, kde-format
 msgid "Battery is configured to charge up to approximately %1%."
 msgstr "Pin được cấu hình để sạc đến khoảng %1%."
@@ -343,88 +343,88 @@ msgstr "Pin ở mức %1%, đang sạc"
 msgid "Battery at %1%"
 msgstr "Pin ở mức %1%"
 
-#: main.qml:148
+#: main.qml:152
 #, kde-format
 msgid "The power supply is not powerful enough to charge the battery"
 msgstr "Nguồn điện không đủ mạnh để sạc được pin này"
 
-#: main.qml:152
+#: main.qml:157
 #, fuzzy, kde-format
 #| msgid "No Batteries Available"
 msgid "No batteries available"
 msgstr "Hiện không có pin nào"
 
-#: main.qml:159
+#: main.qml:164
 #, kde-format
 msgctxt "time until fully charged - HH:MM"
 msgid "%1 until fully charged"
 msgstr "Còn %1 đến khi sạc đầy"
 
-#: main.qml:161
+#: main.qml:166
 #, kde-format
 msgctxt "remaining time left of battery usage - HH:MM"
 msgid "%1 remaining"
 msgstr "Còn được %1"
 
-#: main.qml:164
+#: main.qml:169
 #, kde-format
 msgid "Not charging"
 msgstr "Đang không sạc"
 
-#: main.qml:169
+#: main.qml:174
 #, fuzzy, kde-format
 #| msgid "Automatic sleep and screen locking are disabled"
 msgid ""
 "Automatic sleep and screen locking are disabled; middle-click to re-enable"
 msgstr "Việc tự động ngủ và khoá màn hình đã bị tắt"
 
-#: main.qml:171
+#: main.qml:176
 #, fuzzy, kde-format
 #| msgctxt "Minimize the length of this string as much as possible"
 #| msgid "Manually block sleep and screen locking"
 msgid "Middle-click to disable automatic sleep and screen locking"
 msgstr "Ngăn cản thủ công việc ngủ và khoá màn hình"
 
-#: main.qml:177
+#: main.qml:182
 #, kde-format
 msgid "An application has requested activating Performance mode"
 msgid_plural "%1 applications have requested activating Performance mode"
 msgstr[0] "%1 ứng dụng đã yêu cầu kích hoạt chế độ \"Ưu tiên hiệu năng\""
 
-#: main.qml:181
+#: main.qml:186
 #, fuzzy, kde-format
 #| msgid "System is in Performance mode"
 msgid "System is in Performance mode; scroll to change"
 msgstr "Hệ thống đang trong chế độ \"Ưu tiên hiệu năng\""
 
-#: main.qml:185
+#: main.qml:190
 #, kde-format
 msgid "An application has requested activating Power Save mode"
 msgid_plural "%1 applications have requested activating Power Save mode"
 msgstr[0] "%1 ứng dụng đã yêu cầu kích hoạt chế độ \"Tiết kiệm điện\""
 
-#: main.qml:189
+#: main.qml:194
 #, fuzzy, kde-format
 #| msgid "System is in Power Save mode"
 msgid "System is in Power Save mode; scroll to change"
 msgstr "Hệ thống đang trong chế độ \"Tiết kiệm điện\""
 
-#: main.qml:192
+#: main.qml:197
 #, kde-format
 msgid "System is in Balanced Power mode; scroll to change"
 msgstr ""
 
-#: main.qml:310
+#: main.qml:315
 #, kde-format
 msgid "&Show Energy Information…"
 msgstr "&Hiện thông tin năng lượng…"
 
-#: main.qml:316
+#: main.qml:321
 #, kde-format
 msgid "Show Battery Percentage on Icon When Not Fully Charged"
 msgstr "Hiện phần trăm pin trên biểu tượng khi chưa sạc đầy"
 
-#: main.qml:327
+#: main.qml:332
 #, fuzzy, kde-format
 #| msgid "&Configure Energy Saving…"
 msgid "&Configure Power Management…"

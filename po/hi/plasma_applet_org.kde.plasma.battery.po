@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_battery\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-30 00:56+0000\n"
+"POT-Creation-Date: 2026-12-09 17:57+0000\n"
 "PO-Revision-Date: 2021-08-13 02:10+0530\n"
 "Last-Translator: Raghavendra Kamath <raghu@raghukamath.com>\n"
 "Language-Team: kde-hindi\n"
@@ -100,7 +100,7 @@ msgctxt "Placeholder is battery health percentage"
 msgid "%1%"
 msgstr "%1%"
 
-#: BatteryItem.qml:250
+#: BatteryItem.qml:250 main.qml:150
 #, fuzzy, kde-format
 #| msgid "Your battery is configured to only charge up to %1%."
 msgid "Battery is configured to charge up to approximately %1%."
@@ -355,48 +355,48 @@ msgstr "बैटरी %1% पर है, चार्ज हो रहा ह�
 msgid "Battery at %1%"
 msgstr "बैटरी %1% पर है"
 
-#: main.qml:148
+#: main.qml:152
 #, kde-format
 msgid "The power supply is not powerful enough to charge the battery"
 msgstr "बिजली की आपूर्ति बैटरी को चार्ज करने के लिए पर्याप्त शक्तिशाली नहीं है।"
 
-#: main.qml:152
+#: main.qml:157
 #, kde-format
 msgid "No batteries available"
 msgstr ""
 
-#: main.qml:159
+#: main.qml:164
 #, kde-format
 msgctxt "time until fully charged - HH:MM"
 msgid "%1 until fully charged"
 msgstr "%1 पूर्णता: चार्ज होने तक"
 
-#: main.qml:161
+#: main.qml:166
 #, kde-format
 msgctxt "remaining time left of battery usage - HH:MM"
 msgid "%1 remaining"
 msgstr "%1 बाकी"
 
-#: main.qml:164
+#: main.qml:169
 #, kde-format
 msgid "Not charging"
 msgstr "चार्ज नहीं हो रहा है"
 
-#: main.qml:169
+#: main.qml:174
 #, fuzzy, kde-format
 #| msgid "Automatic sleep and screen locking are disabled"
 msgid ""
 "Automatic sleep and screen locking are disabled; middle-click to re-enable"
 msgstr "स्वचालित निद्रा और स्क्रीन तालाबंदी अक्षम हैं"
 
-#: main.qml:171
+#: main.qml:176
 #, fuzzy, kde-format
 #| msgctxt "Minimize the length of this string as much as possible"
 #| msgid "Inhibit automatic sleep and screen locking"
 msgid "Middle-click to disable automatic sleep and screen locking"
 msgstr "स्वचालित निद्रा और स्क्रीन तालाबंदी को रोकें"
 
-#: main.qml:177
+#: main.qml:182
 #, fuzzy, kde-format
 #| msgid "One application has requested activating %2:"
 #| msgid_plural "%1 applications have requested activating %2:"
@@ -405,12 +405,12 @@ msgid_plural "%1 applications have requested activating Performance mode"
 msgstr[0] "एक अनुप्रयोग ने %2 को सक्रिय करने का अनुरोध किया है :"
 msgstr[1] "%1 अनुप्रयोगों ने %2 को सक्रिय करने का अनुरोध किया है :"
 
-#: main.qml:181
+#: main.qml:186
 #, kde-format
 msgid "System is in Performance mode; scroll to change"
 msgstr ""
 
-#: main.qml:185
+#: main.qml:190
 #, fuzzy, kde-format
 #| msgid "One application has requested activating %2:"
 #| msgid_plural "%1 applications have requested activating %2:"
@@ -419,28 +419,28 @@ msgid_plural "%1 applications have requested activating Power Save mode"
 msgstr[0] "एक अनुप्रयोग ने %2 को सक्रिय करने का अनुरोध किया है :"
 msgstr[1] "%1 अनुप्रयोगों ने %2 को सक्रिय करने का अनुरोध किया है :"
 
-#: main.qml:189
+#: main.qml:194
 #, kde-format
 msgid "System is in Power Save mode; scroll to change"
 msgstr ""
 
-#: main.qml:192
+#: main.qml:197
 #, kde-format
 msgid "System is in Balanced Power mode; scroll to change"
 msgstr ""
 
-#: main.qml:310
+#: main.qml:315
 #, kde-format
 msgid "&Show Energy Information…"
 msgstr "ऊर्जा की जानकारी दिखाएं…"
 
-#: main.qml:316
+#: main.qml:321
 #, fuzzy, kde-format
 #| msgid "Show Battery Percentage on Icon"
 msgid "Show Battery Percentage on Icon When Not Fully Charged"
 msgstr "प्रतीक पर बैटरी प्रतिशत दिखाएं"
 
-#: main.qml:327
+#: main.qml:332
 #, fuzzy, kde-format
 #| msgid "&Configure Energy Saving…"
 msgid "&Configure Power Management…"

@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.battery\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-30 00:56+0000\n"
+"POT-Creation-Date: 2026-12-09 17:57+0000\n"
 "PO-Revision-Date: 2026-09-14 20:10+0200\n"
 "Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-i18n-doc@kde.org>\n"
@@ -97,7 +97,7 @@ msgctxt "Placeholder is battery health percentage"
 msgid "%1%"
 msgstr "%1%"
 
-#: BatteryItem.qml:250
+#: BatteryItem.qml:250 main.qml:150
 #, kde-format
 msgid "Battery is configured to charge up to approximately %1%."
 msgstr "Batéria je nakonfigurovaná tak, aby sa nabíjala približne na %1%."
@@ -325,34 +325,34 @@ msgstr "Batéria na %1%, nabíja sa"
 msgid "Battery at %1%"
 msgstr "Batéria na %1%"
 
-#: main.qml:148
+#: main.qml:152
 #, kde-format
 msgid "The power supply is not powerful enough to charge the battery"
 msgstr "Zdroj energie nie je dostatočne výkonný na nabitie batérie"
 
-#: main.qml:152
+#: main.qml:157
 #, kde-format
 msgid "No batteries available"
 msgstr "Nie sú dostupné žiadne batérie"
 
-#: main.qml:159
+#: main.qml:164
 #, kde-format
 msgctxt "time until fully charged - HH:MM"
 msgid "%1 until fully charged"
 msgstr "%1 do úplného nabitia"
 
-#: main.qml:161
+#: main.qml:166
 #, kde-format
 msgctxt "remaining time left of battery usage - HH:MM"
 msgid "%1 remaining"
 msgstr "%1 zostáva"
 
-#: main.qml:164
+#: main.qml:169
 #, kde-format
 msgid "Not charging"
 msgstr "Nenabíja sa"
 
-#: main.qml:169
+#: main.qml:174
 #, kde-format
 msgid ""
 "Automatic sleep and screen locking are disabled; middle-click to re-enable"
@@ -360,14 +360,14 @@ msgstr ""
 "Automatický režim spánku a uzamknutie obrazovky sú vypnuté; opätovným "
 "kliknutím stredným tlačidlom myši ich zapnete."
 
-#: main.qml:171
+#: main.qml:176
 #, kde-format
 msgid "Middle-click to disable automatic sleep and screen locking"
 msgstr ""
 "Kliknutím prostredným tlačidlom myši vypnete automatický režim spánku a "
 "uzamknutie obrazovky"
 
-#: main.qml:177
+#: main.qml:182
 #, kde-format
 msgid "An application has requested activating Performance mode"
 msgid_plural "%1 applications have requested activating Performance mode"
@@ -375,12 +375,12 @@ msgstr[0] "An application has requested activating Performance mode"
 msgstr[1] "%1 aplikácie požiadali o aktiváciu režimu Vysokého výkonu"
 msgstr[2] "%1 aplikácií požiadalo o aktiváciu režimu Vysokého výkonu"
 
-#: main.qml:181
+#: main.qml:186
 #, kde-format
 msgid "System is in Performance mode; scroll to change"
 msgstr "System je v režime Vysokého výkonu; kolieskom myši zmeníte"
 
-#: main.qml:185
+#: main.qml:190
 #, kde-format
 msgid "An application has requested activating Power Save mode"
 msgid_plural "%1 applications have requested activating Power Save mode"
@@ -388,27 +388,27 @@ msgstr[0] "Aplikácia požiadala o aktiváciu Úsporného režimu"
 msgstr[1] "%1 aplikácie požiadali o aktiváciu Úsporného režimu"
 msgstr[2] "%1 aplikácií požiadalo o aktiváciu Úsporného režimu"
 
-#: main.qml:189
+#: main.qml:194
 #, kde-format
 msgid "System is in Power Save mode; scroll to change"
 msgstr "System je v režime Šetrenia energie; kolieskom myši zmeníte"
 
-#: main.qml:192
+#: main.qml:197
 #, kde-format
 msgid "System is in Balanced Power mode; scroll to change"
 msgstr "System je v režime Vyvážený; kolieskom myši zmeníte"
 
-#: main.qml:310
+#: main.qml:315
 #, kde-format
 msgid "&Show Energy Information…"
 msgstr "Zo&braziť informácie o energii…"
 
-#: main.qml:316
+#: main.qml:321
 #, kde-format
 msgid "Show Battery Percentage on Icon When Not Fully Charged"
 msgstr "Zobrazenie percenta batérie na ikone, keď nie je úplne nabitá"
 
-#: main.qml:327
+#: main.qml:332
 #, kde-format
 msgid "&Configure Power Management…"
 msgstr "Nastaviť správu napájania..."
