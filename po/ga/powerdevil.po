@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdebase/powerdevil.po\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 03:15+0000\n"
+"POT-Creation-Date: 2026-12-11 03:16+0000\n"
 "PO-Revision-Date: 2026-05-01 17:24+0100\n"
 "Last-Translator: charlotte <altronic25@protonmail.com>\n"
 "Language-Team: Irish\n"
@@ -56,17 +56,20 @@ msgid "Hibernate"
 msgstr "Geimhrigh"
 
 #: actions/bundled/handlebuttonevents.cpp:61
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@action:inmenu Global shortcut, used for long presses of the power button"
+#| msgid "Power Down"
 msgctxt "@action:inmenu Global shortcut"
-msgid "Power Off"
-msgstr "Múch"
+msgid "Power Button"
+msgstr "Múch Cumhacht"
 
 #: actions/bundled/handlebuttonevents.cpp:75
 #, kde-format
 msgctxt ""
 "@action:inmenu Global shortcut, used for long presses of the power button"
-msgid "Power Down"
-msgstr "Múch Cumhacht"
+msgid "Power Button Long Press"
+msgstr ""
 
 #: actions/bundled/keyboardbrightnesscontrol.cpp:51
 #, kde-format
@@ -358,6 +361,10 @@ msgstr "Laghdaigh Gile an Scáileáin"
 msgctxt "@action:inmenu Global shortcut"
 msgid "Decrease Screen Brightness by 1%"
 msgstr "Laghdaigh Gile an Scáileáin 1%"
+
+#~ msgctxt "@action:inmenu Global shortcut"
+#~ msgid "Power Off"
+#~ msgstr "Múch"
 
 #~ msgctxt "Placeholder is device name"
 #~ msgid ""

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: powerdevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 03:15+0000\n"
+"POT-Creation-Date: 2026-12-11 03:16+0000\n"
 "PO-Revision-Date: 2026-02-08 22:14+0000\n"
 "Last-Translator: César A. P. Cláudio <cesarapclaudio@gmail.com>\n"
 "Language-Team: pt\n"
@@ -61,17 +61,21 @@ msgid "Hibernate"
 msgstr "Hibernar"
 
 #: actions/bundled/handlebuttonevents.cpp:61
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@action:inmenu Global shortcut, used for long presses of the power button"
+#| msgid "Power Down"
 msgctxt "@action:inmenu Global shortcut"
-msgid "Power Off"
+msgid "Power Button"
 msgstr "Encerrar"
 
 #: actions/bundled/handlebuttonevents.cpp:75
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "When power button pressed"
 msgctxt ""
 "@action:inmenu Global shortcut, used for long presses of the power button"
-msgid "Power Down"
-msgstr "Encerrar"
+msgid "Power Button Long Press"
+msgstr "Quando carregar no botão de energia"
 
 #: actions/bundled/keyboardbrightnesscontrol.cpp:51
 #, kde-format
@@ -373,6 +377,10 @@ msgctxt "@action:inmenu Global shortcut"
 msgid "Decrease Screen Brightness by 1%"
 msgstr "Diminuir o brilho do ecrã por 1%"
 
+#~ msgctxt "@action:inmenu Global shortcut"
+#~ msgid "Power Off"
+#~ msgstr "Encerrar"
+
 #~ msgctxt "Placeholder is device name"
 #~ msgid ""
 #~ "The battery in Bluetooth device \"%1\" is running low, and the device may "
@@ -435,9 +443,6 @@ msgstr "Diminuir o brilho do ecrã por 1%"
 
 #~ msgid "When laptop lid closed"
 #~ msgstr "Quando fechar o tampo do portátil"
-
-#~ msgid "When power button pressed"
-#~ msgstr "Quando carregar no botão de energia"
 
 #~ msgctxt "@label:slider Brightness level"
 #~ msgid "Level"

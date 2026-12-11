@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: powerdevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 03:15+0000\n"
+"POT-Creation-Date: 2026-12-11 03:16+0000\n"
 "PO-Revision-Date: 2014-08-11 12:48+0200\n"
 "Last-Translator: Sönke Dibbern <s_dibbern@web.de>\n"
 "Language-Team: Low Saxon <kde-i18n-nds@kde.org>\n"
@@ -59,15 +59,16 @@ msgstr "Infreren"
 #: actions/bundled/handlebuttonevents.cpp:61
 #, kde-format
 msgctxt "@action:inmenu Global shortcut"
-msgid "Power Off"
+msgid "Power Button"
 msgstr ""
 
 #: actions/bundled/handlebuttonevents.cpp:75
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "When power button pressed"
 msgctxt ""
 "@action:inmenu Global shortcut, used for long presses of the power button"
-msgid "Power Down"
-msgstr ""
+msgid "Power Button Long Press"
+msgstr "Bi't Drücken vun den Anmaakknoop"
 
 #: actions/bundled/keyboardbrightnesscontrol.cpp:51
 #, kde-format
@@ -461,9 +462,6 @@ msgstr "Schirm düüsterer maken"
 
 #~ msgid "When laptop lid closed"
 #~ msgstr "Wenn Klappreeknerdeckel tomaakt warrt"
-
-#~ msgid "When power button pressed"
-#~ msgstr "Bi't Drücken vun den Anmaakknoop"
 
 #~ msgctxt "@label:slider Brightness level"
 #~ msgid "Level"

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fc57ad16a28d02dea100ceb1c60de14e\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 03:15+0000\n"
+"POT-Creation-Date: 2026-12-11 03:16+0000\n"
 "PO-Revision-Date: 2026-04-07 20:35\n"
 "Last-Translator: Zmicier <zmicerturok@gmail.com>\n"
 "Language-Team: Belarusian\n"
@@ -59,17 +59,21 @@ msgid "Hibernate"
 msgstr "Перавесці ў рэжым сну"
 
 #: actions/bundled/handlebuttonevents.cpp:61
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@action:inmenu Global shortcut, used for long presses of the power button"
+#| msgid "Power Down"
 msgctxt "@action:inmenu Global shortcut"
-msgid "Power Off"
-msgstr "Выключыць"
+msgid "Power Button"
+msgstr "Адключэнне сілкавання"
 
 #: actions/bundled/handlebuttonevents.cpp:75
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "When power button pressed"
 msgctxt ""
 "@action:inmenu Global shortcut, used for long presses of the power button"
-msgid "Power Down"
-msgstr "Адключэнне сілкавання"
+msgid "Power Button Long Press"
+msgstr "Калі націснутая кнопка сілкавання"
 
 #: actions/bundled/keyboardbrightnesscontrol.cpp:51
 #, kde-format
@@ -367,6 +371,10 @@ msgctxt "@action:inmenu Global shortcut"
 msgid "Decrease Screen Brightness by 1%"
 msgstr "Паменшыць яркасць экрана на 1%"
 
+#~ msgctxt "@action:inmenu Global shortcut"
+#~ msgid "Power Off"
+#~ msgstr "Выключыць"
+
 #~ msgctxt "Placeholder is device name"
 #~ msgid ""
 #~ "The battery in Bluetooth device \"%1\" is running low, and the device may "
@@ -424,9 +432,6 @@ msgstr "Паменшыць яркасць экрана на 1%"
 
 #~ msgid "When laptop lid closed"
 #~ msgstr "Калі закрыта вечка ноўтбука"
-
-#~ msgid "When power button pressed"
-#~ msgstr "Калі націснутая кнопка сілкавання"
 
 #~ msgctxt "@label:slider Brightness level"
 #~ msgid "Level"

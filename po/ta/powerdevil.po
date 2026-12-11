@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: powerdevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 03:15+0000\n"
+"POT-Creation-Date: 2026-12-11 03:16+0000\n"
 "PO-Revision-Date: 2026-05-02 18:11+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -54,17 +54,21 @@ msgid "Hibernate"
 msgstr "ஆழுறங்கு"
 
 #: actions/bundled/handlebuttonevents.cpp:61
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@action:inmenu Global shortcut, used for long presses of the power button"
+#| msgid "Power Down"
 msgctxt "@action:inmenu Global shortcut"
-msgid "Power Off"
-msgstr "கணினியை நிறுத்து"
+msgid "Power Button"
+msgstr "கணினியை உடனடியாக நிறுத்து"
 
 #: actions/bundled/handlebuttonevents.cpp:75
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "When power button pressed"
 msgctxt ""
 "@action:inmenu Global shortcut, used for long presses of the power button"
-msgid "Power Down"
-msgstr "கணினியை உடனடியாக நிறுத்து"
+msgid "Power Button Long Press"
+msgstr "ஆற்றல் பட்டன் அழுத்தப்படும்போது"
 
 #: actions/bundled/keyboardbrightnesscontrol.cpp:51
 #, kde-format
@@ -355,6 +359,10 @@ msgctxt "@action:inmenu Global shortcut"
 msgid "Decrease Screen Brightness by 1%"
 msgstr "திரையின் பிரகாசத்தை 1% குறை"
 
+#~ msgctxt "@action:inmenu Global shortcut"
+#~ msgid "Power Off"
+#~ msgstr "கணினியை நிறுத்து"
+
 #~ msgctxt "Placeholder is device name"
 #~ msgid ""
 #~ "The battery in Bluetooth device \"%1\" is running low, and the device may "
@@ -416,9 +424,6 @@ msgstr "திரையின் பிரகாசத்தை 1% குறை"
 
 #~ msgid "When laptop lid closed"
 #~ msgstr "மடிக்கணினியின் மூடி மூடப்படும்போது"
-
-#~ msgid "When power button pressed"
-#~ msgstr "ஆற்றல் பட்டன் அழுத்தப்படும்போது"
 
 #~ msgctxt "@label:slider Brightness level"
 #~ msgid "Level"

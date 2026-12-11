@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: desktop_kdebase\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 03:15+0000\n"
+"POT-Creation-Date: 2026-12-11 03:16+0000\n"
 "PO-Revision-Date: 2008-11-06 22:08+0100\n"
 "Last-Translator: Eduard Werner <edi.werner@gmx.de>\n"
 "Language-Team: en_US <kde-i18n-doc@lists.kde.org>\n"
@@ -54,17 +54,21 @@ msgid "Hibernate"
 msgstr "Zymski spar"
 
 #: actions/bundled/handlebuttonevents.cpp:61
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@action:inmenu Global shortcut, used for long presses of the power button"
+#| msgid "Power Down"
 msgctxt "@action:inmenu Global shortcut"
-msgid "Power Off"
+msgid "Power Button"
 msgstr "Hasnyć"
 
 #: actions/bundled/handlebuttonevents.cpp:75
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "When power button pressed"
 msgctxt ""
 "@action:inmenu Global shortcut, used for long presses of the power button"
-msgid "Power Down"
-msgstr "Hasnyć"
+msgid "Power Button Long Press"
+msgstr "Hdyž so zapinak stłóči"
 
 #: actions/bundled/keyboardbrightnesscontrol.cpp:51
 #, kde-format
@@ -382,6 +386,10 @@ msgctxt "@action:inmenu Global shortcut"
 msgid "Decrease Screen Brightness by 1%"
 msgstr "Swětłosć wobrazowki pomjeńšić"
 
+#~ msgctxt "@action:inmenu Global shortcut"
+#~ msgid "Power Off"
+#~ msgstr "Hasnyć"
+
 #~ msgctxt "Placeholder is device name"
 #~ msgid ""
 #~ "The battery in Bluetooth device \"%1\" is running low, and the device may "
@@ -450,9 +458,6 @@ msgstr "Swětłosć wobrazowki pomjeńšić"
 
 #~ msgid "When laptop lid closed"
 #~ msgstr "Hdyž so laptop začini"
-
-#~ msgid "When power button pressed"
-#~ msgstr "Hdyž so zapinak stłóči"
 
 #~ msgctxt "@label:slider Brightness level"
 #~ msgid "Level"

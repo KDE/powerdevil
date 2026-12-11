@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: powerdevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 03:15+0000\n"
+"POT-Creation-Date: 2026-12-11 03:16+0000\n"
 "PO-Revision-Date: 2026-05-01 13:32+0300\n"
 "Last-Translator: Moo <<>>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
@@ -60,17 +60,21 @@ msgid "Hibernate"
 msgstr "Užmigdyti"
 
 #: actions/bundled/handlebuttonevents.cpp:61
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@action:inmenu Global shortcut, used for long presses of the power button"
+#| msgid "Power Down"
 msgctxt "@action:inmenu Global shortcut"
-msgid "Power Off"
-msgstr "Išjungti"
+msgid "Power Button"
+msgstr "Staigiai išjungti"
 
 #: actions/bundled/handlebuttonevents.cpp:75
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "When power button pressed"
 msgctxt ""
 "@action:inmenu Global shortcut, used for long presses of the power button"
-msgid "Power Down"
-msgstr "Staigiai išjungti"
+msgid "Power Button Long Press"
+msgstr "Paspaudus maitinimo mygtuką"
 
 #: actions/bundled/keyboardbrightnesscontrol.cpp:51
 #, kde-format
@@ -363,6 +367,10 @@ msgctxt "@action:inmenu Global shortcut"
 msgid "Decrease Screen Brightness by 1%"
 msgstr "Sumažinti ekrano ryškumą 1%"
 
+#~ msgctxt "@action:inmenu Global shortcut"
+#~ msgid "Power Off"
+#~ msgstr "Išjungti"
+
 #~ msgctxt "Placeholder is device name"
 #~ msgid ""
 #~ "The battery in Bluetooth device \"%1\" is running low, and the device may "
@@ -431,9 +439,6 @@ msgstr "Sumažinti ekrano ryškumą 1%"
 
 #~ msgid "When laptop lid closed"
 #~ msgstr "Uždarius nešiojamojo kompiuterio dangtį"
-
-#~ msgid "When power button pressed"
-#~ msgstr "Paspaudus maitinimo mygtuką"
 
 #~ msgctxt "@label:slider Brightness level"
 #~ msgid "Level"

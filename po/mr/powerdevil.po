@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: powerdevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 03:15+0000\n"
+"POT-Creation-Date: 2026-12-11 03:16+0000\n"
 "PO-Revision-Date: 2014-10-28 10:28+0530\n"
 "Last-Translator: Chetan Khona <chetan@kompkin.com>\n"
 "Language-Team: American English <kde-i18n-doc@kde.org>\n"
@@ -64,15 +64,16 @@ msgstr "हायबरनेट"
 #: actions/bundled/handlebuttonevents.cpp:61
 #, kde-format
 msgctxt "@action:inmenu Global shortcut"
-msgid "Power Off"
+msgid "Power Button"
 msgstr ""
 
 #: actions/bundled/handlebuttonevents.cpp:75
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "When power button pressed"
 msgctxt ""
 "@action:inmenu Global shortcut, used for long presses of the power button"
-msgid "Power Down"
-msgstr ""
+msgid "Power Button Long Press"
+msgstr "पॉवर बटन दाबल्यावर"
 
 #: actions/bundled/keyboardbrightnesscontrol.cpp:51
 #, kde-format
@@ -478,9 +479,6 @@ msgstr "स्क्रीन प्रखरता कमी करा"
 
 #~ msgid "When laptop lid closed"
 #~ msgstr "लैपटॉपचे झाकण बंद केल्यावर "
-
-#~ msgid "When power button pressed"
-#~ msgstr "पॉवर बटन दाबल्यावर"
 
 #~ msgctxt "@label:slider Brightness level"
 #~ msgid "Level"

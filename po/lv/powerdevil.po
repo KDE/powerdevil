@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: powerdevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 03:15+0000\n"
+"POT-Creation-Date: 2026-12-11 03:16+0000\n"
 "PO-Revision-Date: 2025-09-24 16:43+0300\n"
 "Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -60,17 +60,21 @@ msgid "Hibernate"
 msgstr "Hibernēt"
 
 #: actions/bundled/handlebuttonevents.cpp:61
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@action:inmenu Global shortcut, used for long presses of the power button"
+#| msgid "Power Down"
 msgctxt "@action:inmenu Global shortcut"
-msgid "Power Off"
-msgstr "Izslēgt"
+msgid "Power Button"
+msgstr "Piespiedu izslēgt"
 
 #: actions/bundled/handlebuttonevents.cpp:75
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "When power button pressed"
 msgctxt ""
 "@action:inmenu Global shortcut, used for long presses of the power button"
-msgid "Power Down"
-msgstr "Piespiedu izslēgt"
+msgid "Power Button Long Press"
+msgstr "Kad nospiesta izslēgšanas poga"
 
 #: actions/bundled/keyboardbrightnesscontrol.cpp:51
 #, kde-format
@@ -368,6 +372,10 @@ msgctxt "@action:inmenu Global shortcut"
 msgid "Decrease Screen Brightness by 1%"
 msgstr "Samazināt ekrāna spilgtumu"
 
+#~ msgctxt "@action:inmenu Global shortcut"
+#~ msgid "Power Off"
+#~ msgstr "Izslēgt"
+
 #~ msgctxt "Placeholder is device name"
 #~ msgid ""
 #~ "The battery in Bluetooth device \"%1\" is running low, and the device may "
@@ -433,9 +441,6 @@ msgstr "Samazināt ekrāna spilgtumu"
 
 #~ msgid "When laptop lid closed"
 #~ msgstr "Kad aizvērts klēpjdatora vāks"
-
-#~ msgid "When power button pressed"
-#~ msgstr "Kad nospiesta izslēgšanas poga"
 
 #, fuzzy
 #~| msgctxt "Brightness level, label for the slider"

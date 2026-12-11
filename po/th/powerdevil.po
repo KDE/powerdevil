@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: powerdevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 03:15+0000\n"
+"POT-Creation-Date: 2026-12-11 03:16+0000\n"
 "PO-Revision-Date: 2010-12-18 14:04+0700\n"
 "Last-Translator: Thanomsub Noppaburana <donga.nb@gmail.com>\n"
 "Language-Team: Thai <thai-l10n@googlegroups.com>\n"
@@ -61,18 +61,19 @@ msgid "Hibernate"
 msgstr "จำศีล"
 
 #: actions/bundled/handlebuttonevents.cpp:61
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "PowerDevil"
 msgctxt "@action:inmenu Global shortcut"
-msgid "Power Off"
-msgstr ""
+msgid "Power Button"
+msgstr "PowerDevil"
 
 #: actions/bundled/handlebuttonevents.cpp:75
 #, fuzzy, kde-format
-#| msgid "PowerDevil"
+#| msgid "When power button pressed"
 msgctxt ""
 "@action:inmenu Global shortcut, used for long presses of the power button"
-msgid "Power Down"
-msgstr "PowerDevil"
+msgid "Power Button Long Press"
+msgstr "เมื่อกดปุ่มเปิด/ปิดบนตัวเครื่อง"
 
 #: actions/bundled/keyboardbrightnesscontrol.cpp:51
 #, fuzzy, kde-format
@@ -473,9 +474,6 @@ msgstr "ลดความสว่างของหน้าจอ"
 
 #~ msgid "When laptop lid closed"
 #~ msgstr "เมื่อมีการปิดฝาเครื่องแล็ปท็อป"
-
-#~ msgid "When power button pressed"
-#~ msgstr "เมื่อกดปุ่มเปิด/ปิดบนตัวเครื่อง"
 
 #, fuzzy
 #~| msgctxt "Brightness level, label for the slider"

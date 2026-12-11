@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: powerdevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 03:15+0000\n"
+"POT-Creation-Date: 2026-12-11 03:16+0000\n"
 "PO-Revision-Date: 2011-03-05 15:58+0100\n"
 "Last-Translator: Marko Dimjasevic <marko@dimjasevic.net>\n"
 "Language-Team: Croatian <kde-croatia-list@lists.sourceforge.net>\n"
@@ -60,18 +60,19 @@ msgid "Hibernate"
 msgstr "Hiberniraj"
 
 #: actions/bundled/handlebuttonevents.cpp:61
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "PowerDevil"
 msgctxt "@action:inmenu Global shortcut"
-msgid "Power Off"
-msgstr ""
+msgid "Power Button"
+msgstr "PowerDevil"
 
 #: actions/bundled/handlebuttonevents.cpp:75
 #, fuzzy, kde-format
-#| msgid "PowerDevil"
+#| msgid "When power button pressed"
 msgctxt ""
 "@action:inmenu Global shortcut, used for long presses of the power button"
-msgid "Power Down"
-msgstr "PowerDevil"
+msgid "Power Button Long Press"
+msgstr "Kada je pritisnut gumb za uključiti/isključiti"
 
 #: actions/bundled/keyboardbrightnesscontrol.cpp:51
 #, fuzzy, kde-format
@@ -475,9 +476,6 @@ msgstr "Smanji osvjetljenje ekrana"
 
 #~ msgid "When laptop lid closed"
 #~ msgstr "Kada je prijenosno računalo zaklopljeno"
-
-#~ msgid "When power button pressed"
-#~ msgstr "Kada je pritisnut gumb za uključiti/isključiti"
 
 #, fuzzy
 #~| msgctxt "Brightness level, label for the slider"
