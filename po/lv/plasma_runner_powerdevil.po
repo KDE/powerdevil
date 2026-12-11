@@ -42,7 +42,7 @@ msgstr "atmiņā"
 #, kde-format
 msgctxt "Note this is a KRunner keyword"
 msgid "sleep"
-msgstr "iemidzināt"
+msgstr "iesnaudināt"
 
 #: PowerDevilRunner.cpp:35
 #, kde-format
@@ -60,7 +60,7 @@ msgstr "diskā"
 #, kde-format
 msgctxt "Note this is a KRunner keyword"
 msgid "hybrid sleep"
-msgstr "hibrīda veida iemidzināšana"
+msgstr "hibrīda snauda"
 
 #: PowerDevilRunner.cpp:38
 #, kde-format
@@ -80,8 +80,8 @@ msgid ""
 "Lists system suspend (e.g. sleep, hibernate) options and allows them to be "
 "activated"
 msgstr ""
-"Parāda sistēmas sastindzināšanas (t.i. iemidzināšanas, hibernēšanas) opcijas "
-"un ļauj tās aktivizēt"
+"Parāda sistēmas iesnaudināšanas opcijas (piemēram, iesnaudināšanu, "
+"hibernēšanu) un ļauj tās aktivizēt"
 
 #: PowerDevilRunner.cpp:54
 #, kde-format
@@ -96,7 +96,7 @@ msgstr "Sastindzina sistēmu diskā"
 #: PowerDevilRunner.cpp:62
 #, kde-format
 msgid "Sleeps now and falls back to hibernate"
-msgstr "Iemidzina un vajadzības gadījumā hibernē"
+msgstr "Iesnaudina un vajadzības gadījumā hibernē"
 
 #: PowerDevilRunner.cpp:65
 #, kde-format
@@ -113,13 +113,13 @@ msgid ""
 "brightness"
 msgstr ""
 "Parāda ekrāna spilgtuma iespējas un iestata uz spilgtumu, kas norādīts "
-"meklēšanas tekstā. Piemēram, ekrāna spilgtums 50 aptumšos ekrānu par 50% no "
-"maksimālā spilgtuma"
+"meklēšanas tekstā. Piemēram, ekrāna spilgtums 50 aptumšos ekrānu līdz 50 % "
+"no maksimālā spilgtuma"
 
 #: PowerDevilRunner.cpp:89
 #, kde-format
 msgid "Set Brightness to %1%"
-msgstr "Iestatīt gaišumu uz %1"
+msgstr "Iestatīt spilgtumu uz %1 %"
 
 #: PowerDevilRunner.cpp:98
 #, kde-format
@@ -135,7 +135,7 @@ msgstr "Uz pusi aptumšot ekrānu"
 #, kde-format
 msgctxt "Suspend to RAM"
 msgid "Sleep"
-msgstr "Iemidzināt"
+msgstr "Iesnaudināt"
 
 #: PowerDevilRunner.cpp:136
 #, kde-format
@@ -157,12 +157,12 @@ msgstr "Sastindzināt uz disku"
 #, kde-format
 msgctxt "Suspend to both RAM and disk"
 msgid "Hybrid sleep"
-msgstr "Hibrīda veida iemidzināšana"
+msgstr "Hibrīda snauda"
 
 #: PowerDevilRunner.cpp:148
 #, kde-format
 msgid "Sleep now and fall back to hibernate"
-msgstr "Iemidzināt un vajadzības gadījumā hibernēt"
+msgstr "Iesnaudināt un vajadzības gadījumā hibernēt"
 
 #: PowerDevilRunner.cpp:226
 #, kde-format

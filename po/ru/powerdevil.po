@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: powerdevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:09+0000\n"
+"POT-Creation-Date: 2026-12-11 01:08+0000\n"
 "PO-Revision-Date: 2026-11-11 23:01+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -68,18 +68,21 @@ msgstr "Перейти в режим гибернации"
 
 # shutdown-method --aspotashev
 #: actions/bundled/handlebuttonevents.cpp:61
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@action:inmenu Global shortcut, used for long presses of the power button"
+#| msgid "Power Down"
 msgctxt "@action:inmenu Global shortcut"
-msgid "Power Off"
-msgstr "Выключить"
+msgid "Power Button"
+msgstr "Отключить питание"
 
-# shutdown-method --aspotashev
 #: actions/bundled/handlebuttonevents.cpp:75
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "When power button pressed"
 msgctxt ""
 "@action:inmenu Global shortcut, used for long presses of the power button"
-msgid "Power Down"
-msgstr "Отключить питание"
+msgid "Power Button Long Press"
+msgstr "При нажатии кнопки питания"
 
 #: actions/bundled/keyboardbrightnesscontrol.cpp:51
 #, kde-format
@@ -375,6 +378,11 @@ msgctxt "@action:inmenu Global shortcut"
 msgid "Decrease Screen Brightness by 1%"
 msgstr "Уменьшить яркость экрана на 1 %"
 
+# shutdown-method --aspotashev
+#~ msgctxt "@action:inmenu Global shortcut"
+#~ msgid "Power Off"
+#~ msgstr "Выключить"
+
 #~ msgctxt "Placeholder is device name"
 #~ msgid ""
 #~ "The battery in Bluetooth device \"%1\" is running low, and the device may "
@@ -449,9 +457,6 @@ msgstr "Уменьшить яркость экрана на 1 %"
 
 #~ msgid "When laptop lid closed"
 #~ msgstr "При закрытии крышки ноутбука"
-
-#~ msgid "When power button pressed"
-#~ msgstr "При нажатии кнопки питания"
 
 #~ msgctxt "@label:slider Brightness level"
 #~ msgid "Level"

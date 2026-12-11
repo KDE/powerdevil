@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: powerdevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:09+0000\n"
+"POT-Creation-Date: 2026-12-11 01:08+0000\n"
 "PO-Revision-Date: 2026-04-28 09:53+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -57,19 +57,22 @@ msgctxt "@action:inmenu Global shortcut"
 msgid "Hibernate"
 msgstr "Hiberna"
 
-#: actions/bundled/handlebuttonevents.cpp:61
-#, kde-format
-msgctxt "@action:inmenu Global shortcut"
-msgid "Power Off"
-msgstr "Apaga"
-
 #  KWin emits on long power button presses
+#: actions/bundled/handlebuttonevents.cpp:61
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@action:inmenu Global shortcut, used for long presses of the power button"
+#| msgid "Power Down"
+msgctxt "@action:inmenu Global shortcut"
+msgid "Power Button"
+msgstr "Pulsació llarga en el botó d'apagat"
+
 #: actions/bundled/handlebuttonevents.cpp:75
 #, kde-format
 msgctxt ""
 "@action:inmenu Global shortcut, used for long presses of the power button"
-msgid "Power Down"
-msgstr "Pulsació llarga en el botó d'apagat"
+msgid "Power Button Long Press"
+msgstr ""
 
 #: actions/bundled/keyboardbrightnesscontrol.cpp:51
 #, kde-format
@@ -361,3 +364,7 @@ msgstr "Disminuïx la brillantor de la pantalla"
 msgctxt "@action:inmenu Global shortcut"
 msgid "Decrease Screen Brightness by 1%"
 msgstr "Disminuïx la brillantor de la pantalla un 1%"
+
+#~ msgctxt "@action:inmenu Global shortcut"
+#~ msgid "Power Off"
+#~ msgstr "Apaga"

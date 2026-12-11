@@ -75,7 +75,7 @@ msgstr "Balansēta"
 #, kde-format
 msgctxt "@option:combobox Power profile"
 msgid "Performance"
-msgstr "Maksimālā jauda"
+msgstr "Veiktspēja"
 
 #: ui/BatteryPage.qml:23
 #, kde-format
@@ -115,17 +115,17 @@ msgstr "Uzlādes statuss"
 #: ui/BatteryPage.qml:94
 #, kde-format
 msgid "Not charging"
-msgstr "Neuzlādē"
+msgstr "Neuzlādējas"
 
 #: ui/BatteryPage.qml:95
 #, kde-format
 msgid "Charging"
-msgstr "Uzlādē"
+msgstr "Uzlādējas"
 
 #: ui/BatteryPage.qml:96
 #, kde-format
 msgid "Discharging"
-msgstr "Izlādē"
+msgstr "Izlādējas"
 
 #: ui/BatteryPage.qml:97
 #, kde-format
@@ -186,7 +186,7 @@ msgstr "Litija polimēru"
 #: ui/BatteryPage.qml:152
 #, kde-format
 msgid "Lithium iron phosphate"
-msgstr "Litija jonu fosfāta"
+msgstr "Litija dzelzs fosfāta"
 
 #: ui/BatteryPage.qml:153
 #, kde-format
@@ -269,7 +269,7 @@ msgstr "%1 %"
 #, kde-format
 msgctxt "%1 is battery type, %2 is charge percent"
 msgid "%1 %2 (Charging)"
-msgstr "%1 %2 (uzlāde)"
+msgstr "%1 %2 (uzlādējas)"
 
 #: ui/main.qml:91
 #, kde-format
@@ -298,7 +298,7 @@ msgstr "Izslēgt ekrānu pēc"
 #, kde-format
 msgctxt "Part of a sentence like 'Suspend device after 5 minutes'"
 msgid "Suspend device after"
-msgstr "Iesnaudināt ekrānu pēc"
+msgstr "Iesnaudināt ierīci pēc"
 
 #: ui/main.qml:149
 #, kde-format

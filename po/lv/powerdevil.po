@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: powerdevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:09+0000\n"
+"POT-Creation-Date: 2026-12-11 01:08+0000\n"
 "PO-Revision-Date: 2026-10-15 13:50+0300\n"
 "Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -39,7 +39,7 @@ msgstr "viesturs.zarins@mii.lu.lv, einars8@gmail.com, toms.trasuns@posteo.net"
 #, kde-format
 msgctxt "Name for powerdevil shortcuts category"
 msgid "Power Management"
-msgstr "Energokontroles sistēma"
+msgstr "Energokontrole"
 
 #: actions/bundled/dpms.cpp:63
 #, kde-format
@@ -60,17 +60,21 @@ msgid "Hibernate"
 msgstr "Hibernēt"
 
 #: actions/bundled/handlebuttonevents.cpp:61
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@action:inmenu Global shortcut, used for long presses of the power button"
+#| msgid "Power Down"
 msgctxt "@action:inmenu Global shortcut"
-msgid "Power Off"
-msgstr "Izslēgt"
+msgid "Power Button"
+msgstr "Piespiedu izslēgt"
 
 #: actions/bundled/handlebuttonevents.cpp:75
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "When power button pressed"
 msgctxt ""
 "@action:inmenu Global shortcut, used for long presses of the power button"
-msgid "Power Down"
-msgstr "Piespiedu izslēgt"
+msgid "Power Button Long Press"
+msgstr "Kad nospiesta izslēgšanas poga"
 
 #: actions/bundled/keyboardbrightnesscontrol.cpp:51
 #, kde-format
@@ -235,7 +239,7 @@ msgstr ""
 #: powerdevilcore.cpp:613
 #, kde-format
 msgid "Plug in the power cord."
-msgstr "Piespraudiet datoru strāvai."
+msgstr "Pievienojiet strāvas vadu."
 
 #: powerdevilcore.cpp:637
 #, kde-format
@@ -347,7 +351,7 @@ msgstr "Palielināt ekrāna spilgtumu"
 #, kde-format
 msgctxt "@action:inmenu Global shortcut"
 msgid "Increase Screen Brightness by 1%"
-msgstr "Palielināt ekrāna spilgtumu par 1%"
+msgstr "Palielināt ekrāna spilgtumu par 1 %"
 
 #: powerdevilscreenbrightnessagent.cpp:156
 #, kde-format
@@ -359,7 +363,11 @@ msgstr "Samazināt ekrāna spilgtumu"
 #, kde-format
 msgctxt "@action:inmenu Global shortcut"
 msgid "Decrease Screen Brightness by 1%"
-msgstr "Samazināt ekrāna spilgtumu"
+msgstr "Samazināt ekrāna spilgtumu par 1 %"
+
+#~ msgctxt "@action:inmenu Global shortcut"
+#~ msgid "Power Off"
+#~ msgstr "Izslēgt"
 
 #~ msgctxt "Placeholder is device name"
 #~ msgid ""
@@ -426,9 +434,6 @@ msgstr "Samazināt ekrāna spilgtumu"
 
 #~ msgid "When laptop lid closed"
 #~ msgstr "Kad aizvērts klēpjdatora vāks"
-
-#~ msgid "When power button pressed"
-#~ msgstr "Kad nospiesta izslēgšanas poga"
 
 #, fuzzy
 #~| msgctxt "Brightness level, label for the slider"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: powerdevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:09+0000\n"
+"POT-Creation-Date: 2026-12-11 01:08+0000\n"
 "PO-Revision-Date: 2012-06-14 13:53+0700\n"
 "Last-Translator: Khoem Sokhem <khoemsokhem@khmeros.info>\n"
 "Language-Team: Khmer\n"
@@ -62,15 +62,16 @@ msgstr "សម្ងំ"
 #: actions/bundled/handlebuttonevents.cpp:61
 #, kde-format
 msgctxt "@action:inmenu Global shortcut"
-msgid "Power Off"
+msgid "Power Button"
 msgstr ""
 
 #: actions/bundled/handlebuttonevents.cpp:75
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "When power button pressed"
 msgctxt ""
 "@action:inmenu Global shortcut, used for long presses of the power button"
-msgid "Power Down"
-msgstr ""
+msgid "Power Button Long Press"
+msgstr "នៅ​ពេល​ចុច​ប៊ូតុង​ថាមពល"
 
 #: actions/bundled/keyboardbrightnesscontrol.cpp:51
 #, fuzzy, kde-format
@@ -461,9 +462,6 @@ msgstr "បន្ថយ​ពន្លឺ​អេក្រង់"
 
 #~ msgid "When laptop lid closed"
 #~ msgstr "នៅពេល​គម្រប​កុំព្យូទ័រ​យួរដៃ​បាន​បិទ"
-
-#~ msgid "When power button pressed"
-#~ msgstr "នៅ​ពេល​ចុច​ប៊ូតុង​ថាមពល"
 
 #, fuzzy
 #~| msgctxt "Brightness level, label for the slider"

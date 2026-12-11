@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: powerdevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:09+0000\n"
+"POT-Creation-Date: 2026-12-11 01:08+0000\n"
 "PO-Revision-Date: 2009-12-28 19:26+0530\n"
 "Last-Translator: Danishka Navin <danishka@gmail.com>\n"
 "Language-Team: Sinhala <danishka@gmail.com>\n"
@@ -57,18 +57,19 @@ msgid "Hibernate"
 msgstr ""
 
 #: actions/bundled/handlebuttonevents.cpp:61
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "PowerDevil"
 msgctxt "@action:inmenu Global shortcut"
-msgid "Power Off"
-msgstr ""
+msgid "Power Button"
+msgstr "PowerDevil"
 
 #: actions/bundled/handlebuttonevents.cpp:75
 #, fuzzy, kde-format
-#| msgid "PowerDevil"
+#| msgid "When power button pressed"
 msgctxt ""
 "@action:inmenu Global shortcut, used for long presses of the power button"
-msgid "Power Down"
-msgstr "PowerDevil"
+msgid "Power Button Long Press"
+msgstr "බල බොත්තම එබූ විට"
 
 #: actions/bundled/keyboardbrightnesscontrol.cpp:51
 #, kde-format
@@ -446,9 +447,6 @@ msgstr ""
 
 #~ msgid "When laptop lid closed"
 #~ msgstr "ලැප්ටොප් තිරය වැසූ විට"
-
-#~ msgid "When power button pressed"
-#~ msgstr "බල බොත්තම එබූ විට"
 
 #, fuzzy
 #~| msgid "Powersave"

@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: powerdevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:09+0000\n"
+"POT-Creation-Date: 2026-12-11 01:08+0000\n"
 "PO-Revision-Date: 2026-12-07 22:32+0200\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -59,17 +59,21 @@ msgid "Hibernate"
 msgstr "Νάρκη"
 
 #: actions/bundled/handlebuttonevents.cpp:61
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@action:inmenu Global shortcut, used for long presses of the power button"
+#| msgid "Power Down"
 msgctxt "@action:inmenu Global shortcut"
-msgid "Power Off"
+msgid "Power Button"
 msgstr "Τερματισμός"
 
 #: actions/bundled/handlebuttonevents.cpp:75
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "When power button pressed"
 msgctxt ""
 "@action:inmenu Global shortcut, used for long presses of the power button"
-msgid "Power Down"
-msgstr "Τερματισμός"
+msgid "Power Button Long Press"
+msgstr "Όταν πιεστεί το κουμπί λειτουργίας"
 
 #: actions/bundled/keyboardbrightnesscontrol.cpp:51
 #, kde-format
@@ -365,6 +369,10 @@ msgctxt "@action:inmenu Global shortcut"
 msgid "Decrease Screen Brightness by 1%"
 msgstr "Μείωση φωτεινότητας οθόνης κατά 1%"
 
+#~ msgctxt "@action:inmenu Global shortcut"
+#~ msgid "Power Off"
+#~ msgstr "Τερματισμός"
+
 #~ msgctxt "Placeholder is device name"
 #~ msgid ""
 #~ "The battery in Bluetooth device \"%1\" is running low, and the device may "
@@ -437,9 +445,6 @@ msgstr "Μείωση φωτεινότητας οθόνης κατά 1%"
 
 #~ msgid "When laptop lid closed"
 #~ msgstr "Όταν το καπάκι του φορητού είναι κλειστό"
-
-#~ msgid "When power button pressed"
-#~ msgstr "Όταν πιεστεί το κουμπί λειτουργίας"
 
 #~ msgctxt "@label:slider Brightness level"
 #~ msgid "Level"

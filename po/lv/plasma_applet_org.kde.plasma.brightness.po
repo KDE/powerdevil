@@ -41,7 +41,7 @@ msgstr "Vidēja"
 #, kde-format
 msgctxt "Brightness level"
 msgid "High"
-msgstr "Spilgta"
+msgstr "Augsta"
 
 #: BrightnessItem.qml:34
 #, kde-format
@@ -143,7 +143,7 @@ msgstr "Nakts gaismas vakara pāreja (beigsies %1)"
 #: main.qml:138
 #, kde-format
 msgid "Night Light is temporarily active until manually disabled"
-msgstr "Nakts gaisma ir uz laiku aktīva līdz tiks manuāli izslēgta"
+msgstr "Nakts gaisma ir uz laiku aktīva, līdz tiks manuāli izslēgta"
 
 #: main.qml:140
 #, kde-format
@@ -154,7 +154,7 @@ msgstr "Nakts gaisma ir uz laiku aktīva līdz %1"
 #: main.qml:142
 #, kde-format
 msgid "Night Light is temporarily inactive until manually resumed"
-msgstr "Nakts gaisma ir uz laiku neaktīva līdz tiks manuāli atsākta"
+msgstr "Nakts gaisma ir uz laiku neaktīva, līdz tiks manuāli atsākta"
 
 #: main.qml:144
 #, kde-format
@@ -187,7 +187,7 @@ msgstr "Spiediet te ar peles vidējo pogu, lai atsāktu nakts gaismas darbību"
 #: main.qml:161
 #, kde-format
 msgid "Middle-click to deactivate Night Light"
-msgstr "Spiediet te ar peles vidējo pogu izslēgtu nakts gaismu"
+msgstr "Spiediet te ar peles vidējo pogu, lai izslēgtu nakts gaismu"
 
 #: main.qml:167
 #, kde-format
@@ -309,7 +309,7 @@ msgstr "Līdz rītdienas rītam"
 #, kde-format
 msgctxt "Part of 'Activate Night Light until manually disabled'"
 msgid "Until manually disabled"
-msgstr "Līdz manuāli izslēdzu"
+msgstr "Līdz manuālai izslēgšanai"
 
 #: NightLightItem.qml:334
 #, kde-format
@@ -333,29 +333,29 @@ msgstr "Līdz rītdienas vakaram"
 #, kde-format
 msgctxt "Part of 'Suspend Night Light until manually resumed'"
 msgid "Until manually resumed"
-msgstr "Līdz manuāli atsāku"
+msgstr "Līdz manuālai atsākšanai"
 
 #: NightLightItem.qml:396
 #, kde-format
 msgid "Activated until manually disabled"
-msgstr "Aktivēt līdz manuāli izslēdzu"
+msgstr "Aktivēta līdz manuālai izslēgšanai"
 
 #: NightLightItem.qml:399
 #, kde-format
 msgctxt "Label for a time"
 msgid "Activated until: %1"
-msgstr "Aktivēt līdz: %1"
+msgstr "Aktivēta līdz: %1"
 
 #: NightLightItem.qml:401
 #, kde-format
 msgid "Suspended until manually resumed"
-msgstr "Apturēts līdz manuāli turpināts"
+msgstr "Apturēta līdz manuālai atsākšanai"
 
 #: NightLightItem.qml:404
 #, kde-format
 msgctxt "Label for a time"
 msgid "Suspended until: %1"
-msgstr "Apturēts līdz: %1"
+msgstr "Apturēta līdz: %1"
 
 #: NightLightItem.qml:426
 #, kde-format

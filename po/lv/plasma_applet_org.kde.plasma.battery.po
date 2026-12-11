@@ -41,7 +41,7 @@ msgstr "Pilnībā uzlādēta"
 #: BatteryItem.qml:108
 #, kde-format
 msgid "Not Charging"
-msgstr "Nelādē"
+msgstr "Nelādējas"
 
 #: BatteryItem.qml:111
 #, kde-format
@@ -140,13 +140,13 @@ msgctxt "accessible-only status text"
 msgid ""
 "Sleep is currently blocked. Screen locking is automatic after inactivity."
 msgstr ""
-"Iesnaudināšana ir bloķēta. Ekrāns automātiski bloķēsies, nenotiekot darbībām."
+"Iesnaudināšana ir bloķēta. Ekrāns automātiski slēgsies, nenotiekot darbībām."
 
 #: InhibitionItem.qml:69
 #, kde-format
 msgctxt "accessible-only status text"
 msgid "Sleep and screen locking are automatic after inactivity."
-msgstr "Iesnaudināšana un ekrāna slēgšana ir automātiska, nenotiek darbībām."
+msgstr "Iesnaudināšana un ekrāna slēgšana ir automātiska, nenotiekot darbībām."
 
 #: InhibitionItem.qml:93
 #, kde-format
@@ -169,7 +169,7 @@ msgstr "Neizdevās bloķēt automātisku iesnaudināšanu un ekrāna slēgšanu"
 msgctxt ""
 "@label corresponding to Manually Block Sleep and Screen Locking toggle"
 msgid "This will result in higher energy consumption."
-msgstr "Tas novedīs pie augstāka elektroenerģijas patēriņa."
+msgstr "Tas palielinās enerģijas patēriņu."
 
 #: InhibitionItem.qml:133
 #, kde-format
@@ -180,8 +180,8 @@ msgid ""
 "You have manually blocked automatic sleep and screen locking. This will "
 "result in higher energy consumption."
 msgstr ""
-"Jūs varat manuāli bloķēt automātisku iesnaudināšanu un ekrāna slēgšanu. Tas "
-"novedīs pie augstāka elektroenerģijas patēriņa."
+"Automātiskā iesnaudināšana un ekrāna slēgšana ir manuāli bloķēta. Tas "
+"palielinās enerģijas patēriņu."
 
 #: InhibitionItem.qml:140
 #, kde-format
@@ -313,7 +313,7 @@ msgstr "Baterijas līmenis nav zināms"
 #: main.qml:133
 #, kde-format
 msgid "Battery at %1%, not Charging"
-msgstr "Baterijas līmenis ir %1 %, nelādē"
+msgstr "Baterijas līmenis ir %1 %, nelādējas"
 
 #: main.qml:135
 #, kde-format
@@ -324,7 +324,7 @@ msgstr ""
 #: main.qml:137
 #, kde-format
 msgid "Battery at %1%, Charging"
-msgstr "Baterijas līmenis ir %1 %, lādē"
+msgstr "Baterijas līmenis ir %1 %, lādējas"
 
 #: main.qml:140
 #, kde-format
@@ -356,7 +356,7 @@ msgstr "%1 atlicis"
 #: main.qml:169
 #, kde-format
 msgid "Not charging"
-msgstr "Nelādē"
+msgstr "Nelādējas"
 
 #: main.qml:174
 #, kde-format
@@ -461,8 +461,8 @@ msgid ""
 "Performance mode has been disabled to reduce heat generation because the "
 "computer has detected that it may be sitting on your lap."
 msgstr ""
-"Energokontroles režīms ir izslēgts, lai samazinātu karstuma ģenerēšanu, jo "
-"ierīce ir konstatējusi, ka jūs, iespējams, to turat klēpī."
+"Veiktspējas režīms ir izslēgts, lai samazinātu siltuma izdalīšanos, jo "
+"dators ir konstatējis, ka tas, iespējams, atrodas jums klēpī."
 
 #: PowerProfileItem.qml:229
 #, kde-format

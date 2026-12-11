@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:09+0000\n"
+"POT-Creation-Date: 2026-12-11 01:08+0000\n"
 "PO-Revision-Date: 2026-04-28 12:16+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -54,17 +54,21 @@ msgid "Hibernate"
 msgstr "Slaapstand naar schijf"
 
 #: actions/bundled/handlebuttonevents.cpp:61
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@action:inmenu Global shortcut, used for long presses of the power button"
+#| msgid "Power Down"
 msgctxt "@action:inmenu Global shortcut"
-msgid "Power Off"
-msgstr "Spanning uitschakelen"
+msgid "Power Button"
+msgstr "Systeem uitschakelen"
 
 #: actions/bundled/handlebuttonevents.cpp:75
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "When power button pressed"
 msgctxt ""
 "@action:inmenu Global shortcut, used for long presses of the power button"
-msgid "Power Down"
-msgstr "Systeem uitschakelen"
+msgid "Power Button Long Press"
+msgstr "Als op de aan/uitknop wordt gedrukt"
 
 #: actions/bundled/keyboardbrightnesscontrol.cpp:51
 #, kde-format
@@ -355,6 +359,10 @@ msgctxt "@action:inmenu Global shortcut"
 msgid "Decrease Screen Brightness by 1%"
 msgstr "Helderheid van scherm met 1% verlagen"
 
+#~ msgctxt "@action:inmenu Global shortcut"
+#~ msgid "Power Off"
+#~ msgstr "Spanning uitschakelen"
+
 #~ msgctxt "Placeholder is device name"
 #~ msgid ""
 #~ "The battery in Bluetooth device \"%1\" is running low, and the device may "
@@ -430,9 +438,6 @@ msgstr "Helderheid van scherm met 1% verlagen"
 
 #~ msgid "When laptop lid closed"
 #~ msgstr "Moment waarop het laptopdeksel sluit"
-
-#~ msgid "When power button pressed"
-#~ msgstr "Als op de aan/uitknop wordt gedrukt"
 
 #~ msgctxt "@label:slider Brightness level"
 #~ msgid "Level"

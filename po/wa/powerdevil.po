@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: powerdevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:09+0000\n"
+"POT-Creation-Date: 2026-12-11 01:08+0000\n"
 "PO-Revision-Date: 2011-01-05 19:44+0100\n"
 "Last-Translator: Jean Cayron <jean.cayron@gmail.com>\n"
 "Language-Team: Walloon <linux@walon.org>\n"
@@ -59,18 +59,19 @@ msgid "Hibernate"
 msgstr "Fordoirmi"
 
 #: actions/bundled/handlebuttonevents.cpp:61
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "PowerDevil"
 msgctxt "@action:inmenu Global shortcut"
-msgid "Power Off"
-msgstr ""
+msgid "Power Button"
+msgstr "Li Diale d' Enerdjeye"
 
 #: actions/bundled/handlebuttonevents.cpp:75
 #, fuzzy, kde-format
-#| msgid "PowerDevil"
+#| msgid "When power button pressed"
 msgctxt ""
 "@action:inmenu Global shortcut, used for long presses of the power button"
-msgid "Power Down"
-msgstr "Li Diale d' Enerdjeye"
+msgid "Power Button Long Press"
+msgstr "Cwand l' boutoe d' aloumaedje/distindaedje est tchôkî"
 
 #: actions/bundled/keyboardbrightnesscontrol.cpp:51
 #, kde-format
@@ -465,9 +466,6 @@ msgstr ""
 
 #~ msgid "When laptop lid closed"
 #~ msgstr "Cwand l' covieke do poirtåve est cloyou"
-
-#~ msgid "When power button pressed"
-#~ msgstr "Cwand l' boutoe d' aloumaedje/distindaedje est tchôkî"
 
 #, fuzzy
 #~| msgctxt "Brightness level, label for the slider"
