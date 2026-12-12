@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: powerdevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 03:16+0000\n"
-"PO-Revision-Date: 2026-04-28 06:55-0300\n"
+"PO-Revision-Date: 2026-12-11 08:43-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.04.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -60,21 +60,17 @@ msgid "Hibernate"
 msgstr "Hibernar"
 
 #: actions/bundled/handlebuttonevents.cpp:61
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@action:inmenu Global shortcut, used for long presses of the power button"
-#| msgid "Power Down"
+#, kde-format
 msgctxt "@action:inmenu Global shortcut"
 msgid "Power Button"
-msgstr "Desligar"
+msgstr "Botão de energia"
 
 #: actions/bundled/handlebuttonevents.cpp:75
-#, fuzzy, kde-format
-#| msgid "When power button pressed"
+#, kde-format
 msgctxt ""
 "@action:inmenu Global shortcut, used for long presses of the power button"
 msgid "Power Button Long Press"
-msgstr "Ao apertar o botão de energia"
+msgstr "Pressionar longo o botão de energia"
 
 #: actions/bundled/keyboardbrightnesscontrol.cpp:51
 #, kde-format

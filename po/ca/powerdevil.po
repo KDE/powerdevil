@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: powerdevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 03:16+0000\n"
-"PO-Revision-Date: 2026-04-28 09:53+0200\n"
+"PO-Revision-Date: 2026-12-11 10:02+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -59,20 +59,17 @@ msgstr "Hiberna"
 
 #  KWin emits on long power button presses
 #: actions/bundled/handlebuttonevents.cpp:61
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@action:inmenu Global shortcut, used for long presses of the power button"
-#| msgid "Power Down"
+#, kde-format
 msgctxt "@action:inmenu Global shortcut"
 msgid "Power Button"
-msgstr "Pulsació llarga al botó d'apagat"
+msgstr "Botó d'apagat"
 
 #: actions/bundled/handlebuttonevents.cpp:75
 #, kde-format
 msgctxt ""
 "@action:inmenu Global shortcut, used for long presses of the power button"
 msgid "Power Button Long Press"
-msgstr ""
+msgstr "Pulsació llarga del botó d'apagat"
 
 #: actions/bundled/keyboardbrightnesscontrol.cpp:51
 #, kde-format
