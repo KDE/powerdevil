@@ -203,7 +203,7 @@ PlasmoidItem {
 
     Plasmoid.icon: {
         let iconName;
-        if (batteryControl.hasBatteries) {
+        if (batteryControl.hasInternalBatteries) {
             iconName = "battery-full";
         } else {
             iconName = "speedometer";
