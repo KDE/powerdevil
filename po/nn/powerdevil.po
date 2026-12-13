@@ -359,7 +359,3 @@ msgstr "Reduser lysstyrken på skjermen"
 msgctxt "@action:inmenu Global shortcut"
 msgid "Decrease Screen Brightness by 1%"
 msgstr "Reduser lysstyrken på skjermen med 1 %"
-
-#~ msgctxt "@action:inmenu Global shortcut"
-#~ msgid "Power Off"
-#~ msgstr "Slå av maskina"

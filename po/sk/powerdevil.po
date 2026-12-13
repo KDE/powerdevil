@@ -55,21 +55,17 @@ msgid "Hibernate"
 msgstr "Hibernovať"
 
 #: actions/bundled/handlebuttonevents.cpp:61
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@action:inmenu Global shortcut, used for long presses of the power button"
-#| msgid "Power Down"
+#, kde-format
 msgctxt "@action:inmenu Global shortcut"
 msgid "Power Button"
-msgstr "Vypnúť"
+msgstr "Tlačidlo napájania"
 
 #: actions/bundled/handlebuttonevents.cpp:75
-#, fuzzy, kde-format
-#| msgid "When power button pressed"
+#, kde-format
 msgctxt ""
 "@action:inmenu Global shortcut, used for long presses of the power button"
 msgid "Power Button Long Press"
-msgstr "Ak je stlačené tlačidlo napájania"
+msgstr "Dlhé stlačenie tlačidla napájania"
 
 #: actions/bundled/keyboardbrightnesscontrol.cpp:51
 #, kde-format
