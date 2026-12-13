@@ -54,20 +54,17 @@ msgid "Hibernate"
 msgstr "休眠"
 
 #: actions/bundled/handlebuttonevents.cpp:61
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@action:inmenu Global shortcut, used for long presses of the power button"
-#| msgid "Power Down"
+#, kde-format
 msgctxt "@action:inmenu Global shortcut"
 msgid "Power Button"
-msgstr "断电"
+msgstr "电源按钮"
 
 #: actions/bundled/handlebuttonevents.cpp:75
 #, kde-format
 msgctxt ""
 "@action:inmenu Global shortcut, used for long presses of the power button"
 msgid "Power Button Long Press"
-msgstr ""
+msgstr "电源按钮长按"
 
 #: actions/bundled/keyboardbrightnesscontrol.cpp:51
 #, kde-format
@@ -355,7 +352,3 @@ msgstr "降低屏幕亮度"
 msgctxt "@action:inmenu Global shortcut"
 msgid "Decrease Screen Brightness by 1%"
 msgstr "降低屏幕亮度 1%"
-
-#~ msgctxt "@action:inmenu Global shortcut"
-#~ msgid "Power Off"
-#~ msgstr "关机"
