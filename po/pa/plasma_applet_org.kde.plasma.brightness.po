@@ -1,13 +1,13 @@
 # Copyright (C) 2023 This file is copyright:
 # This file is distributed under the same license as the plasma-workspace package.
 #
-# SPDX-FileCopyrightText: 2023, 2024, 2025, 2026 A S Alam <aalam@punlinux.org>
+# SPDX-FileCopyrightText: 2023-2026 A S Alam <aalam@punlinux.org>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-07 10:09+0000\n"
-"PO-Revision-Date: 2026-01-24 08:10-0600\n"
+"PO-Revision-Date: 2026-12-13 17:37-0500\n"
 "Last-Translator: A S Alam <aman@punlinux.org>\n"
 "Language-Team: pa\n"
 "Language: pa\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.12.1\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: BrightnessItem.qml:30
 #, kde-format
@@ -63,7 +63,7 @@ msgstr "ਚਮਕ"
 #, kde-format
 msgctxt "only used for sizing, should be widest possible string"
 msgid "100%"
-msgstr ""
+msgstr "100%"
 
 #: BrightnessItem.qml:126
 #, kde-format
@@ -178,34 +178,29 @@ msgid "Scroll to adjust screen brightness"
 msgstr "ਸਕਰੀਨ ਚਮਕ ਨੂੰ ਅਡਜੱਸਟ ਕਰਨ ਲਈ ਸਕਰੋਲ ਕਰੋ"
 
 #: main.qml:159 main.qml:165
-#, fuzzy, kde-format
-#| msgid "Middle-click to suspend Night Light"
+#, kde-format
 msgid "Middle-click to resume normal Night Light operation"
-msgstr "ਰਾਤ ਦੀ ਰੌਸ਼ਨੀ ਨੂੰ ਰੋਕਣ ਲਈ ਮਿਡਲ-ਕਲਿੱਕ ਕਰੋ"
+msgstr "ਰਾਤ ਦੀ ਰੌਸ਼ਨੀ ਨੂੰ ਮੁੜ-ਚਾਲੂ ਕਰਨ ਲਈ ਮਿਡਲ-ਕਲਿੱਕ ਕਰੋ"
 
 #: main.qml:161
-#, fuzzy, kde-format
-#| msgid "Middle-click to suspend Night Light"
+#, kde-format
 msgid "Middle-click to deactivate Night Light"
-msgstr "ਰਾਤ ਦੀ ਰੌਸ਼ਨੀ ਨੂੰ ਰੋਕਣ ਲਈ ਮਿਡਲ-ਕਲਿੱਕ ਕਰੋ"
+msgstr "ਰਾਤ ਦੀ ਰੌਸ਼ਨੀ ਨੂੰ ਨਾ-ਸਰਗਰਮ ਕਰਨ ਲਈ ਮਿਡਲ-ਕਲਿੱਕ ਕਰੋ"
 
 #: main.qml:167
-#, fuzzy, kde-format
-#| msgid "Middle-click to suspend Night Light"
+#, kde-format
 msgid "Middle-click to activate Night Light"
-msgstr "ਰਾਤ ਦੀ ਰੌਸ਼ਨੀ ਨੂੰ ਰੋਕਣ ਲਈ ਮਿਡਲ-ਕਲਿੱਕ ਕਰੋ"
+msgstr "ਰਾਤ ਦੀ ਰੌਸ਼ਨੀ ਨੂੰ ਸਰਗਰਮ ਕਰਨ ਲਈ ਮਿਡਲ-ਕਲਿੱਕ ਕਰੋ"
 
 #: main.qml:171
-#, fuzzy, kde-format
-#| msgid "Middle-click to suspend Night Light"
+#, kde-format
 msgid "Middle-click to temporarily activate Night Light"
-msgstr "ਰਾਤ ਦੀ ਰੌਸ਼ਨੀ ਨੂੰ ਰੋਕਣ ਲਈ ਮਿਡਲ-ਕਲਿੱਕ ਕਰੋ"
+msgstr "ਰਾਤ ਦੀ ਰੌਸ਼ਨੀ ਨੂੰ ਆਰਜ਼ੀ ਤੌਰ ਉੱਤੇ ਸਰਗਰਮ ਕਰਨ ਲਈ ਮਿਡਲ-ਕਲਿੱਕ ਕਰੋ"
 
 #: main.qml:173
-#, fuzzy, kde-format
-#| msgid "Middle-click to suspend Night Light"
+#, kde-format
 msgid "Middle-click to temporarily deactivate Night Light"
-msgstr "ਰਾਤ ਦੀ ਰੌਸ਼ਨੀ ਨੂੰ ਰੋਕਣ ਲਈ ਮਿਡਲ-ਕਲਿੱਕ ਕਰੋ"
+msgstr "ਰਾਤ ਦੀ ਰੌਸ਼ਨੀ ਨੂੰ ਆਰਜ਼ੀ ਤੌਰ ਉੱਤੇ ਨਾ-ਸਰਗਰਮ ਕਰਨ ਲਈ ਮਿਡਲ-ਕਲਿੱਕ ਕਰੋ"
 
 #: main.qml:258
 #, kde-format
@@ -234,7 +229,7 @@ msgstr "ਚਾਲੂ"
 #, kde-format
 msgctxt "Night light status"
 msgid "Paused"
-msgstr ""
+msgstr "ਵਿਰਾਮ ਹੈ"
 
 #: NightLightItem.qml:209
 #, kde-format
@@ -288,85 +283,83 @@ msgstr "ਸਸਪੈਂਡ ਹੈ"
 #, kde-format
 msgctxt "@action:button Night Light"
 msgid "Activate"
-msgstr ""
+msgstr "ਸਰਗਰਮ"
 
 #: NightLightItem.qml:305
 #, kde-format
 msgctxt "Part of 'Activate Night Light for 1 hour'"
 msgid "For 1 hour"
-msgstr ""
+msgstr "1 ਘੰਟੇ ਲਈ"
 
 #: NightLightItem.qml:312
 #, kde-format
 msgctxt "Part of 'Activate Night Light until this morning'"
 msgid "Until this morning"
-msgstr ""
+msgstr "ਇਸ ਸਵੇਰ ਤੱਕ"
 
 #: NightLightItem.qml:313
 #, kde-format
 msgctxt "Part of 'Activate Night Light until tomorrow morning'"
 msgid "Until tomorrow morning"
-msgstr ""
+msgstr "ਭਲਕੇ ਸਵੇਰ ਤੱਕ"
 
 #: NightLightItem.qml:319
 #, kde-format
 msgctxt "Part of 'Activate Night Light until manually disabled'"
 msgid "Until manually disabled"
-msgstr ""
+msgstr "ਖੁਦ ਅਸਮਰੱਥ ਕਰਨ ਤੱਕ"
 
 #: NightLightItem.qml:334
 #, kde-format
 msgctxt "Part of 'Suspend Night Light for 1 hour'"
 msgid "For 1 hour"
-msgstr ""
+msgstr "1 ਘੰਟੇ ਲਈ"
 
 #: NightLightItem.qml:341
 #, kde-format
 msgctxt "Part of 'Suspend Night Light until this evening'"
 msgid "Until this evening"
-msgstr ""
+msgstr "ਅੱਜ ਆਥਣ ਤੱਕ"
 
 #: NightLightItem.qml:342
 #, kde-format
 msgctxt "Part of 'Suspend Night Light until tomorrow evening'"
 msgid "Until tomorrow evening"
-msgstr ""
+msgstr "ਭਲਕੇ ਆਥਣ ਤੱਕ"
 
 #: NightLightItem.qml:348
 #, kde-format
 msgctxt "Part of 'Suspend Night Light until manually resumed'"
 msgid "Until manually resumed"
-msgstr ""
+msgstr "ਖੁਦ ਮੁੜ-ਚਾਲੂ ਕਰਨ ਤੱਕ"
 
 #: NightLightItem.qml:396
 #, kde-format
 msgid "Activated until manually disabled"
-msgstr ""
+msgstr "ਖੁਦ ਅਸਮਰੱਥ ਕਰਨ ਤੱਕ ਸਰਗਰਮ ਹੈ"
 
 #: NightLightItem.qml:399
 #, kde-format
 msgctxt "Label for a time"
 msgid "Activated until: %1"
-msgstr ""
+msgstr "ਇਸ ਤੱਕ ਸਰਗਰਮ ਹੈ: %1"
 
 #: NightLightItem.qml:401
 #, kde-format
 msgid "Suspended until manually resumed"
-msgstr ""
+msgstr "ਖੁਦ ਮੁੜ-ਚਾਲੂ ਕਰਨ ਤੱਕ ਸਸਪੈਂਡ"
 
 #: NightLightItem.qml:404
-#, fuzzy, kde-format
-#| msgctxt "Night light status"
-#| msgid "Suspended"
+#, kde-format
 msgctxt "Label for a time"
 msgid "Suspended until: %1"
-msgstr "ਸਸਪੈਂਡ ਹੈ"
+msgstr "ਇਸ ਤੱਕ ਸਸਪੈਂਡ ਹੈ: %1"
 
 #: NightLightItem.qml:426
 #, kde-format
 msgctxt "The placeholder is for time"
 msgid "Tomorrow at %1"
-msgstr ""
+msgstr "%1 ਵਜੇ ਭਲਕੇ"
 
 #: PopupDialog.qml:122
 #, kde-format
