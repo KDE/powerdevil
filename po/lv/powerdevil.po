@@ -7,13 +7,14 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Einars Sprugis <einars8@gmail.com>, 2011.
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: powerdevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:08+0000\n"
-"PO-Revision-Date: 2026-10-15 13:50+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:39+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -60,21 +61,17 @@ msgid "Hibernate"
 msgstr "Hibernēt"
 
 #: actions/bundled/handlebuttonevents.cpp:61
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@action:inmenu Global shortcut, used for long presses of the power button"
-#| msgid "Power Down"
+#, kde-format
 msgctxt "@action:inmenu Global shortcut"
 msgid "Power Button"
-msgstr "Piespiedu izslēgt"
+msgstr "Barošanas poga"
 
 #: actions/bundled/handlebuttonevents.cpp:75
-#, fuzzy, kde-format
-#| msgid "When power button pressed"
+#, kde-format
 msgctxt ""
 "@action:inmenu Global shortcut, used for long presses of the power button"
 msgid "Power Button Long Press"
-msgstr "Kad nospiesta izslēgšanas poga"
+msgstr "Barošanas pogas ilga nospiešana"
 
 #: actions/bundled/keyboardbrightnesscontrol.cpp:51
 #, kde-format
@@ -156,7 +153,7 @@ msgstr "Iepriekšējais uzturētājs"
 #: powerdevilapp.cpp:116
 #, kde-format
 msgid "Replace an existing instance"
-msgstr "Aizvietot eksistējošu instanci"
+msgstr "Aizstāt pastāvošu instanci"
 
 #: powerdevilcore.cpp:400 powerdevilcore.cpp:411
 #, kde-format
