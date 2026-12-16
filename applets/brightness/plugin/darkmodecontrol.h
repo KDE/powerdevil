@@ -20,9 +20,9 @@ class DarkModeControl : public QObject
     QML_SINGLETON
 
     Q_PROPERTY(bool darkMode READ darkMode WRITE setDarkMode NOTIFY darkModeChanged)
+    Q_PROPERTY(bool automatic READ automatic WRITE setAutomatic NOTIFY automaticChanged)
 
     Q_PROPERTY(QString currentTheme READ currentTheme NOTIFY currentThemeChanged)
-    Q_PROPERTY(QString otherTheme READ otherTheme NOTIFY otherThemeChanged)
 
 public:
     explicit DarkModeControl(QObject *parent = nullptr);
@@ -32,15 +32,15 @@ public:
     void setDarkMode(bool enable);
     Q_SIGNAL void darkModeChanged();
 
+    bool automatic() const;
+    void setAutomatic(bool enable);
+    Q_SIGNAL void automaticChanged();
+
     QString currentTheme() const;
     Q_SIGNAL void currentThemeChanged();
 
-    QString otherTheme() const;
-    Q_SIGNAL void otherThemeChanged();
-
 private:
     void updateCurrentTheme();
-    void updateOtherTheme();
     void updateDarkMode();
 
     BrightnessGlobalsSettings *const m_settings;
@@ -49,5 +49,4 @@ private:
     bool m_darkMode = false;
 
     QString m_currentTheme;
-    QString m_otherTheme;
 };

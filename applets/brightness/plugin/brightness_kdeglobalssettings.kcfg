@@ -17,5 +17,9 @@
       <label>Global Look and Feel package, alternate</label>
       <default>org.kde.breezedark.desktop</default>
     </entry>
+    <entry name="automaticLookAndFeel" key="AutomaticLookAndFeel" type="Bool">
+      <label>Switch between dark and light global themes depending on time of day</label>
+      <default>false</default>
+    </entry>
   </group>
 </kcfg>

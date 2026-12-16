@@ -10,6 +10,7 @@ import QtQuick.Layouts
 import org.kde.kcmutils // KCMLauncher
 import org.kde.config as KConfig  // KAuthorized.authorizeControlModule
 import org.kde.plasma.components as PlasmaComponents3
+import org.kde.plasma.extras as PlasmaExtras
 import org.kde.kirigami as Kirigami
 
 import org.kde.plasma.private.brightnesscontrolplugin
@@ -22,10 +23,8 @@ PlasmaComponents3.ItemDelegate {
     hoverEnabled: false
 
     Accessible.description: status.text
-    Accessible.onPressAction: darkModeSwitch.click()
-    Keys.onSpacePressed: darkModeSwitch.click()
-    KeyNavigation.tab: kcmButton
-    KeyNavigation.right: kcmButton
+    KeyNavigation.tab: modeControl
+    KeyNavigation.right: modeControl
 
     contentItem: RowLayout {
         spacing: Kirigami.Units.gridUnit
@@ -68,14 +67,43 @@ PlasmaComponents3.ItemDelegate {
             RowLayout {
                 spacing: Kirigami.Units.smallSpacing
 
-                PlasmaComponents3.Switch {
-                    id: darkModeSwitch
+                PlasmaExtras.SegmentedControl {
+                    id: modeControl
+                    exclusive: true
+
+                    KeyNavigation.left: root
+                    KeyNavigation.right: kcmButton
+
+                    actions: [
+                        Kirigami.Action {
+                            icon.name: "weather-clear-symbolic"
+                            text: i18nc("@action:button Use the light theme", "Light")
+                            displayHint: Kirigami.DisplayHint.IconOnly
+                            checkable: true
+                            checked: !DarkModeControl.automatic && !DarkModeControl.darkMode
+                            onTriggered: DarkModeControl.darkMode = false
+                        },
+                        Kirigami.Action {
+                            icon.name: "clock-symbolic"
+                            text: i18nc("@action:button Switch between light and dark theme depending on time of day", "Automatic")
+                            displayHint: Kirigami.DisplayHint.IconOnly
+                            checkable: true
+                            checked: DarkModeControl.automatic
+                            onTriggered: DarkModeControl.automatic = true
+                        },
+                        Kirigami.Action {
+                            icon.name: "weather-clear-night-symbolic"
+                            text: i18nc("@action:button Use the dark theme", "Dark")
+                            displayHint: Kirigami.DisplayHint.IconOnly
+                            checkable: true
+                            checked: !DarkModeControl.automatic && DarkModeControl.darkMode
+                            onTriggered: DarkModeControl.darkMode = true
+                        }
+                    ]
+                }
+
+                Item {
                     Layout.fillWidth: true
-                    activeFocusOnTab: false
-                    focusPolicy: Qt.NoFocus
-                    text: i18nc("@action:button", "Dark Mode")
-                    checked: DarkModeControl.darkMode
-                    onClicked: DarkModeControl.darkMode = checked
                 }
 
                 PlasmaComponents3.Button {
@@ -88,6 +116,7 @@ PlasmaComponents3.ItemDelegate {
                     Layout.alignment: Qt.AlignRight
 
                     KeyNavigation.up: root.KeyNavigation.up
+                    KeyNavigation.left: modeControl
 
                     Keys.onPressed: (event) => {
                         if (event.key == Qt.Key_Space || event.key == Qt.Key_Return || event.key == Qt.Key_Enter) {
@@ -97,17 +126,6 @@ PlasmaComponents3.ItemDelegate {
                     }
                     onClicked: KCMLauncher.openSystemSettings("kcm_landingpage")
                 }
-            }
-
-            PlasmaComponents3.Label {
-                id: transitionLabel
-                text: i18nc("Describes what theme dark mode toggle would switch to", "Switch to %1", DarkModeControl.otherTheme)
-                textFormat: Text.PlainText
-
-                opacity: 0.75
-                font: Kirigami.Theme.smallFont
-                wrapMode: Text.WordWrap
-                Layout.fillWidth: true
             }
         }
     }

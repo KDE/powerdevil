@@ -31,15 +31,11 @@ DarkModeControl::DarkModeControl(QObject *parent)
 
     connect(m_settings, &BrightnessGlobalsSettings::lookAndFeelPackageChanged, this, &DarkModeControl::updateCurrentTheme);
 
-    connect(m_settings, &BrightnessGlobalsSettings::defaultLightLookAndFeelChanged, this, &DarkModeControl::updateOtherTheme);
-    connect(m_settings, &BrightnessGlobalsSettings::defaultDarkLookAndFeelChanged, this, [this] {
-        updateDarkMode();
-        updateOtherTheme();
-    });
+    connect(m_settings, &BrightnessGlobalsSettings::defaultDarkLookAndFeelChanged, this, &DarkModeControl::updateDarkMode);
+    connect(m_settings, &BrightnessGlobalsSettings::automaticLookAndFeelChanged, this, &DarkModeControl::automaticChanged);
 
     updateDarkMode();
     updateCurrentTheme();
-    updateOtherTheme();
 }
 
 DarkModeControl::~DarkModeControl()
@@ -54,16 +50,26 @@ bool DarkModeControl::darkMode() const
 void DarkModeControl::setDarkMode(bool enable)
 {
     if (darkMode() == enable) {
-        return;
-    }
-
-    if (enable) {
-        m_settings->setLookAndFeelPackage(m_settings->defaultDarkLookAndFeel());
+        // The theme already matches, only end automatic switching.
+        m_settings->setAutomaticLookAndFeel(false);
+        m_settings->save();
     } else {
-        m_settings->setLookAndFeelPackage(m_settings->defaultLightLookAndFeel());
+        // plasma-apply-lookandfeel also ends automatic switching.
+        m_settings->setLookAndFeelPackage(enable ? m_settings->defaultDarkLookAndFeel() : m_settings->defaultLightLookAndFeel());
+        QProcess::startDetached(u"plasma-apply-lookandfeel"_s, {u"-a"_s, m_settings->lookAndFeelPackage()});
     }
+}
 
-    QProcess::startDetached(u"plasma-apply-lookandfeel"_s, QStringList({u"-a"_s, m_settings->lookAndFeelPackage()}));
+bool DarkModeControl::automatic() const
+{
+    return m_settings->automaticLookAndFeel();
+}
+
+void DarkModeControl::setAutomatic(bool enable)
+{
+    // The lookandfeelautoswitcher kded module picks this up and applies the right theme.
+    m_settings->setAutomaticLookAndFeel(enable);
+    m_settings->save();
 }
 
 void DarkModeControl::updateDarkMode()
@@ -75,8 +81,6 @@ void DarkModeControl::updateDarkMode()
     if (m_darkMode != oldDarkMode) {
         Q_EMIT darkModeChanged();
     }
-
-    updateOtherTheme();
 }
 
 QString DarkModeControl::currentTheme() const
@@ -106,23 +110,6 @@ void DarkModeControl::updateCurrentTheme()
     }
 
     updateDarkMode();
-}
-
-QString DarkModeControl::otherTheme() const
-{
-    return m_otherTheme;
-}
-
-void DarkModeControl::updateOtherTheme()
-{
-    // The theme it will switch to when toggling.
-    const QString otherThemeId = darkMode() ? m_settings->defaultLightLookAndFeel() : m_settings->defaultDarkLookAndFeel();
-    const QString otherThemeName = lookAndFeelName(otherThemeId);
-
-    if (m_otherTheme != otherThemeName) {
-        m_otherTheme = otherThemeName;
-        Q_EMIT otherThemeChanged();
-    }
 }
 
 #include "moc_darkmodecontrol.cpp"
