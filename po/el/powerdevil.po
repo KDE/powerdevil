@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: powerdevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:08+0000\n"
-"PO-Revision-Date: 2026-12-07 22:32+0200\n"
+"PO-Revision-Date: 2026-12-15 20:50+0200\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
 "Language: el\n"
@@ -59,21 +59,17 @@ msgid "Hibernate"
 msgstr "Νάρκη"
 
 #: actions/bundled/handlebuttonevents.cpp:61
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@action:inmenu Global shortcut, used for long presses of the power button"
-#| msgid "Power Down"
+#, kde-format
 msgctxt "@action:inmenu Global shortcut"
 msgid "Power Button"
-msgstr "Τερματισμός"
+msgstr "Κουμπί λειτουργίας"
 
 #: actions/bundled/handlebuttonevents.cpp:75
-#, fuzzy, kde-format
-#| msgid "When power button pressed"
+#, kde-format
 msgctxt ""
 "@action:inmenu Global shortcut, used for long presses of the power button"
 msgid "Power Button Long Press"
-msgstr "Όταν πιεστεί το κουμπί λειτουργίας"
+msgstr "Παρατεταμένο πάτημα του κουμπιού λειτουργίας"
 
 #: actions/bundled/keyboardbrightnesscontrol.cpp:51
 #, kde-format
