@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 10:09+0000\n"
+"POT-Creation-Date: 2026-12-16 16:09+0000\n"
 "PO-Revision-Date: 2026-11-08 07:40+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -72,22 +72,33 @@ msgctxt "Placeholder is display name"
 msgid "Display Brightness - %1"
 msgstr "ეკრანის სიკაშკაშე - %1"
 
-#: DarkModeItem.qml:76
+#: DarkModeItem.qml:80
+#, fuzzy, kde-format
+#| msgctxt "Night light phase"
+#| msgid "Night"
+msgctxt "@action:button Use the light theme"
+msgid "Light"
+msgstr "ღამე"
+
+#: DarkModeItem.qml:88
 #, kde-format
-msgctxt "@action:button"
-msgid "Dark Mode"
+msgctxt ""
+"@action:button Switch between light and dark theme depending on time of day"
+msgid "Automatic"
+msgstr ""
+
+#: DarkModeItem.qml:96
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Dark Mode"
+msgctxt "@action:button Use the dark theme"
+msgid "Dark"
 msgstr "მუქი რეჟიმი"
 
-#: DarkModeItem.qml:86 NightLightItem.qml:378
+#: DarkModeItem.qml:114 NightLightItem.qml:378
 #, kde-format
 msgid "Configure…"
 msgstr "მორგება…"
-
-#: DarkModeItem.qml:104
-#, kde-format
-msgctxt "Describes what theme dark mode toggle would switch to"
-msgid "Switch to %1"
-msgstr "%1-ზე გადართვა"
 
 #: KeyboardColorItem.qml:76
 #, kde-format
@@ -381,6 +392,10 @@ msgstr "ღამის სინათლე"
 #, kde-format
 msgid "Theme"
 msgstr "თემა"
+
+#~ msgctxt "Describes what theme dark mode toggle would switch to"
+#~ msgid "Switch to %1"
+#~ msgstr "%1-ზე გადართვა"
 
 #~ msgctxt "Night light status"
 #~ msgid "Unavailable"

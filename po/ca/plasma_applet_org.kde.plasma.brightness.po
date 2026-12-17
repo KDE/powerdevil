@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: powerdevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 10:09+0000\n"
+"POT-Creation-Date: 2026-12-16 16:09+0000\n"
 "PO-Revision-Date: 2026-11-08 09:36+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -73,22 +73,33 @@ msgctxt "Placeholder is display name"
 msgid "Display Brightness - %1"
 msgstr "Lluminositat de la pantalla - %1"
 
-#: DarkModeItem.qml:76
+#: DarkModeItem.qml:80
+#, fuzzy, kde-format
+#| msgctxt "Night light phase"
+#| msgid "Night"
+msgctxt "@action:button Use the light theme"
+msgid "Light"
+msgstr "Nit"
+
+#: DarkModeItem.qml:88
 #, kde-format
-msgctxt "@action:button"
-msgid "Dark Mode"
+msgctxt ""
+"@action:button Switch between light and dark theme depending on time of day"
+msgid "Automatic"
+msgstr ""
+
+#: DarkModeItem.qml:96
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Dark Mode"
+msgctxt "@action:button Use the dark theme"
+msgid "Dark"
 msgstr "Mode fosc"
 
-#: DarkModeItem.qml:86 NightLightItem.qml:378
+#: DarkModeItem.qml:114 NightLightItem.qml:378
 #, kde-format
 msgid "Configure…"
 msgstr "Configura…"
-
-#: DarkModeItem.qml:104
-#, kde-format
-msgctxt "Describes what theme dark mode toggle would switch to"
-msgid "Switch to %1"
-msgstr "Canvia a %1"
 
 #: KeyboardColorItem.qml:76
 #, kde-format
@@ -384,6 +395,10 @@ msgstr "Llum de nit"
 #, kde-format
 msgid "Theme"
 msgstr "Tema"
+
+#~ msgctxt "Describes what theme dark mode toggle would switch to"
+#~ msgid "Switch to %1"
+#~ msgstr "Canvia a %1"
 
 #~ msgctxt "Night light status"
 #~ msgid "Unavailable"

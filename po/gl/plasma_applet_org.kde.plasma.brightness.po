@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 10:09+0000\n"
+"POT-Creation-Date: 2026-12-16 16:09+0000\n"
 "PO-Revision-Date: 2025-01-30 08:20+0100\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.io>\n"
 "Language-Team: Proxecto Trasno (proxecto@trasno.gal)\n"
@@ -71,22 +71,31 @@ msgctxt "Placeholder is display name"
 msgid "Display Brightness - %1"
 msgstr "Brillo da pantalla — %1"
 
-#: DarkModeItem.qml:76
+#: DarkModeItem.qml:80
+#, fuzzy, kde-format
+#| msgctxt "Night light phase"
+#| msgid "Night"
+msgctxt "@action:button Use the light theme"
+msgid "Light"
+msgstr "Noite"
+
+#: DarkModeItem.qml:88
 #, kde-format
-msgctxt "@action:button"
-msgid "Dark Mode"
+msgctxt ""
+"@action:button Switch between light and dark theme depending on time of day"
+msgid "Automatic"
 msgstr ""
 
-#: DarkModeItem.qml:86 NightLightItem.qml:378
+#: DarkModeItem.qml:96
+#, kde-format
+msgctxt "@action:button Use the dark theme"
+msgid "Dark"
+msgstr ""
+
+#: DarkModeItem.qml:114 NightLightItem.qml:378
 #, kde-format
 msgid "Configure…"
 msgstr "Configurar…"
-
-#: DarkModeItem.qml:104
-#, kde-format
-msgctxt "Describes what theme dark mode toggle would switch to"
-msgid "Switch to %1"
-msgstr ""
 
 #: KeyboardColorItem.qml:76
 #, kde-format

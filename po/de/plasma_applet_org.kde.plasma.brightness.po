@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.brightness\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 10:09+0000\n"
+"POT-Creation-Date: 2026-12-16 16:09+0000\n"
 "PO-Revision-Date: 2026-02-24 19:43+0100\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -74,22 +74,33 @@ msgctxt "Placeholder is display name"
 msgid "Display Brightness - %1"
 msgstr "Bildschirmhelligkeit – %1"
 
-#: DarkModeItem.qml:76
+#: DarkModeItem.qml:80
+#, fuzzy, kde-format
+#| msgctxt "Night light phase"
+#| msgid "Night"
+msgctxt "@action:button Use the light theme"
+msgid "Light"
+msgstr "Nacht"
+
+#: DarkModeItem.qml:88
 #, kde-format
-msgctxt "@action:button"
-msgid "Dark Mode"
+msgctxt ""
+"@action:button Switch between light and dark theme depending on time of day"
+msgid "Automatic"
+msgstr ""
+
+#: DarkModeItem.qml:96
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Dark Mode"
+msgctxt "@action:button Use the dark theme"
+msgid "Dark"
 msgstr "Dunkler Modus"
 
-#: DarkModeItem.qml:86 NightLightItem.qml:378
+#: DarkModeItem.qml:114 NightLightItem.qml:378
 #, kde-format
 msgid "Configure…"
 msgstr "Einrichten …"
-
-#: DarkModeItem.qml:104
-#, kde-format
-msgctxt "Describes what theme dark mode toggle would switch to"
-msgid "Switch to %1"
-msgstr "Zu %1 wechseln"
 
 #: KeyboardColorItem.qml:76
 #, kde-format
@@ -390,6 +401,10 @@ msgstr "Nachtlicht"
 #, kde-format
 msgid "Theme"
 msgstr "Design"
+
+#~ msgctxt "Describes what theme dark mode toggle would switch to"
+#~ msgid "Switch to %1"
+#~ msgstr "Zu %1 wechseln"
 
 #~ msgctxt "Night light status"
 #~ msgid "Unavailable"

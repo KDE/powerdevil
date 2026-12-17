@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 10:09+0000\n"
+"POT-Creation-Date: 2026-12-16 16:09+0000\n"
 "PO-Revision-Date: 2026-11-08 09:27+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -69,22 +69,33 @@ msgctxt "Placeholder is display name"
 msgid "Display Brightness - %1"
 msgstr "Svetlost zaslona - %1"
 
-#: DarkModeItem.qml:76
+#: DarkModeItem.qml:80
+#, fuzzy, kde-format
+#| msgctxt "Night light phase"
+#| msgid "Night"
+msgctxt "@action:button Use the light theme"
+msgid "Light"
+msgstr "Noč"
+
+#: DarkModeItem.qml:88
 #, kde-format
-msgctxt "@action:button"
-msgid "Dark Mode"
+msgctxt ""
+"@action:button Switch between light and dark theme depending on time of day"
+msgid "Automatic"
+msgstr ""
+
+#: DarkModeItem.qml:96
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Dark Mode"
+msgctxt "@action:button Use the dark theme"
+msgid "Dark"
 msgstr "Temni način"
 
-#: DarkModeItem.qml:86 NightLightItem.qml:378
+#: DarkModeItem.qml:114 NightLightItem.qml:378
 #, kde-format
 msgid "Configure…"
 msgstr "Konfiguriraj…"
-
-#: DarkModeItem.qml:104
-#, kde-format
-msgctxt "Describes what theme dark mode toggle would switch to"
-msgid "Switch to %1"
-msgstr "Preklopi na %1"
 
 #: KeyboardColorItem.qml:76
 #, kde-format
@@ -378,6 +389,10 @@ msgstr "Nočna svetloba"
 #, kde-format
 msgid "Theme"
 msgstr "Tema"
+
+#~ msgctxt "Describes what theme dark mode toggle would switch to"
+#~ msgid "Switch to %1"
+#~ msgstr "Preklopi na %1"
 
 #~ msgctxt "Night light status"
 #~ msgid "Unavailable"

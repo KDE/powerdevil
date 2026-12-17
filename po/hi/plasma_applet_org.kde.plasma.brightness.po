@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: powerdevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 10:09+0000\n"
+"POT-Creation-Date: 2026-12-16 16:09+0000\n"
 "PO-Revision-Date: 2024-12-15 15:57+0530\n"
 "Last-Translator: Kali <EMAIL@ADDRESS>\n"
 "Language-Team: Hindi <fedora-trans-hi@redhat.com>\n"
@@ -71,21 +71,28 @@ msgctxt "Placeholder is display name"
 msgid "Display Brightness - %1"
 msgstr ""
 
-#: DarkModeItem.qml:76
+#: DarkModeItem.qml:80
 #, kde-format
-msgctxt "@action:button"
-msgid "Dark Mode"
+msgctxt "@action:button Use the light theme"
+msgid "Light"
 msgstr ""
 
-#: DarkModeItem.qml:86 NightLightItem.qml:378
+#: DarkModeItem.qml:88
+#, kde-format
+msgctxt ""
+"@action:button Switch between light and dark theme depending on time of day"
+msgid "Automatic"
+msgstr ""
+
+#: DarkModeItem.qml:96
+#, kde-format
+msgctxt "@action:button Use the dark theme"
+msgid "Dark"
+msgstr ""
+
+#: DarkModeItem.qml:114 NightLightItem.qml:378
 #, kde-format
 msgid "Configure…"
-msgstr ""
-
-#: DarkModeItem.qml:104
-#, kde-format
-msgctxt "Describes what theme dark mode toggle would switch to"
-msgid "Switch to %1"
 msgstr ""
 
 #: KeyboardColorItem.qml:76
