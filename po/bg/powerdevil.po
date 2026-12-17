@@ -360,7 +360,3 @@ msgstr "Намаляване яркостта на екрана"
 msgctxt "@action:inmenu Global shortcut"
 msgid "Decrease Screen Brightness by 1%"
 msgstr "Намаляване яркостта на екрана 1%"
-
-#~ msgctxt "@action:inmenu Global shortcut"
-#~ msgid "Power Off"
-#~ msgstr "Изключване"
