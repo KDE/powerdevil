@@ -7,13 +7,14 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011.
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_battery\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 17:57+0000\n"
-"PO-Revision-Date: 2026-10-15 13:49+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -84,7 +85,7 @@ msgstr "Atlikušais laiks:"
 #, kde-format
 msgctxt "@info"
 msgid "Estimating…"
-msgstr "Aprēķina..."
+msgstr "Aprēķina…"
 
 #: BatteryItem.qml:231
 #, kde-format
@@ -406,7 +407,7 @@ msgstr "Sistēma atrodas līdzsvara režīmā. Ritiniet, lai mainītu"
 #: main.qml:315
 #, kde-format
 msgid "&Show Energy Information…"
-msgstr "&Rādīt energopatēriņa informāciju..."
+msgstr "&Rādīt energopatēriņa informāciju…"
 
 #: main.qml:321
 #, kde-format
@@ -416,7 +417,7 @@ msgstr "Rādīt baterijas atlikumu procentos uz ikonas, kad nav pilnībā uzlād
 #: main.qml:332
 #, kde-format
 msgid "&Configure Power Management…"
-msgstr "&Konfigurēt energokontroli..."
+msgstr "&Konfigurēt energokontroli…"
 
 #: PowerProfileItem.qml:40
 #, kde-format
@@ -513,7 +514,7 @@ msgstr "%1: %2"
 #: PowerProfileItem.qml:305
 #, kde-format
 msgid "The TLP service automatically controls power profiles"
-msgstr "TLP serviss automātiski kontrolē energokontroles profilus"
+msgstr "TLP pakalpojums automātiski kontrolē energokontroles profilus"
 
 #: PowerProfileItem.qml:307
 #, kde-format

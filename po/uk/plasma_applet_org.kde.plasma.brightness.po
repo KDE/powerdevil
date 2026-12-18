@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 16:09+0000\n"
-"PO-Revision-Date: 2026-11-08 12:09+0200\n"
+"PO-Revision-Date: 2026-12-17 18:53+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -73,27 +73,23 @@ msgid "Display Brightness - %1"
 msgstr "Яскравість екрана – %1"
 
 #: DarkModeItem.qml:80
-#, fuzzy, kde-format
-#| msgctxt "Night light phase"
-#| msgid "Night"
+#, kde-format
 msgctxt "@action:button Use the light theme"
 msgid "Light"
-msgstr "Ніч"
+msgstr "Світла"
 
 #: DarkModeItem.qml:88
 #, kde-format
 msgctxt ""
 "@action:button Switch between light and dark theme depending on time of day"
 msgid "Automatic"
-msgstr ""
+msgstr "Автоматична"
 
 #: DarkModeItem.qml:96
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Dark Mode"
+#, kde-format
 msgctxt "@action:button Use the dark theme"
 msgid "Dark"
-msgstr "Темний режим"
+msgstr "Темна"
 
 #: DarkModeItem.qml:114 NightLightItem.qml:378
 #, kde-format

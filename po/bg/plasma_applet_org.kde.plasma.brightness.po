@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 16:09+0000\n"
-"PO-Revision-Date: 2026-11-11 17:22+0100\n"
+"PO-Revision-Date: 2026-12-17 18:26+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: BrightnessItem.qml:30
 #, kde-format
@@ -72,27 +72,23 @@ msgid "Display Brightness - %1"
 msgstr "Яркост на екрана - %1"
 
 #: DarkModeItem.qml:80
-#, fuzzy, kde-format
-#| msgctxt "Night light phase"
-#| msgid "Night"
+#, kde-format
 msgctxt "@action:button Use the light theme"
 msgid "Light"
-msgstr "Нощ"
+msgstr "Светла тема"
 
 #: DarkModeItem.qml:88
 #, kde-format
 msgctxt ""
 "@action:button Switch between light and dark theme depending on time of day"
 msgid "Automatic"
-msgstr ""
+msgstr "Автоматично"
 
 #: DarkModeItem.qml:96
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Dark Mode"
+#, kde-format
 msgctxt "@action:button Use the dark theme"
 msgid "Dark"
-msgstr "Тъмен режим"
+msgstr "Тъмна тема"
 
 #: DarkModeItem.qml:114 NightLightItem.qml:378
 #, kde-format

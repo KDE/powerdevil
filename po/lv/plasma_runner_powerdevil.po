@@ -4,13 +4,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008, 2009, 2010.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: krunner_powerdevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:54+0000\n"
-"PO-Revision-Date: 2024-01-18 10:07+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -30,7 +31,7 @@ msgstr "jauda"
 #, kde-format
 msgctxt "Note this is a KRunner keyword"
 msgid "suspend"
-msgstr "sastindzināt"
+msgstr "iesnaudināt"
 
 #: PowerDevilRunner.cpp:33
 #, kde-format
@@ -86,12 +87,12 @@ msgstr ""
 #: PowerDevilRunner.cpp:54
 #, kde-format
 msgid "Suspends the system to RAM"
-msgstr "Sastindzina sistēmu atmiņā"
+msgstr "Iesnaudina sistēmu (RAM)"
 
 #: PowerDevilRunner.cpp:58
 #, kde-format
 msgid "Suspends the system to disk"
-msgstr "Sastindzina sistēmu diskā"
+msgstr "Hibernē sistēmu"
 
 #: PowerDevilRunner.cpp:62
 #, kde-format
@@ -140,7 +141,7 @@ msgstr "Iesnaudināt"
 #: PowerDevilRunner.cpp:136
 #, kde-format
 msgid "Suspend to RAM"
-msgstr "Sastindzināt atmiņā"
+msgstr "Iesnaudināt (RAM)"
 
 #: PowerDevilRunner.cpp:141
 #, kde-format
@@ -151,7 +152,7 @@ msgstr "Hibernēt"
 #: PowerDevilRunner.cpp:142
 #, kde-format
 msgid "Suspend to disk"
-msgstr "Sastindzināt uz disku"
+msgstr "Hibernēt"
 
 #: PowerDevilRunner.cpp:147
 #, kde-format
