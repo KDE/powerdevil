@@ -53,10 +53,13 @@ void DimDisplay::onWakeupFromIdle()
     }
     // An active inhibition may not let us restore the brightness.
     // We should wait a bit screen to wake-up from sleep
-    QTimer::singleShot(0, this, [this]() {
+    // This action may be destroyed by then, if the last display disappears
+    QTimer::singleShot(0, core(), [core = core(), keyboardBrightness = m_oldKeyboardBrightness]() {
         qCDebug(POWERDEVIL) << "DimDisplay: restoring brightness on wake-up from idle";
-        core()->screenBrightnessController()->setDimmingRatio(DIMMING_ID, 1.0);
-        setKeyboardBrightnessHelper(m_oldKeyboardBrightness);
+        core->screenBrightnessController()->setDimmingRatio(DIMMING_ID, 1.0);
+        if (keyboardBrightness > 0) {
+            core->keyboardBrightnessController()->setBrightness(keyboardBrightness);
+        }
     });
     m_dimmed = false;
 }
