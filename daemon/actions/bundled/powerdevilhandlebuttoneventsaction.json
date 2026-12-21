@@ -49,6 +49,7 @@
         "Description[tr]": "Bir düğmeye basıldığında bir işlem gerçekleştirir",
         "Description[ug]": "بىر توپچا بېسىلغاندا بىر مەشغۇلاتنى جەزملەيدۇ",
         "Description[uk]": "Виконання дій у відповідь на натискання кнопки",
+        "Description[uz]": "Tugma bosilganda belgilangan amalni bajaradi",
         "Description[zh_CN]": "按键时执行操作",
         "Description[zh_TW]": "按鍵被按下時執行動作",
         "Icon": "system-suspend",
@@ -107,6 +108,7 @@
         "Name[tr]": "Düğme İşlevleri",
         "Name[ug]": "توپچە ھادىسىسىنى باشقۇرۇش",
         "Name[uk]": "Обробка натискань кнопок",
+        "Name[uz]": "Tugma hodisalarini boşqariş",
         "Name[zh_CN]": "按键事件处理",
         "Name[zh_TW]": "按鍵事件處理"
     },

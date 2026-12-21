@@ -49,6 +49,7 @@
         "Description[tr]": "Klavye arka ışığı parlaklığı için temel denetimler",
         "Description[ug]": "ھەرپتاختا تەگلىك يورۇقلۇقنىڭ ئاساسىي تىزگىنى",
         "Description[uk]": "Базове керування яскравістю підсвічування клавіатури",
+        "Description[uz]": "Klaviatura orqa nuri yorqinligi uçun asosiy boşqaruv",
         "Description[zh_CN]": "键盘背光亮度基本控制",
         "Description[zh_TW]": "鍵盤背光亮度的基本控制",
         "Icon": "input-keyboard",
@@ -106,6 +107,7 @@
         "Name[tr]": "Klavye Arka Işığı",
         "Name[ug]": "ھەرپتاختا تەگلىك چىرىغى",
         "Name[uk]": "Підсвічування клавіатури",
+        "Name[uz]": "Klaviatura orqa nuri",
         "Name[zh_CN]": "键盘背光",
         "Name[zh_TW]": "鍵盤背光"
     },

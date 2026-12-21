@@ -50,6 +50,7 @@
         "Description[tr]": "Özel bir betik çalıştırır",
         "Description[ug]": "ئۆزلەشتۈرگەن قوليازمىدىن بىرنى ئىجرا قىلىدۇ",
         "Description[uk]": "Запускає вказаний користувачем скрипт",
+        "Description[uz]": "Maxsus skriptni işga tuşiradi",
         "Description[zh_CN]": "运行自定义脚本",
         "Description[zh_TW]": "執行自訂文稿",
         "Icon": "system-run",
@@ -109,6 +110,7 @@
         "Name[tr]": "Betik Çalıştır",
         "Name[ug]": "قوليازما ئىجرا قىل",
         "Name[uk]": "Виконати скрипт",
+        "Name[uz]": "Skriptni işga tuşiriş",
         "Name[zh_CN]": "运行脚本",
         "Name[zh_TW]": "執行文稿"
     },

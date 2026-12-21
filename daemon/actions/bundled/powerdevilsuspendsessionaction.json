@@ -50,6 +50,7 @@
         "Description[tr]": "Geçerli oturumu askıya alır",
         "Description[ug]": "جەريانچاقنى توڭلىتىدۇ",
         "Description[uk]": "Призупиняє сеанс",
+        "Description[uz]": "Seansni töxtatib turadi (uyqu holatiga ötkazadi)",
         "Description[zh_CN]": "挂起会话",
         "Description[zh_TW]": "暫停工作階段",
         "Icon": "system-shutdown",
@@ -109,6 +110,7 @@
         "Name[tr]": "Oturumu Askıya Al",
         "Name[ug]": "جەريانچاق توڭلىتىش",
         "Name[uk]": "Призупинити сеанс",
+        "Name[uz]": "Seansni uyqu rejimiga ötkaziş",
         "Name[zh_CN]": "挂起会话",
         "Name[zh_TW]": "暫停工作階段"
     },

@@ -50,6 +50,7 @@
         "Description[tr]": "DPMS (Görüntü Güç Yönetimi Ayarları) ayarlarını denetler",
         "Description[ug]": "DPMS تەڭشىكىنى تىزگىنلەيدۇ",
         "Description[uk]": "Керування параметрами DPMS",
+        "Description[uz]": "DPMS parametrlarini boşqaradi",
         "Description[zh_CN]": "控制屏幕电源管理设置",
         "Description[zh_TW]": "控制 DPMS 設定",
         "Icon": "preferences-desktop-screensaver",
@@ -108,6 +109,7 @@
         "Name[tr]": "Ekran Enerji Tasarrufu",
         "Name[ug]": "ئېكران ئېنېرگىيە تېجەش",
         "Name[uk]": "Заощадження енергії екраном",
+        "Name[uz]": "Ekranning energiya tejaş rejimi",
         "Name[zh_CN]": "屏幕省电",
         "Name[zh_TW]": "螢幕節能"
     },
