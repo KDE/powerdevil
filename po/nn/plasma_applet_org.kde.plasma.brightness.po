@@ -394,7 +394,3 @@ msgstr "Kveldsfargar"
 #, kde-format
 msgid "Theme"
 msgstr "Tema"
-
-#~ msgctxt "Describes what theme dark mode toggle would switch to"
-#~ msgid "Switch to %1"
-#~ msgstr "Byt til %1"
