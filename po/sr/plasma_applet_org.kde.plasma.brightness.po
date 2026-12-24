@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: powerdevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 16:09+0000\n"
-"PO-Revision-Date: 2026-11-14 16:15+0100\n"
+"PO-Revision-Date: 2026-12-23 11:35+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr\n"
@@ -72,27 +72,23 @@ msgid "Display Brightness - %1"
 msgstr "Осветљај екрана - %1"
 
 #: DarkModeItem.qml:80
-#, fuzzy, kde-format
-#| msgctxt "Night light phase"
-#| msgid "Night"
+#, kde-format
 msgctxt "@action:button Use the light theme"
 msgid "Light"
-msgstr "Ноћ"
+msgstr "Светла"
 
 #: DarkModeItem.qml:88
 #, kde-format
 msgctxt ""
 "@action:button Switch between light and dark theme depending on time of day"
 msgid "Automatic"
-msgstr ""
+msgstr "Аутоматска"
 
 #: DarkModeItem.qml:96
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Dark Mode"
+#, kde-format
 msgctxt "@action:button Use the dark theme"
 msgid "Dark"
-msgstr "Тамни режим"
+msgstr "Тамна"
 
 #: DarkModeItem.qml:114 NightLightItem.qml:378
 #, kde-format
@@ -391,7 +387,3 @@ msgstr "Ноћно светло"
 #, kde-format
 msgid "Theme"
 msgstr "Тема"
-
-#~ msgctxt "Describes what theme dark mode toggle would switch to"
-#~ msgid "Switch to %1"
-#~ msgstr "Пребаци на %1"
