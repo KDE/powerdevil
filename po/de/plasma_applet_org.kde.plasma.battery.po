@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.battery\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 17:57+0000\n"
-"PO-Revision-Date: 2026-09-13 01:47+0200\n"
+"PO-Revision-Date: 2026-12-21 19:41+0100\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: BatteryItem.qml:102
 #, kde-format
@@ -345,8 +345,7 @@ msgid "The power supply is not powerful enough to charge the battery"
 msgstr "Die Stromversorgung ist nicht stark genug, um den Akku zu laden"
 
 #: main.qml:157
-#, fuzzy, kde-format
-#| msgid "No Batteries Available"
+#, kde-format
 msgid "No batteries available"
 msgstr "Keine Akkus verfügbar"
 

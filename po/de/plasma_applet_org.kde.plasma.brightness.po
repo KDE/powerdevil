@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.brightness\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 16:09+0000\n"
-"PO-Revision-Date: 2026-02-24 19:43+0100\n"
+"PO-Revision-Date: 2026-12-23 21:57+0100\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: BrightnessItem.qml:30
 #, kde-format
@@ -66,7 +66,7 @@ msgstr "Helligkeit"
 #, kde-format
 msgctxt "only used for sizing, should be widest possible string"
 msgid "100%"
-msgstr ""
+msgstr "100 %"
 
 #: BrightnessItem.qml:126
 #, kde-format
@@ -75,27 +75,23 @@ msgid "Display Brightness - %1"
 msgstr "Bildschirmhelligkeit – %1"
 
 #: DarkModeItem.qml:80
-#, fuzzy, kde-format
-#| msgctxt "Night light phase"
-#| msgid "Night"
+#, kde-format
 msgctxt "@action:button Use the light theme"
 msgid "Light"
-msgstr "Nacht"
+msgstr "Hell"
 
 #: DarkModeItem.qml:88
 #, kde-format
 msgctxt ""
 "@action:button Switch between light and dark theme depending on time of day"
 msgid "Automatic"
-msgstr ""
+msgstr "Automatisch"
 
 #: DarkModeItem.qml:96
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Dark Mode"
+#, kde-format
 msgctxt "@action:button Use the dark theme"
 msgid "Dark"
-msgstr "Dunkler Modus"
+msgstr "Dunkel"
 
 #: DarkModeItem.qml:114 NightLightItem.qml:378
 #, kde-format
@@ -156,23 +152,26 @@ msgstr "Nachtlicht im abendlichen Übergang (vollendet bis %1)"
 #, kde-format
 msgid "Night Light is temporarily active until manually disabled"
 msgstr ""
+"Nachtlicht ist vorübergehend aktiv, bis die Funktion manuell deaktiviert wird"
 
 #: main.qml:140
 #, kde-format
 msgctxt "Status; placeholder is a time"
 msgid "Night Light is temporarily active until %1"
-msgstr ""
+msgstr "Nachtlicht ist vorübergehend bis %1 aktiv"
 
 #: main.qml:142
 #, kde-format
 msgid "Night Light is temporarily inactive until manually resumed"
 msgstr ""
+"Nachtlicht ist vorübergehend inaktiv, bis die Funktion manuell fortgesetzt "
+"wird"
 
 #: main.qml:144
 #, kde-format
 msgctxt "Status; placeholder is a time"
 msgid "Night Light is temporarily inactive until %1"
-msgstr ""
+msgstr "Nachtlicht ist vorübergehend bis %1 inaktiv"
 
 #: main.qml:149
 #, kde-format
@@ -192,34 +191,29 @@ msgid "Scroll to adjust screen brightness"
 msgstr "Bildschirmhelligkeit mit Mausrad anpassen"
 
 #: main.qml:159 main.qml:165
-#, fuzzy, kde-format
-#| msgid "Middle-click to suspend Night Light"
+#, kde-format
 msgid "Middle-click to resume normal Night Light operation"
-msgstr "Zum Aussetzen des Nachtlichts mittelklicken"
+msgstr "Mittelklick, um die normale Nachtlicht-Funktion fortzusetzen"
 
 #: main.qml:161
-#, fuzzy, kde-format
-#| msgid "Middle-click to suspend Night Light"
+#, kde-format
 msgid "Middle-click to deactivate Night Light"
-msgstr "Zum Aussetzen des Nachtlichts mittelklicken"
+msgstr "Mittelklick, um das Nachtlicht zu deaktivieren"
 
 #: main.qml:167
-#, fuzzy, kde-format
-#| msgid "Middle-click to suspend Night Light"
+#, kde-format
 msgid "Middle-click to activate Night Light"
-msgstr "Zum Aussetzen des Nachtlichts mittelklicken"
+msgstr "Mittelklick, um das Nachtlicht zu aktivieren"
 
 #: main.qml:171
-#, fuzzy, kde-format
-#| msgid "Middle-click to suspend Night Light"
+#, kde-format
 msgid "Middle-click to temporarily activate Night Light"
-msgstr "Zum Aussetzen des Nachtlichts mittelklicken"
+msgstr "Mittelklick, um das Nachtlicht vorübergehend zu aktivieren"
 
 #: main.qml:173
-#, fuzzy, kde-format
-#| msgid "Middle-click to suspend Night Light"
+#, kde-format
 msgid "Middle-click to temporarily deactivate Night Light"
-msgstr "Zum Aussetzen des Nachtlichts mittelklicken"
+msgstr "Mittelklick, um das Nachtlicht vorübergehend zu deaktivieren"
 
 #: main.qml:258
 #, kde-format
@@ -248,7 +242,7 @@ msgstr "An"
 #, kde-format
 msgctxt "Night light status"
 msgid "Paused"
-msgstr ""
+msgstr "Pausiert"
 
 #: NightLightItem.qml:209
 #, kde-format
@@ -302,85 +296,83 @@ msgstr "Aussetzen"
 #, kde-format
 msgctxt "@action:button Night Light"
 msgid "Activate"
-msgstr ""
+msgstr "Aktivieren"
 
 #: NightLightItem.qml:305
 #, kde-format
 msgctxt "Part of 'Activate Night Light for 1 hour'"
 msgid "For 1 hour"
-msgstr ""
+msgstr "Für 1 Stunde"
 
 #: NightLightItem.qml:312
 #, kde-format
 msgctxt "Part of 'Activate Night Light until this morning'"
 msgid "Until this morning"
-msgstr ""
+msgstr "Bis zum Morgen"
 
 #: NightLightItem.qml:313
 #, kde-format
 msgctxt "Part of 'Activate Night Light until tomorrow morning'"
 msgid "Until tomorrow morning"
-msgstr ""
+msgstr "Bis morgen Früh"
 
 #: NightLightItem.qml:319
 #, kde-format
 msgctxt "Part of 'Activate Night Light until manually disabled'"
 msgid "Until manually disabled"
-msgstr ""
+msgstr "Bis manuell deaktiviert"
 
 #: NightLightItem.qml:334
 #, kde-format
 msgctxt "Part of 'Suspend Night Light for 1 hour'"
 msgid "For 1 hour"
-msgstr ""
+msgstr "Für 1 Stunde"
 
 #: NightLightItem.qml:341
 #, kde-format
 msgctxt "Part of 'Suspend Night Light until this evening'"
 msgid "Until this evening"
-msgstr ""
+msgstr "Bis heute Abend"
 
 #: NightLightItem.qml:342
 #, kde-format
 msgctxt "Part of 'Suspend Night Light until tomorrow evening'"
 msgid "Until tomorrow evening"
-msgstr ""
+msgstr "Bis morgen Abend"
 
 #: NightLightItem.qml:348
 #, kde-format
 msgctxt "Part of 'Suspend Night Light until manually resumed'"
 msgid "Until manually resumed"
-msgstr ""
+msgstr "Bis manuell fortgesetzt"
 
 #: NightLightItem.qml:396
 #, kde-format
 msgid "Activated until manually disabled"
-msgstr ""
+msgstr "Aktiviert, bis manuell deaktiviert"
 
 #: NightLightItem.qml:399
 #, kde-format
 msgctxt "Label for a time"
 msgid "Activated until: %1"
-msgstr ""
+msgstr "Aktiviert bis: %1"
 
 #: NightLightItem.qml:401
 #, kde-format
 msgid "Suspended until manually resumed"
-msgstr ""
+msgstr "Ausgesetzt, bis manuell fortgesetzt"
 
 #: NightLightItem.qml:404
-#, fuzzy, kde-format
-#| msgctxt "Night light status"
-#| msgid "Suspended"
+#, kde-format
 msgctxt "Label for a time"
 msgid "Suspended until: %1"
-msgstr "Ausgesetzt"
+msgstr "Ausgesetzt bis: %1"
 
 #: NightLightItem.qml:426
 #, kde-format
 msgctxt "The placeholder is for time"
 msgid "Tomorrow at %1"
-msgstr ""
+msgstr "Morgen um %1"
 
 #: PopupDialog.qml:122
 #, kde-format
