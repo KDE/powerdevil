@@ -13,16 +13,16 @@ msgstr ""
 "Project-Id-Version: plasma_applet_battery\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 17:57+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.1\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 26.08.1\n"
 
 #: BatteryItem.qml:102
 #, kde-format
@@ -377,9 +377,9 @@ msgstr ""
 #, kde-format
 msgid "An application has requested activating Performance mode"
 msgid_plural "%1 applications have requested activating Performance mode"
-msgstr[0] "%1 programma ir pieprasījusi aktivizēt veiktspējas režīmu"
-msgstr[1] "%1 programmas ir pieprasījušas aktivizēt veiktspējas režīmu"
-msgstr[2] "%1 programmu ir pieprasījušas aktivizēt veiktspējas režīmu"
+msgstr[0] "%1 lietotne ir pieprasījusi aktivizēt veiktspējas režīmu"
+msgstr[1] "%1 lietotnes ir pieprasījušas aktivizēt veiktspējas režīmu"
+msgstr[2] "%1 lietotņu ir pieprasījušas aktivizēt veiktspējas režīmu"
 
 #: main.qml:186
 #, kde-format
@@ -390,9 +390,9 @@ msgstr "Sistēma atrodas veiktspējas režīmā. Ritiniet, lai mainītu."
 #, kde-format
 msgid "An application has requested activating Power Save mode"
 msgid_plural "%1 applications have requested activating Power Save mode"
-msgstr[0] "%1 programma ir pieprasījusi aktivizēt energotaupības režīmu"
-msgstr[1] "%1 programmas ir pieprasījušas aktivizēt energotaupības režīmu"
-msgstr[2] "%1 programmu ir pieprasījušas aktivizēt energotaupības režīmu"
+msgstr[0] "%1 lietotne ir pieprasījusi aktivizēt energotaupības režīmu"
+msgstr[1] "%1 lietotnes ir pieprasījušas aktivizēt energotaupības režīmu"
+msgstr[2] "%1 lietotņu ir pieprasījušas aktivizēt energotaupības režīmu"
 
 #: main.qml:194
 #, kde-format
@@ -499,9 +499,9 @@ msgstr "Veiktspēja var būt samazināta."
 #, kde-format
 msgid "One application has requested activating %2:"
 msgid_plural "%1 applications have requested activating %2:"
-msgstr[0] "%1 programma pieprasa aktivēt %2:"
-msgstr[1] "%1 programmas pieprasa aktivēt %2:"
-msgstr[2] "%1 programmu pieprasa aktivēt %2:"
+msgstr[0] "%1 lietotne pieprasa aktivēt %2:"
+msgstr[1] "%1 lietotnes pieprasa aktivēt %2:"
+msgstr[2] "%1 lietotņu pieprasa aktivēt %2:"
 
 #: PowerProfileItem.qml:287
 #, kde-format
@@ -627,8 +627,6 @@ msgstr ""
 #~ msgstr "Baterija"
 
 #, fuzzy
-#~| msgctxt "overlay on the battery, needs to be really tiny"
-#~| msgid "%1%"
 #~ msgctxt "Placeholder is brightness percentage"
 #~ msgid "%1%"
 #~ msgstr "%1%"
@@ -637,7 +635,6 @@ msgstr ""
 #~ msgstr "Baterija un spilgtums"
 
 #, fuzzy
-#~| msgid "Display Brightness"
 #~ msgid "Brightness"
 #~ msgstr "Ekrāna spilgtums"
 
@@ -648,7 +645,6 @@ msgstr ""
 #~ msgstr "Tastatūras spilgtums"
 
 #, fuzzy
-#~| msgid "Power management is disabled"
 #~ msgid "Performance mode has been manually enabled"
 #~ msgstr "Energokontrole ir izslēgta"
 
@@ -666,12 +662,10 @@ msgstr ""
 #~ msgstr "100%"
 
 #, fuzzy
-#~| msgid "%1%. Charging"
 #~ msgid "%1% Charging"
 #~ msgstr "%1% Uzlādējas"
 
 #, fuzzy
-#~| msgid "%1%. Plugged in"
 #~ msgid "%1% Plugged in"
 #~ msgstr "%1% Iesprausts"
 
@@ -679,14 +673,11 @@ msgstr ""
 #~ msgstr "%1% no baterijas atlikuši"
 
 #, fuzzy
-#~| msgid "Capacity:"
 #~ msgctxt "The degradation in the battery's energy capacity"
 #~ msgid "Capacity degradation:"
 #~ msgstr "Kapacitāte:"
 
 #, fuzzy
-#~| msgctxt "Placeholder is battery percentage"
-#~| msgid "%1%"
 #~ msgctxt "Placeholder is battery's capacity degradation"
 #~ msgid "%1%"
 #~ msgstr "%1%"
@@ -702,60 +693,45 @@ msgstr ""
 #~ msgstr "Modelis:"
 
 #, fuzzy
-#~| msgctxt "overlay on the battery, needs to be really tiny"
-#~| msgid "%1%"
 #~ msgctxt "Placeholder is battery name"
 #~ msgid "%1:"
 #~ msgstr "%1%"
 
 #, fuzzy
-#~| msgid "AC Adapter:"
 #~ msgid "AC Adapter"
 #~ msgstr "Strāvas adapteris:"
 
 #, fuzzy
-#~| msgctxt "tooltip"
-#~| msgid "Plugged in"
 #~ msgid "Plugged In"
 #~ msgstr "Iesprausts"
 
 #, fuzzy
-#~| msgctxt "tooltip"
-#~| msgid "Not plugged in"
 #~ msgid "Not Plugged In"
 #~ msgstr "Nav pieslēgta"
 
 #, fuzzy
-#~| msgctxt "Label for remaining time"
-#~| msgid "Time Remaining:"
 #~ msgid "Time remaining until full: %1"
 #~ msgstr "Atlikušais laiks:"
 
 #, fuzzy
-#~| msgctxt "Label for remaining time"
-#~| msgid "Time Remaining:"
 #~ msgid "Time remaining until empty: %1"
 #~ msgstr "Atlikušais laiks:"
 
 #, fuzzy
-#~| msgid "%1% (charged)"
 #~ msgid "%1% (charged)"
 #~ msgstr "%1% (uzlādēta)"
 
 #, fuzzy
-#~| msgid "AC Adapter:"
 #~ msgctxt "tooltip"
 #~ msgid "AC Adapter:"
 #~ msgstr "Strāvas adapteris:"
 
 #, fuzzy
-#~| msgid "<b>Plugged in</b>"
 #~ msgctxt "tooltip"
 #~ msgid "<b>Plugged in</b>"
 #~ msgstr "<b>Iesprausts</b>"
 
 #, fuzzy
-#~| msgid "<b>Not plugged in</b>"
 #~ msgctxt "tooltip"
 #~ msgid "<b>Not plugged in</b>"
 #~ msgstr "<b>Nav pieslēgta</b>"
@@ -794,7 +770,6 @@ msgstr ""
 #~ msgstr "Nav pieslēgta"
 
 #, fuzzy
-#~| msgid "Show the state for &each battery present"
 #~ msgid "Show remaining time for the battery"
 #~ msgstr "Rādīt katras pi&eejamās baterijas statusu"
 
